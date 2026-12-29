@@ -1,8 +1,11 @@
 # Working Papers: ACCA practice
 
-A static study site. First exam: Strategic Business Leader (SBL), June 2027 syllabus. No server, no dependencies, no external requests.
+Play page: https://jash2k10.github.io/acca-practice/
+
+A static study site. Independent study aid, not affiliated with or endorsed by ACCA. Questions were written by an AI and checked by a separate AI, not by a qualified examiner. First exam: Strategic Business Leader (SBL), June 2027 syllabus. No server, no dependencies, no external requests.
 
 - `npm run validate` checks content, marks, syllabus coverage and figures
+- `docs/index.html` is the live page (GitHub Pages). After a build, copy `dist/index.html` over it to release
 - `npm run build` writes `dist/index.html` (one self-contained file) and the blind files for a tester
 - `npm test` drives the built page in Chromium at 360x740 and 1280x800. Needs Playwright (`NODE_PATH` may need to point at it)
 
