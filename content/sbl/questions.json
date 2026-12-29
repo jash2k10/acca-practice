@@ -347,7 +347,7 @@
    "A2c",
    "A2d"
   ],
-  "stem": "The same property firm wants to be known for honest advice, so that clients return. Which change would tackle the culture most directly?",
+  "stem": "A property firm wants to be known for honest advice, so that clients return. Its bonuses depend only on the number of sales each month. Each morning starts with agents calling out their sales. Which change would tackle the culture most directly?",
   "options": [
    {
     "id": "a",
@@ -2667,7 +2667,7 @@
   "options": [
    {
     "id": "a",
-    "text": "Plan for the scenario in which cities ban scooters, because preparing for the worst is the safest course",
+    "text": "Plan for the scenario in which cities restrict scooters, because preparing for the worst is the safest course",
     "correct": false,
     "why": "Preparing for one bad future is as narrow as preparing for one good one."
    },
