@@ -1,0 +1,602 @@
+[
+ {
+  "id": "A",
+  "title": "Leadership",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area A is about people at the top: what they are like, how they lead, the culture they create and the ethical line they hold. It comes first in the syllabus because every later topic depends on it. A strategy, a control or a new system only works if leaders set the example and people are willing to follow.\n\nThe thread is influence. A leader's **qualities** win trust. Their **style** decides how a change feels. Over time both shape **culture**, and culture decides what people do when nobody is watching. **Ethics** is the test of all three."
+   },
+   {
+    "id": "qualities",
+    "title": "Qualities, entrepreneurs and intrapreneurs",
+    "cards": [
+     "sbl-c01"
+    ],
+    "body": "Keep three ideas apart: a quality is part of someone's character, a style is an approach for a situation, and a task is a piece of work. Exam cases show behaviour, and you infer the quality from it. Admitting a mistake suggests accountability. Listening before deciding suggests openness. Then ask whether that quality suits what comes next. The same qualities drive entrepreneurs, who risk their own money, and intrapreneurs, who create something new with their employer's. An organisation that wants intrapreneurs must give them a small budget and forgive honest failure."
+   },
+   {
+    "id": "style",
+    "title": "Leading change",
+    "cards": [
+     "sbl-c02"
+    ],
+    "body": "No style is best everywhere. Look at time, danger, what staff know, how ready they are, and how much power the leader has. Little time and high danger point towards direction. Expert staff and a long timetable point towards participation. Most cases need a mixture: firm about what must happen, open about how. Chapter H returns to change as a process, so keep style (how the leader behaves) separate from stages (what happens in which order)."
+   },
+   {
+    "id": "culture",
+    "title": "Culture",
+    "cards": [
+     "sbl-c03"
+    ],
+    "body": "Culture is the set of assumptions that people no longer notice. The cultural web collects the clues: stories, symbols, routines and rituals, control systems, power structures and organisational structure. Read them together and ask what belief they share. Then ask whether that belief helps the strategy. Rewards are usually the strongest lever, because people believe what they are paid for. Leaders' own conduct comes next."
+   },
+   {
+    "id": "ethics",
+    "title": "Responsible leadership and ethics",
+    "cards": [
+     "sbl-c04"
+    ],
+    "body": "Responsible leaders ask who could be harmed and act before it happens, even when the law would allow less. Public value is the benefit that society receives, not only customers. Accountants also follow a code with five principles: integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. In a case, name the principle, point to the fact that threatens it, and say what should be done now."
+   },
+   {
+    "id": "threats",
+    "title": "Threats, conflicts and safeguards",
+    "cards": [
+     "sbl-c05"
+    ],
+    "body": "A threat is a reason to doubt that someone can judge fairly. The code's five are self-interest, self-review, advocacy, familiarity and intimidation. A conflict of interest is a situation and not an offence, so the usual answer is to declare it early and step aside. Match the safeguard to the size of the threat. The strongest safeguards change the situation, for example by separating duties or altering a bonus."
+   },
+   {
+    "id": "fraud",
+    "title": "Preventing fraud and bribery",
+    "cards": [
+     "sbl-c06"
+    ],
+    "body": "Prevention combines leaders' example, clear policies, checks on agents and suppliers, separated duties and a safe way to speak up. Unusual facts are warning signs and not proof. The careful order is report, protect evidence, investigate, act, then repair the control."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Intrapreneur:** someone who innovates inside an organisation, with its resources.\n- **Paradigm:** the shared assumption at the centre of the cultural web.\n- **Public value:** benefit to society as a whole.\n- **Safeguard:** an action that removes a threat or reduces it to an acceptable level.\n- **Tone from the top:** the example that leaders set."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent examiner's reports include leadership qualities and leadership styles for a change. Ethics can appear inside another task, such as one on e-marketing for a charity. The requirement is often narrow, so underline whether it asks for qualities, styles, responsibility or culture. Slides and briefing notes to a senior reader are common formats."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Listing styles or duties when qualities were asked for.\n- Using Lewin's stages to answer a question on style.\n- Sorting cultural clues without recommending a change.\n- Dropping the word \"responsible\" and describing good management.\n- Naming an awkward fact but not the threat, or accusing someone of fraud without evidence."
+   }
+  ]
+ },
+ {
+  "id": "B",
+  "title": "Governance and sustainability",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Governance is the way in which organisations are directed and controlled for the people they serve. Area B begins with a gap: the people who run an organisation are often not the people it belongs to. Everything else is a way to close that gap or to widen the view of who matters.\n\nRead the chapter as one argument. Managers act for others (**agency**). Those others include more than shareholders (**stakeholders** and **social responsibility**). They need honest information (**integrated reporting**). They also need a **board** that challenges, with committees and fair **pay**. Public bodies and charities follow the same logic without owners."
+   },
+   {
+    "id": "owners",
+    "title": "Owners, managers and approaches to governance",
+    "cards": [
+     "sbl-c07",
+     "sbl-c10"
+    ],
+    "body": "Start by naming the principal: shareholders, members, the public or a charity's cause. Then ask what managers might want instead, and what information the principal lacks. Institutional investors can press for improvement by talking to the chair, voting or selling. Rules set legal duties. Principles ask companies to comply or explain, which works when owners are active. The ICGN principles give an international baseline, so you need no single country's code. Ownership hints at the weakness: families lack outside challenge, scattered shareholders lack oversight, and co-operatives can struggle to agree."
+   },
+   {
+    "id": "stakeholders",
+    "title": "Stakeholders",
+    "cards": [
+     "sbl-c08"
+    ],
+    "body": "Mendelow's grid rates each party's power and its interest in this decision. Involve those high on both, keep powerful but uninterested parties satisfied, keep interested but weaker ones informed, and spend little effort on the rest. Every rating needs a reason, and ratings move when a group finds an ally. Low power never means that harm can be ignored."
+   },
+   {
+    "id": "responsibility",
+    "title": "Responsibility and reporting",
+    "cards": [
+     "sbl-c09",
+     "sbl-c11",
+     "sbl-c12"
+    ],
+    "body": "Social responsibility means owning the effects of the business on people and the environment, beyond the legal minimum. Begin with the largest impact and choose actions that can be checked. Inside the organisation, a management system, for example one that follows ISO 14000 or EMAS, turns promises into targets and records. For outsiders, an integrated report explains how six capitals create value and whether results can last. Its most useful idea is connectivity: showing how one fact causes another."
+   },
+   {
+    "id": "board",
+    "title": "The board and its committees",
+    "cards": [
+     "sbl-c13",
+     "sbl-c14",
+     "sbl-c15"
+    ],
+    "body": "A board sets direction, oversees managers and sets the tone. In a unitary board, executives and non-executives sit together. In a two-tier structure, a supervisory board watches a separate management board. Challenge depends on independence, useful information and a mix of experience. Committees look closely at sensitive matters: audit, pay, appointments and risk. The full board stays responsible. Smaller organisations may lack these committees, so check the exhibit."
+   },
+   {
+    "id": "pay",
+    "title": "Directors' pay",
+    "cards": [
+     "sbl-c16"
+    ],
+    "body": "Treat each part of a package as an instruction and ask what behaviour it rewards. Revenue bonuses reward size, long notice periods can reward failure, and shares held for several years reward patience. Compare pay only with similar organisations."
+   },
+   {
+    "id": "public",
+    "title": "Public bodies and charities",
+    "cards": [
+     "sbl-c17"
+    ],
+    "body": "Without owners, success means the mission. Economy is buying inputs well, efficiency is output for each input, and effectiveness is reaching the aim. In public bodies, officials advise and elected members decide."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Principal and agent:** the party served, and the manager acting for them.\n- **Comply or explain:** follow the code, or tell shareholders why not.\n- **Social footprint:** effects on people, good or bad.\n- **Connectivity:** showing how facts in a report affect one another.\n- **Self-review:** judging your own work."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "This area has more learning outcomes than any other, and recent reports return to it often: stakeholder power and interest, directors' pay, board diversity, the six capitals, integrated reporting and a responsible business committee. Requirements tend to be precise, for example one committee or one group of directors at one event."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Rating interest in the business and not in the decision.\n- Reciting agency theory, or listing all six capitals, without using them.\n- Sending pay to the nomination committee, or work to a committee that does not exist.\n- Offering share options to a charity.\n- Describing what non-executives should do and not judging what they did."
+   }
+  ]
+ },
+ {
+  "id": "C",
+  "title": "Strategy",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area C follows one journey: understand your position, choose a direction, and act on it. It contains more named models than any other area, and that is its danger. A model is a way to look. The marks are for what you see.\n\nThe models fit together. **PESTEL** and the **five forces** look outward. The **value chain** and **capability** look inward. **SWOT** joins the two. **Ansoff**, the portfolio matrices and the methods of growth help you to choose what comes next."
+   },
+   {
+    "id": "planning",
+    "title": "Planning, drift and scenarios",
+    "cards": [
+     "sbl-c18"
+    ],
+    "body": "Johnson, Scholes and Whittington describe position, choices and action as linked parts and not as strict steps. Drift is the slow gap that opens when an organisation keeps improving something that its customers are leaving. Scenarios test a plan against several believable futures. They are not forecasts, so look for actions that work in all of them and for early warning signs."
+   },
+   {
+    "id": "outside",
+    "title": "The world outside",
+    "cards": [
+     "sbl-c19",
+     "sbl-c20"
+    ],
+    "body": "PESTEL covers wide influences, from law to technology. Porter's Diamond explains why firms in one country grow strong: skills, demanding customers, good suppliers and close rivals. The five forces explain how much profit an industry lets its members keep. For any factor, say what changes, which part of this business it touches, how large it is, and what to do. Segmentation then divides customers by need, so that an organisation can choose whom to serve and how."
+   },
+   {
+    "id": "inside",
+    "title": "What the organisation can do",
+    "cards": [
+     "sbl-c21",
+     "sbl-c22"
+    ],
+    "body": "The value chain follows a product through the business and shows where value is added or lost, often in the links between activities. A value network adds suppliers and partners, and the information that should flow back. Threshold capabilities let you compete. Unique resources and core competences let you win, until rivals copy them. Knowledge in people's heads can be the most valuable and the least protected. SWOT brings the inside and the outside together, and should end in a ranked decision."
+   },
+   {
+    "id": "portfolio",
+    "title": "Managing a portfolio",
+    "cards": [
+     "sbl-c23"
+    ],
+    "body": "The BCG matrix uses market growth and relative share: your share divided by the largest rival's. Above 1 means that you lead. The public sector matrix uses need and support against ability to deliver. Both start a discussion about where money should go. Neither knows about links between products, so check before you cut."
+   },
+   {
+    "id": "growth",
+    "title": "Directions for growth",
+    "cards": [
+     "sbl-c24"
+    ],
+    "body": "Ansoff asks two questions: is the product new to us, and are the customers new to us? Each \"new\" adds risk. Advantage lasts longer when customers would lose something by leaving, which is called lock-in, and when the seven elements of the marketing mix support one another."
+   },
+   {
+    "id": "methods",
+    "title": "Methods and choosing between options",
+    "cards": [
+     "sbl-c25"
+    ],
+    "body": "An organisation can grow alone, buy another, or share the task through a joint venture, alliance, franchise or contract. Each trades speed, cost, control and risk in its own way. Test an option against strategy, stakeholders, money, skills and risk, then commit to one recommendation with conditions."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Strategic drift:** falling behind the environment through small, sensible steps.\n- **Substitute:** another way to meet the same need.\n- **Core competence:** something you do better than rivals and that is hard to copy.\n- **Relative market share:** your share over the largest rival's.\n- **Synergy:** an extra benefit hoped for when businesses combine."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Expect one large task here. Recent reports include judging an acquisition, choosing between two investments, comparing a joint venture with a franchise, and reviewing a portfolio of services. Models are usually not named in the requirement. You receive figures and opinions that disagree, and you must reach a view."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Using an outward-looking model for an internal question.\n- Naming a force without its strength or its effect on profit.\n- Calling a plan an \"opportunity\" in a SWOT.\n- Reading absolute share as if it were relative.\n- Turning one option's advantage into the other's disadvantage and expecting two marks.\n- Ending without a recommendation."
+   }
+  ]
+ },
+ {
+  "id": "D",
+  "title": "Risk",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Every strategy takes risks, so the aim is never to remove them all. Area D asks four questions in order. How much risk are we **willing** to take? What **could happen**, and how bad would it be? What will we **do** about it? And **who checks** that this is working?\n\nThe order matters. Without an appetite, nobody can say whether a risk is too large. Without a clear description, nobody can choose a response. Without checking, a response is only a hope. Area F picks up the last question in more detail."
+   },
+   {
+    "id": "appetite",
+    "title": "Appetite, culture and ownership",
+    "cards": [
+     "sbl-c26"
+    ],
+    "body": "Risk appetite is the risk that an organisation accepts to reach its goals, and it can differ by type: bold with new products, very careful with safety. Enterprise risk management looks across the whole organisation and links risk to strategy, so that one department's sensible choice does not harm another. A risk manager supports and advises, but whoever takes the decision owns its risk, and the board stays responsible overall. Awareness becomes part of the culture when it appears in meetings, appraisals and rewards, and when people who report problems are thanked and not blamed. Risks also change as an organisation grows, so an old list needs new eyes."
+   },
+   {
+    "id": "identify",
+    "title": "Finding and judging risks",
+    "cards": [
+     "sbl-c27"
+    ],
+    "body": "Write a risk as a chain: cause, event, consequence. \"We have one supplier\" is a condition. \"If that supplier fails, production stops within a week\" is a risk. Strategic risks come from the choices and assumptions behind the plan. Operational risks come from systems, processes and people as the work is done. Either kind may be severe. Score probability and impact to decide where to look first, record an owner in the register, and use a heat map to compare. Treat the scores as judgements. Look also for correlation, because risks that share a cause strike together. Climate change can raise several risks at the same time."
+   },
+   {
+    "id": "respond",
+    "title": "Responding to risk",
+    "cards": [
+     "sbl-c28"
+    ],
+    "body": "TARA gives four responses: transfer, avoid, reduce and accept. Good answers often combine them, since insurance pays money but does not repair a reputation. Begin with the cause, then give an action with a limit, an owner and a check. ALARP means reducing risk until a further step would cost far more than it is worth. Diversification helps only when the parts do not all suffer from the same event, so count the events and not the products."
+   },
+   {
+    "id": "assurance",
+    "title": "Lines of defence",
+    "cards": [
+     "sbl-c29"
+    ],
+    "body": "ACCA teaches four lines. People doing the work are the first. Management and specialist oversight is the second. Internal audit is the third, because it is independent of management. External audit is the fourth and looks mainly at the financial statements. An assurance map sets risks against these lines, showing where checks overlap and where a serious risk has only one thin line. The answer is often to move effort and not to add more."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Appetite:** the amount of risk an organisation is willing to accept.\n- **Residual risk:** what is left after controls.\n- **Risk register:** a record of risks, scores, responses and owners.\n- **Positive correlation:** risks that tend to strike together.\n- **ALARP:** as low as reasonably practicable.\n- **Assurance:** independent comfort that a control works."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent reports include operational risks with controls, reducing the risks of integrating an acquisition, and the risks of a cloud system. The requirement may ask for risks, for responses, or for both, so read it twice. Evaluation or commercial acumen is often the skill attached. A small table with risk, consequence and response can work well, provided that each cell contains full reasoning."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Repeating a condition as if it were a risk.\n- Describing risks at length when mitigation was asked for.\n- Offering \"improve training\" for every problem.\n- Placing internal audit in the second line.\n- Trusting a score because it is a number.\n- Treating insurance as a complete answer."
+   }
+  ]
+ },
+ {
+  "id": "E",
+  "title": "Technology and data",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area E is not a computing exam. It asks what a leader should do about technology: where it helps the strategy, what new risks it brings, and how to stay in control. You need enough understanding to judge a proposal, but not to build one.\n\nOne question connects the whole chapter: **what does this change for this organisation?** Cloud changes where systems live. Data changes what you can know. E-business changes how you deal with customers and suppliers. Each gain brings a new dependence, and that is why security closes the chapter."
+   },
+   {
+    "id": "cloud",
+    "title": "Cloud, mobile and smart technology",
+    "cards": [
+     "sbl-c30"
+    ],
+    "body": "Cloud services rent computing over the internet. The gains are flexible capacity, lower cost at the start and access from anywhere. The risks are dependence on a provider and a connection, data location, rising fees and difficulty in leaving. Mobile and smart devices send information from people and things as events happen. To test any claimed benefit, trace the path: what is measured, who learns it, and what they do differently. Compare costs over the same number of years, then ask how easily the difference could disappear."
+   },
+   {
+    "id": "data",
+    "title": "Data, AI and robotics",
+    "cards": [
+     "sbl-c31"
+    ],
+    "body": "Big data joins large and varied sources to find patterns. It is valuable only when it changes a decision, such as a price or a stock level. Two things that move together may share a cause, so test before you spend. AI learns from past data and can repeat past unfairness at speed, even if a sensitive item has been removed. A responsible leader tests results by group, keeps a human route for appeals and explains decisions. Robotics suits routine work, but a supplier's demonstration is not evidence about your own goods, so ask for a trial."
+   },
+   {
+    "id": "ebusiness",
+    "title": "E-business and e-marketing",
+    "cards": [
+     "sbl-c32"
+    ],
+    "body": "E-business uses technology in buying, selling and service. The 6 Is describe what is special about e-marketing: interactivity, intelligence, individualisation, integration, industry structure and independence of location. Start with the reason that customers already choose this organisation, and carry that online. A list of channels is not a strategy. Online, customers also shape the brand in public, so a quick and honest reply matters. With suppliers, a shared system should remove errors and offer them something useful as well."
+   },
+   {
+    "id": "security",
+    "title": "Controls and cyber security",
+    "cards": [
+     "sbl-c33"
+    ],
+    "body": "Information needs confidentiality, integrity and availability. General controls protect the whole environment, for example access rights and backups. Application controls sit inside a system, such as a check that a payment matches an order. Prefer layers: limit who can act, require a second approval, and keep a log. A backup counts only if it is kept elsewhere and has been restored in a test. After an attack, contain, investigate, inform, restore, then learn. A strategic response adds honesty with customers and ownership by the board."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Cloud computing:** storage, software or power rented over the internet.\n- **Analytics:** turning data into insight for a decision.\n- **Machine learning:** software that finds patterns from examples.\n- **General control:** protects the whole IT environment.\n- **Application control:** works inside one system.\n- **Availability:** information can be used when it is needed."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent reports include cloud benefits and risks, disruptive technology, e-marketing, a data breach and layers of IT security. Slides with notes and briefing papers are common. The reader is usually a board with limited technical knowledge, so explain in plain words and spend your time on consequences."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Writing about technology in general.\n- Covering only cyber risk when all risks were asked for.\n- Promising savings that the case does not support.\n- Forgetting ethics: consent, fairness, jobs and accountability.\n- Giving password rules when a strategic response was needed."
+   }
+  ]
+ },
+ {
+  "id": "F",
+  "title": "Control and audit",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area F asks how leaders know that the organisation is doing what they think it is doing. It moves outward in three steps: the **controls** themselves, the **internal audit** that tests them, and the **report** that tells shareholders about both.\n\nIt connects with area D, which chose the responses to risk, and with area B, which set up the audit committee. If a case shows a messy process, a weak auditor and a confident statement to shareholders, all three steps have failed together, and your answer can show how one failure led to the next."
+   },
+   {
+    "id": "controls",
+    "title": "Internal control and its weaknesses",
+    "cards": [
+     "sbl-c34"
+    ],
+    "body": "Internal control helps an organisation to run properly, report reliably and obey the law. COSO describes five parts. The **control environment** is the example set by leaders. **Risk assessment** finds what could go wrong. **Control activities** are the checks, such as separating duties. **Information and communication** gets the right facts to people in time. **Monitoring** confirms that all of this still works.\n\nIn a case, build each point in three parts: weakness, implication, recommendation. The implication is what could be lost, and it tells you whether your control is the right one. For cash, look for two independent records that can be compared. Keep the cost in proportion to what is at risk, and repair the system without blaming people."
+   },
+   {
+    "id": "audit",
+    "title": "Internal audit and independence",
+    "cards": [
+     "sbl-c35"
+    ],
+    "body": "Internal audit serves the organisation, with a wide scope: risk, controls, efficiency and compliance. External audit gives shareholders an opinion on the financial statements. The need for internal audit grows with size, distance, complexity, regulation and past failures. It may be done by employees or by an outside firm.\n\nIts value depends on independence. Ask who sets the auditor's pay, approves the plan and sees the report first. If a manager who is audited holds that power, move it to the audit committee. An auditor who designs or runs a control can no longer test it. Managers may decline a recommendation, but they should record a reason, choose another step if one is needed, and own the risk that remains."
+   },
+   {
+    "id": "reporting",
+    "title": "Reporting on control",
+    "cards": [
+     "sbl-c44"
+    ],
+    "body": "Shareholders cannot see inside, so the board reports on how it reviews risk and control, what internal audit covers, which serious weaknesses were found and what was done. Honesty about a weakness builds more trust than silence, particularly if the truth later comes out. Never promise that nothing will go wrong, because controls give reasonable assurance only.\n\nThe same care applies to published sustainability figures. Follow each figure back to its source and ask whether the person who supplies it gains from the answer. Control it there, with automatic readings or a surprise check, before you add checks later in the chain."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Separation of duties:** no one person starts, approves and records a transaction.\n- **Implication:** what could happen because of a weakness.\n- **Preventive and detective controls:** the first stop a problem, and the second find it.\n- **Reasonable assurance:** strong comfort, but not certainty.\n- **Self-review threat:** checking work that you did or designed.\n- **Compliance:** following laws, rules and policies."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent reports include five control weaknesses in one process, and threats to an internal auditor's independence. Evidence often comes as audit findings or a description of daily routine. The reader may be the audit committee or an operations manager. Count your weaknesses against the marks, choose the most serious, and give each its own implication and its own control."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Leaving out the implication.\n- Offering one general control for every weakness.\n- Calling staff careless instead of fixing the process.\n- Confusing internal with external audit.\n- Recommending extreme steps, such as replacing the whole audit team.\n- Writing the control report when you were asked why it is needed."
+   }
+  ]
+ },
+ {
+  "id": "G",
+  "title": "Finance",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area G is lighter on calculation than earlier finance exams and heavier on judgement. The numbers are usually simple: a percentage, a margin, a gearing ratio, a variance. Marks come from what you say next.\n\nThe chapter answers four questions that a board would ask. How are we **doing**? How shall we **pay** for the plan? Is this **investment** sensible? And how do we keep **costs** under control day by day? One habit serves all four: state the number, give a reason, explain the implication, and link it to an objective."
+   },
+   {
+    "id": "performance",
+    "title": "Reading performance",
+    "cards": [
+     "sbl-c36"
+    ],
+    "body": "Critical success factors are the few things that an organisation must do well. Key performance indicators measure them. A good indicator measures what customers feel and not what is easy to count.\n\nCompare figures with last year, with a target or with similar organisations. Profit is an amount and margin is a rate, so they can move in opposite directions. When a business is growing, divide by sites, customers or staff, since a rising total can hide a weaker average. Read two measures together: discounts may lift occupancy and lower loyalty at the same time. Then say what is likely to happen next."
+   },
+   {
+    "id": "finance",
+    "title": "Raising finance",
+    "cards": [
+     "sbl-c37"
+    ],
+    "body": "Work out the whole need first: the asset, working capital, training and something for delay, less any cash released. Then match sources to it. Debt must be serviced and raises gearing. A rights issue brings in equity from existing shareholders and lowers gearing. Sale and leaseback releases cash now in return for years of rent and no share in any rise in value. Say which gearing formula you use, and check any limit agreed with lenders. Consider the tax and reporting effects of a choice as well."
+   },
+   {
+    "id": "invest",
+    "title": "Judging an investment",
+    "cards": [
+     "sbl-c37"
+    ],
+    "body": "A positive net present value is only as good as its assumptions. Find the one that matters most, ask whether it is realistic, and suggest a test with a slower start or higher cost. If no cost of capital is given, do not invent one. Discuss the size, timing and certainty of the cash flows, and say what is missing. Financial results should sit beside strategy, risk and stakeholders in your judgement."
+   },
+   {
+    "id": "costs",
+    "title": "The finance team, budgets and variances",
+    "cards": [
+     "sbl-c38"
+    ],
+    "body": "Automation is moving finance from processing towards advice. Business partners work beside managers, while shared centres or outside providers handle routine tasks. Freed time has value only if people are trained to use it.\n\nBudgets set expectations, and variances show where reality differed. Adjust the budget to the real level of activity before you judge a manager. Split a total variance into price and usage, because a small total may hide two large movements with one cause. A saving in one department can become a cost in another, so look for returns, waste or complaints before praising it."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Margin:** profit as a percentage of revenue.\n- **Gearing:** the share of long-term finance that comes from debt.\n- **Rights issue:** new shares offered to existing shareholders.\n- **Net present value:** cash flows adjusted for time, less the cost.\n- **Sensitivity:** how much a result changes if an assumption is wrong.\n- **Flexed budget:** a budget adjusted to the actual level of activity."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent reports include performance against objectives, a choice of three finance sources, and a comparison of two investments. Tables are short and sometimes contain more than you need. Choose the figures that matter for the decision. If your calculation is wrong but your comments follow from it, ACCA's own-figure rule can still give you credit."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Writing \"revenue fell by 6%\" and stopping.\n- Confusing profit with margin.\n- Saying that a rights issue leaves gearing unchanged.\n- Inventing a discount rate.\n- Calling every favourable variance good news.\n- Calculating everything and leaving no time to comment."
+   }
+  ]
+ },
+ {
+  "id": "H",
+  "title": "Success, change and projects",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Area H is about making a strategy happen. A plan can be right and still fail because the structure does not fit, people lack skills, a process is slow, change is badly led or a project loses its way. This chapter takes those five causes in turn.\n\nUse it as a diagnosis. When a case shows a plan in trouble, ask whether the cause lies in **structure and people**, in **innovation**, in **processes**, in **change** or in the **project**. The remedy then follows from the cause and not from your favourite model."
+   },
+   {
+    "id": "structure",
+    "title": "Structure, talent and POPIT",
+    "cards": [
+     "sbl-c39"
+    ],
+    "body": "Structure should follow what the strategy asks of people. Grouping by skill saves money and keeps experts together. Grouping by customer gives each customer an owner, but repeats some costs. A mixture often works best. Talent management becomes strategic when you can say which people matter, why they leave, and what would keep them. POPIT reminds you that people, organisation, processes and information technology must change together. New software alone rarely cures an old way of working."
+   },
+   {
+    "id": "innovation",
+    "title": "Disruption and innovation",
+    "cards": [
+     "sbl-c41"
+    ],
+    "body": "A disruptive technology takes first the customers who can switch easily. So divide customers, judge how much profit is exposed, and look for something that you have and the newcomer lacks. Avoid both panic and complacency. Judge an innovation by whether it moves one of the strategy's aims, with a comparison group. Downloads and visits show interest and nothing more. With cryptocurrency, a thin margin and a period of holding are a dangerous pair."
+   },
+   {
+    "id": "process",
+    "title": "Excellence and process redesign",
+    "cards": [
+     "sbl-c42"
+    ],
+    "body": "Baldrige reviews the whole organisation, from leadership to results, and is most useful for its links. Harmon's matrix asks how important a process is to the strategy and how complex it is, which tells you whether to improve, automate, buy or stop. To redesign, set the aim, map and measure, find causes, compare designs, test at one site, then extend. Remove useless steps before you automate anything."
+   },
+   {
+    "id": "change",
+    "title": "Managing strategic change",
+    "cards": [
+     "sbl-c43"
+    ],
+    "body": "First describe the change: limited or fundamental, gradual or fast. Then read the context, using Balogun and Hope Hailey's eight features. Keep three apart: capability is skill, capacity is resources, and readiness is belief. Each feature should alter your plan. Lewin's stages help you to order the actions: give people a reason to leave the old way, support the move, then change rewards and job descriptions so that it lasts."
+   },
+   {
+    "id": "projects",
+    "title": "Projects",
+    "cards": [
+     "sbl-c40"
+    ],
+    "body": "A project is held between scope, time and cost. Move one and another must move, so show the client the choice. The business case explains why the project is worth doing, with solid benefits in the sum and softer ones described. The initiation document fixes what, who and how. The sponsor backs and funds it, and the manager runs it and manages its risks. Afterwards, one review asks how the project was run, and a later one asks whether the benefits arrived."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **POPIT:** people, organisation, processes and information technology.\n- **Disruptive technology:** one that changes how a need is met.\n- **Unfreeze and refreeze:** create the reason to move, then make the new way normal.\n- **Triple constraint:** scope, time and cost.\n- **Business case:** the reasons, costs, benefits and risks of a project."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Recent reports include supporting staff through a system change, contextual features, talent management, disruptive technology and a critique of a project manager's job description. Questions on change are precise. They may ask for context, for style or for actions, and each needs a different answer. Commercial acumen is often attached, so every step must be possible for this organisation."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Describing the change when its context was asked for.\n- Using Lewin's stages as headings with no actions below them.\n- Blaming software before looking at people and processes.\n- Automating a step that should be removed.\n- Saying that the project manager has no responsibility for risk.\n- Treating a project finished on time as a success without checking its benefits."
+   }
+  ]
+ },
+ {
+  "id": "I",
+  "title": "Professional skills and exam technique",
+  "sections": [
+   {
+    "id": "covers",
+    "title": "What this chapter covers",
+    "body": "Twenty of the 100 marks are for professional skills, and the way in which you write affects many of the other 80. This chapter covers how marks are earned, how to read a requirement, and what each of the five skills looks like on the page.\n\nThe ideas form one routine. Read the requirement, choose the evidence, write developed points, and let the named skill shape how you write them. A skill is not a separate paragraph at the end. It is the manner in which the whole answer is written."
+   },
+   {
+    "id": "points",
+    "title": "How a point earns marks",
+    "types": [
+     "upgrade",
+     "flaw"
+    ],
+    "body": "About one mark goes to a relevant point that is applied to the case, and a well-developed point can earn two. To develop a point, add why it matters here or what follows from it. Copying an exhibit earns nothing. Naming a model earns nothing. Saying the same thing twice, or turning one option's advantage into the other's disadvantage, earns one mark at most. Before you write, plan as many separate ideas as there are marks to cover, and spread them over the headings."
+   },
+   {
+    "id": "requirement",
+    "title": "Decoding the requirement",
+    "types": [
+     "decode"
+    ],
+    "body": "Mark five things: the verb, the object, the reader, the format and any limit. \"Evaluate\" needs both sides and a judgement. \"Discuss\" needs arguments for and against. \"Recommend\" needs actions with reasons. The object is where most answers go wrong, for example describing risks when responses were asked for. The limit tells you what to leave out. If a sentence would suit another requirement better, leave it out."
+   },
+   {
+    "id": "evidence",
+    "title": "Choosing evidence and time",
+    "types": [
+     "exhibit"
+    ],
+    "body": "Decide what would prove your point before you search the exhibits. Notice who wrote each one and what they want. Plan about 30 minutes of the exam for reading and planning, which leaves about 1.65 minutes to write for each mark. Move on when a part's time is up, because the first marks in the next part are easier to earn than the last ones in this part."
+   },
+   {
+    "id": "communication",
+    "title": "Communication",
+    "skill": "communication",
+    "body": "Write for the named reader, in the format requested, in plain words. On slides, use a few short points and put the reasoning in the notes. To persuade, begin with what this reader worries about and answer it."
+   },
+   {
+    "id": "commercial",
+    "title": "Commercial acumen",
+    "skill": "commercial",
+    "body": "Offer solutions that this organisation could carry out with its money, people and time. Say who does what, by when, and how anyone will know that it worked. Think about the effect on other parts of the business."
+   },
+   {
+    "id": "analysis",
+    "title": "Analysis",
+    "skill": "analysis",
+    "body": "Connect facts, often from different exhibits, and explain what the connection shows. Move from the number to its reason and its implication. Look for the shared cause behind two results."
+   },
+   {
+    "id": "scepticism",
+    "title": "Scepticism",
+    "skill": "scepticism",
+    "body": "Accept what is sound, then test the step that is not. Use a four-part frame: claim, doubt, evidence, consequence. Write statements, because examiners give no marks for a list of questions. Stay courteous, and do not attack motives."
+   },
+   {
+    "id": "evaluation",
+    "title": "Evaluation",
+    "skill": "evaluation",
+    "body": "Weigh costs, benefits and risks fairly, decide which matter most, and commit to a judgement. Say what would change your mind. A list for and a list against, with no weighing, is not an evaluation."
+   },
+   {
+    "id": "terms",
+    "title": "Key terms",
+    "body": "- **Requirement:** what you have been asked to do.\n- **Developed point:** a point with its significance or consequence.\n- **Pre-seen:** background on the case, released two weeks before the exam.\n- **Own-figure rule:** credit for correct reasoning that follows from an earlier slip."
+   },
+   {
+    "id": "exam",
+    "title": "How it is examined",
+    "body": "Each skill is tested once, for four marks, and attached to a named part of a task. Reports show scepticism most often as an email, and communication as slides, a report or briefing notes. Marks for skills tend to follow the quality of the technical answer, so polished writing with little content does not score well."
+   },
+   {
+    "id": "mistakes",
+    "title": "Common mistakes",
+    "body": "- Listing questions in a sceptical email.\n- Notes that repeat the slide.\n- Forgetting the reader, or using a harsh tone about colleagues.\n- Ending an evaluation with \"there are pros and cons\".\n- Leaving the last part blank because an earlier one ran over."
+   }
+  ]
+ }
+]

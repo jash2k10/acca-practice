@@ -61,5 +61,6 @@
   "I": ["I1a","I1b","I1c","I2a","I2b","I2c","I3a","I3b","I3c","I4a","I4b","I4c","I5a","I5b","I5c"],
   "J": ["J1","J2","J3","J4"]
  },
- "expected": { "cards": 44, "questions": 179, "questionsPerCard": [4, 6], "tasks": 12, "cases": 3, "mocks": 1, "skillMarksEach": 4, "numericRange": [12, 20], "cardWords": [130, 260], "preseenWords": [2300, 2800] }
+ "expected": { "cards": 44, "questions": 179, "questionsPerCard": [4, 6], "tasks": 12, "cases": 3, "mocks": 1, "skillMarksEach": 4, "numericRange": [12, 20], "cardWords": [130, 260], "preseenWords": [2300, 2800], "chapterWords": [500, 850],
+  "explain": { "idea": [60, 110], "reasoning": [45, 110], "exam": [18, 50], "remember": [4, 22], "total": [150, 250], "maxShared": 0.15 } }
 }

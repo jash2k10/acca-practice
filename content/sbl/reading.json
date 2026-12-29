@@ -1,0 +1,768 @@
+{
+ "checked": "2026-12-29",
+ "links": [
+  {
+   "id": "acca-responsible-leadership",
+   "source": "ACCA",
+   "text": "Responsible leadership",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/responsible-leadership.html",
+   "codes": [
+    "A1c",
+    "A3a"
+   ]
+  },
+  {
+   "id": "acca-culture-and-configuration",
+   "source": "ACCA",
+   "text": "Culture and configuration",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/culture-and-configuration.html",
+   "codes": [
+    "A2a",
+    "A2c",
+    "A2d",
+    "H1a"
+   ]
+  },
+  {
+   "id": "acca-ethical-decision-making",
+   "source": "ACCA",
+   "text": "Ethical decision making",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/ethical-decision-making.html",
+   "codes": [
+    "A3c"
+   ]
+  },
+  {
+   "id": "acca-environmental-and-sustainability",
+   "source": "ACCA",
+   "text": "Environmental and sustainability issues",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/environmental-and-sustainability.html",
+   "codes": [
+    "B2c",
+    "B4e"
+   ]
+  },
+  {
+   "id": "acca-all-about-stakeholders-part-1",
+   "source": "ACCA",
+   "text": "All about stakeholders, part 1",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/all-about-stakeholders-part-1.html",
+   "codes": [
+    "B2a",
+    "B2b",
+    "B4a"
+   ]
+  },
+  {
+   "id": "acca-all-about-stakeholders-part-2",
+   "source": "ACCA",
+   "text": "All about stakeholders, part 2",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/all-about-stakeholders-part-2.html",
+   "codes": [
+    "B2c"
+   ]
+  },
+  {
+   "id": "acca-corporate-governance-inside-out",
+   "source": "ACCA",
+   "text": "Corporate governance from the inside out",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/corporate-governance-inside-out.html",
+   "codes": [
+    "B1a",
+    "B1b",
+    "B3b",
+    "B5a",
+    "B5f"
+   ]
+  },
+  {
+   "id": "acca-diversifying-the-board",
+   "source": "ACCA",
+   "text": "Diversifying the board: a step towards better governance",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/diversifying-the-board.html",
+   "codes": [
+    "B5e"
+   ]
+  },
+  {
+   "id": "acca-independence-as-a-concept-in-corporate-governance",
+   "source": "ACCA",
+   "text": "Independence as a concept in corporate governance",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/independence-as-a-concept-in-corporate-governance.html",
+   "codes": [
+    "A3d",
+    "B5c",
+    "F2b"
+   ]
+  },
+  {
+   "id": "acca-public-sector-governance-part-1",
+   "source": "ACCA",
+   "text": "Public sector governance",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/public-sector-governance-part-1.html",
+   "codes": [
+    "B6b",
+    "B6c",
+    "B6d"
+   ]
+  },
+  {
+   "id": "acca-the-integrated-report-framework",
+   "source": "ACCA",
+   "text": "The integrated report framework",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/the-integrated-report-framework.html",
+   "codes": [
+    "B4b",
+    "B4c"
+   ]
+  },
+  {
+   "id": "acca-rea",
+   "source": "ACCA",
+   "text": "Environmental auditing",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/rea.html",
+   "codes": [
+    "B4d"
+   ]
+  },
+  {
+   "id": "acca-growing-in-partnership",
+   "source": "ACCA",
+   "text": "Growing in partnership",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/growing-in-partnership.html",
+   "codes": [
+    "C5f",
+    "H1b"
+   ]
+  },
+  {
+   "id": "acca-segmentation",
+   "source": "ACCA",
+   "text": "Market segmentation: a strategic analysis and positioning tool",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/segmentation.html",
+   "codes": [
+    "C3b"
+   ]
+  },
+  {
+   "id": "acca-the-strategic-planning-process-part-1",
+   "source": "ACCA",
+   "text": "The strategic planning process, part 1",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/the-strategic-planning-process-part-1.html",
+   "codes": [
+    "C1b",
+    "C2a",
+    "C3a"
+   ]
+  },
+  {
+   "id": "acca-the-strategic-planning-process-part-2",
+   "source": "ACCA",
+   "text": "The strategic planning process, part 2",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/the-strategic-planning-process-part-2.html",
+   "codes": [
+    "C5a",
+    "C5e"
+   ]
+  },
+  {
+   "id": "acca-defence-assurance-mapping",
+   "source": "ACCA",
+   "text": "Four lines of defence and assurance mapping",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/defence-assurance-mapping.html",
+   "codes": [
+    "D2g"
+   ]
+  },
+  {
+   "id": "acca-strategic-and-operational-risks",
+   "source": "ACCA",
+   "text": "Strategic and operational risks",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/strategic-and-operational-risks.html",
+   "codes": [
+    "D1d",
+    "D1g"
+   ]
+  },
+  {
+   "id": "acca-coso-enterprise-risk-management-framework",
+   "source": "ACCA",
+   "text": "COSO’s enterprise risk management framework",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/coso-enterprise-risk-management-framework.html",
+   "codes": [
+    "D1b",
+    "D1e",
+    "D2e"
+   ]
+  },
+  {
+   "id": "acca-applications-of-new-tech-3",
+   "source": "ACCA",
+   "text": "Applications of new technology, part 3 (cloud computing)",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/applications-of-new-tech-3.html",
+   "codes": [
+    "E1a",
+    "E1b",
+    "E1c"
+   ],
+   "not": [
+    "sbl-q119"
+   ]
+  },
+  {
+   "id": "acca-iot",
+   "source": "ACCA",
+   "text": "Getting connected to the Internet of Things",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/iot.html",
+   "codes": [
+    "E1b"
+   ],
+   "not": [
+    "sbl-q118",
+    "sbl-q120"
+   ]
+  },
+  {
+   "id": "acca-intelligent-agents",
+   "source": "ACCA",
+   "text": "A world of intelligent agents (AI and robotics)",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/intelligent-agents.html",
+   "codes": [
+    "E3a",
+    "E3b"
+   ]
+  },
+  {
+   "id": "acca-big-data-sbl",
+   "source": "ACCA",
+   "text": "Applying big data and data analytics in Strategic Business Leader",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/big-data-sbl.html",
+   "codes": [
+    "E2a",
+    "E2b",
+    "E2c"
+   ]
+  },
+  {
+   "id": "acca-e-marketing",
+   "source": "ACCA",
+   "text": "Principles and application of e-marketing in SBL",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/e-marketing.html",
+   "codes": [
+    "E4c"
+   ]
+  },
+  {
+   "id": "acca-e-commerce",
+   "source": "ACCA",
+   "text": "E-commerce",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/e-commerce.html",
+   "codes": [
+    "E4a",
+    "E4b",
+    "E4e"
+   ]
+  },
+  {
+   "id": "acca-cybersecurity",
+   "source": "ACCA",
+   "text": "Cyber security and the strategic business leader",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/cybersecurity.html",
+   "codes": [
+    "E5a",
+    "E5c",
+    "E5d"
+   ]
+  },
+  {
+   "id": "acca-internal-audit",
+   "source": "ACCA",
+   "text": "Internal audit",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/internal-audit.html",
+   "codes": [
+    "F2a",
+    "F2b",
+    "F2c"
+   ]
+  },
+  {
+   "id": "acca-fin-analysis",
+   "source": "ACCA",
+   "text": "Financial analysis in Strategic Business Leader",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/fin-analysis.html",
+   "codes": [
+    "G2f"
+   ]
+  },
+  {
+   "id": "acca-performance-appraisal",
+   "source": "ACCA",
+   "text": "Assessing organisation performance",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/performance-appraisal.html",
+   "codes": [
+    "G2f"
+   ],
+   "also": [
+    "sbl-q145",
+    "sbl-q146"
+   ]
+  },
+  {
+   "id": "acca-performance-indicators",
+   "source": "ACCA",
+   "text": "Performance indicators",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/performance-indicators.html",
+   "codes": [
+    "H4b"
+   ]
+  },
+  {
+   "id": "acca-baldridge",
+   "source": "ACCA",
+   "text": "The Baldrige performance excellence model",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/baldridge.html",
+   "codes": [
+    "H4a"
+   ],
+   "not": [
+    "sbl-q156"
+   ]
+  },
+  {
+   "id": "acca-cryptocurrencies",
+   "source": "ACCA",
+   "text": "Cryptocurrencies",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/cryptocurrencies.html",
+   "codes": [],
+   "also": [
+    "sbl-q168"
+   ],
+   "cards": [
+    "sbl-c41"
+   ]
+  },
+  {
+   "id": "acca-project-doc-roles-responsibilities",
+   "source": "ACCA",
+   "text": "Project documentation, roles and responsibilities",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/project-doc-roles-responsibilities.html",
+   "codes": [
+    "H6c",
+    "H6e"
+   ]
+  },
+  {
+   "id": "acca-successful-project-management",
+   "source": "ACCA",
+   "text": "Planning for success: successful project management",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/successful-project-management.html",
+   "codes": [
+    "H6b",
+    "H6f",
+    "H6g"
+   ],
+   "not": [
+    "sbl-q160"
+   ]
+  },
+  {
+   "id": "acca-sbl-models-frameworks",
+   "source": "ACCA",
+   "text": "Models and frameworks in SBL exams",
+   "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/sbl-models-frameworks.html",
+   "codes": [],
+   "sections": [
+    "I-points"
+   ]
+  },
+  {
+   "id": "acca-essentials",
+   "source": "ACCA",
+   "text": "SBL essentials on one page",
+   "url": "https://www.accaglobal.com/uk/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/introduction/intro-to-strategic-business-leader-sbl-essentials-on-one-page.html",
+   "codes": [],
+   "sections": [
+    "I-exam"
+   ]
+  },
+  {
+   "id": "ot-1",
+   "source": "OpenTuition",
+   "text": "Chapter 1: Professionalism, ethical codes and the public interest",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-1-professionalism-ethical-codes-and-the-public-interest/",
+   "codes": [
+    "A3b",
+    "A3d"
+   ]
+  },
+  {
+   "id": "ot-2",
+   "source": "OpenTuition",
+   "text": "Chapter 2: Fraud, bribery, whistle-blowing and company ethics",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-2-fraud-bribery-whistle-blowing-and-company-ethics/",
+   "codes": [
+    "A3c",
+    "A3e"
+   ]
+  },
+  {
+   "id": "ot-3",
+   "source": "OpenTuition",
+   "text": "Chapter 3: Governance",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-3-governance/",
+   "codes": [
+    "B1a",
+    "B5b",
+    "B5c",
+    "B5f",
+    "B5g"
+   ]
+  },
+  {
+   "id": "ot-4",
+   "source": "OpenTuition",
+   "text": "Chapter 4: Integrated reporting",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-4-integrated-reporting/",
+   "codes": [
+    "B4c",
+    "B4e",
+    "B4f"
+   ],
+   "not": [
+    "sbl-q161"
+   ]
+  },
+  {
+   "id": "ot-6",
+   "source": "OpenTuition",
+   "text": "Chapter 6: Strategic planning models",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-6-strategic-planning-models/",
+   "codes": [
+    "C1b"
+   ]
+  },
+  {
+   "id": "ot-9",
+   "source": "OpenTuition",
+   "text": "Chapter 9: Environmental analysis",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-9-environmental-analysis/",
+   "codes": [
+    "C2a",
+    "C2b",
+    "C2c",
+    "C2d",
+    "C2e"
+   ]
+  },
+  {
+   "id": "ot-10",
+   "source": "OpenTuition",
+   "text": "Chapter 10: Competitor analysis: Porter’s five forces",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-10-competitor-analysis-porters-five-forces/",
+   "codes": [
+    "C3a"
+   ]
+  },
+  {
+   "id": "ot-11",
+   "source": "OpenTuition",
+   "text": "Chapter 11: Capabilities",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-11-capabilities/",
+   "codes": [
+    "C4a",
+    "C4b"
+   ]
+  },
+  {
+   "id": "ot-12",
+   "source": "OpenTuition",
+   "text": "Chapter 12: Internal analysis",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-12-internal-analysis/",
+   "codes": [
+    "C3c",
+    "C3d",
+    "C5d"
+   ],
+   "not": [
+    "sbl-q092"
+   ]
+  },
+  {
+   "id": "ot-13",
+   "source": "OpenTuition",
+   "text": "Chapter 13: SWOT analysis",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-13-swot-analysis/",
+   "codes": [
+    "C4d"
+   ]
+  },
+  {
+   "id": "ot-14",
+   "source": "OpenTuition",
+   "text": "Chapter 14: Determining strategy",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-14-determining-strategy/",
+   "codes": [
+    "C5e"
+   ]
+  },
+  {
+   "id": "ot-16",
+   "source": "OpenTuition",
+   "text": "Chapter 16: Methods of growth",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-16-methods-of-growth/",
+   "codes": [
+    "C5f"
+   ]
+  },
+  {
+   "id": "ot-17",
+   "source": "OpenTuition",
+   "text": "Chapter 17: Strategic choice",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-17-strategic-choice/",
+   "codes": [
+    "C5a"
+   ]
+  },
+  {
+   "id": "ot-18",
+   "source": "OpenTuition",
+   "text": "Chapter 18: The types of risk facing an organisation",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-18-the-types-of-risk-facing-an-organisation/",
+   "codes": [
+    "D1d",
+    "D1e",
+    "D2f"
+   ]
+  },
+  {
+   "id": "ot-19",
+   "source": "OpenTuition",
+   "text": "Chapter 19: Responses to risk",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-19-responses-to-risk/",
+   "codes": [
+    "D2b",
+    "D2e",
+    "D2g"
+   ]
+  },
+  {
+   "id": "ot-20",
+   "source": "OpenTuition",
+   "text": "Chapter 20: Enterprise risk management",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-20-enterprise-risk-management/",
+   "codes": [
+    "D1b"
+   ]
+  },
+  {
+   "id": "ot-21",
+   "source": "OpenTuition",
+   "text": "Chapter 21: Data, information, knowledge and IT",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-21-data-information-knowledge-and-it/",
+   "codes": [
+    "C4c",
+    "E1a",
+    "E1b"
+   ]
+  },
+  {
+   "id": "ot-22",
+   "source": "OpenTuition",
+   "text": "Chapter 22: Controls in IT systems",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-22-controls-in-it-systems/",
+   "codes": [
+    "E5a",
+    "E5b",
+    "E5d"
+   ]
+  },
+  {
+   "id": "ot-23",
+   "source": "OpenTuition",
+   "text": "Chapter 23: The Internet, e-business, big data, robotics and artificial intelligence",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-23-the-internet-e-business-big-data-robotics-and-artificial-intelligence/",
+   "codes": [
+    "E2b",
+    "E3a",
+    "E3b",
+    "E4c",
+    "E4d"
+   ]
+  },
+  {
+   "id": "ot-24",
+   "source": "OpenTuition",
+   "text": "Chapter 24: Marketing",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-24-marketing/",
+   "codes": [
+    "C3b",
+    "C5c"
+   ],
+   "not": [
+    "sbl-q095",
+    "sbl-q096"
+   ]
+  },
+  {
+   "id": "ot-25",
+   "source": "OpenTuition",
+   "text": "Chapter 25: Finance",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-25-finance/",
+   "codes": [
+    "G2b"
+   ],
+   "not": [
+    "sbl-q145",
+    "sbl-q147"
+   ]
+  },
+  {
+   "id": "ot-26",
+   "source": "OpenTuition",
+   "text": "Chapter 26: Organisational audit and control",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-26-organisational-audit-and-control/",
+   "codes": [
+    "F1a",
+    "F1c",
+    "F2b",
+    "F3a",
+    "F3b"
+   ]
+  },
+  {
+   "id": "ot-27",
+   "source": "OpenTuition",
+   "text": "Chapter 27: Budgeting and standard costing",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-27-budgeting-and-standard-costing/",
+   "codes": [
+    "G3b"
+   ],
+   "not": [
+    "sbl-q150"
+   ]
+  },
+  {
+   "id": "ot-28",
+   "source": "OpenTuition",
+   "text": "Chapter 28: Capital rationing and sensitivity analysis",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-28-capital-rationing-and-sensitivity-analysis/",
+   "codes": [
+    "G2c"
+   ],
+   "not": [
+    "sbl-q179"
+   ]
+  },
+  {
+   "id": "ot-30",
+   "source": "OpenTuition",
+   "text": "Chapter 30: Ratio analysis",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-30-ratio-analysis/",
+   "codes": [
+    "G2f"
+   ],
+   "also": [
+    "sbl-q145",
+    "sbl-q146"
+   ],
+   "not": [
+    "sbl-q144"
+   ]
+  },
+  {
+   "id": "ot-32",
+   "source": "OpenTuition",
+   "text": "Chapter 32: The purpose and process of management and leadership",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-32-the-purpose-and-process-of-management-and-leadership/",
+   "codes": [
+    "A1a",
+    "A1b",
+    "A2b"
+   ]
+  },
+  {
+   "id": "ot-33",
+   "source": "OpenTuition",
+   "text": "Chapter 33: Corporate culture",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-33-corporate-culture/",
+   "codes": [
+    "A2a",
+    "A2c",
+    "A2d"
+   ]
+  },
+  {
+   "id": "ot-34",
+   "source": "OpenTuition",
+   "text": "Chapter 34: Organisational structure",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-34-organisational-structure/",
+   "codes": [
+    "H1a"
+   ],
+   "not": [
+    "sbl-q156"
+   ]
+  },
+  {
+   "id": "ot-35",
+   "source": "OpenTuition",
+   "text": "Chapter 35: Outsourcing, shared services and disruptive technologies",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-35-outsourcing-shared-services-and-disruptive-technologies/",
+   "codes": [
+    "G1b",
+    "H2a",
+    "H5c"
+   ],
+   "not": [
+    "sbl-q168"
+   ]
+  },
+  {
+   "id": "ot-36",
+   "source": "OpenTuition",
+   "text": "Chapter 36: Process change and the pursuit of excellence",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-36-process-change-and-the-pursuit-of-excellence/",
+   "codes": [
+    "H3b",
+    "H4a"
+   ]
+  },
+  {
+   "id": "ot-37",
+   "source": "OpenTuition",
+   "text": "Chapter 37: Classification of business process changes",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-37-classification-of-business-process-changes/",
+   "codes": [
+    "H5b",
+    "H5d"
+   ],
+   "not": [
+    "sbl-q154"
+   ]
+  },
+  {
+   "id": "ot-38",
+   "source": "OpenTuition",
+   "text": "Chapter 38: Change management",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-38-change-management/",
+   "codes": [
+    "H5f",
+    "H5g"
+   ]
+  },
+  {
+   "id": "ot-39",
+   "source": "OpenTuition",
+   "text": "Chapter 39: Project management",
+   "url": "https://opentuition.com/acca/sbl/notes/sbl-39-project-management/",
+   "codes": [
+    "H6a",
+    "H6b",
+    "H6c",
+    "H6d",
+    "H6e",
+    "H6h"
+   ]
+  }
+ ]
+}

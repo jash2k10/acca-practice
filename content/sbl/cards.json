@@ -680,7 +680,8 @@
   "idea": "The **Baldrige** model reviews the whole organisation in seven areas: leadership, strategy, customers, measurement and knowledge, workforce, operations, and results. **Harmon's matrix** compares a process's strategic importance with its complexity. Important and complex: improve it with your own skilled people. Important but simple: automate. Not important but complex: buy it from a specialist. Neither: do it at the lowest cost, or stop. A redesign follows a clear method: set the aim, map and measure, find causes, compare designs, test, then extend.",
   "why": "You need to show which process matters most to the strategy, what is wrong with it, and which redesign fixes the cause.",
   "example": "A passport office takes 20 days. Mapping shows that four days are work and 16 are waiting for a second check of every form. Options are to remove the check, to check only high-risk forms, or to automate it. Checking by risk keeps security and removes most of the waiting. The office tests it in one region for a month before it extends the change.",
-  "trap": "Do not automate a bad process: you only get the wrong result faster. Do not outsource work that is at the heart of the strategy. Good scores in six Baldrige areas do not excuse poor results in the seventh."
+  "trap": "Do not automate a bad process: you only get the wrong result faster. Do not outsource work that is at the heart of the strategy. Good scores in six Baldrige areas do not excuse poor results in the seventh.",
+  "labelNote": "Sources differ on the last box of Harmon’s matrix. Some say to buy in or automate work that is neither important nor complex. The aim is the same: spend as little effort on it as possible."
  },
  {
   "id": "sbl-c43",

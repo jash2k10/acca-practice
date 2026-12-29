@@ -7,9 +7,17 @@ const words = s => s.replace(/[|*#-]/g, ' ').split(/\s+/).filter(Boolean).length
 const TYPES = ['single', 'multi', 'match', 'order', 'number', 'flaw', 'decode', 'upgrade', 'exhibit', 'sceptic'];
 const PICK = ['single', 'decode', 'upgrade', 'exhibit', 'sceptic', 'flaw'];
 
+/* Finds "a × b = c" in text and works it out. A percentage may be read as 35 or as 0.35. */
+function checkSums(text) {
+  const t = text.replace(/−/g, '-').replace(/(\d) kg\b/g, '$1'), N = '-?\\(?-?\\$?\\d[\\d,]*(?:\\.\\d+)?(?:m\\b|%)?\\)?', side = `${N}(?: [-+×÷] \\(?${N}\\)?)*`, bad = [], values = [];
+  const val = s => { const j = s.replace(/[$,]/g, '').replace(/([\d.]+)m\b/g, '($1*1e6)').replace(/([\d.]+)%/g, '($1/100)').replace(/×/g, '*').replace(/÷/g, '/'); if (!/^[\d.e+\-*/() ]+$/.test(j)) return NaN; try { return Function('return ' + j)(); } catch (e) { return NaN; } };
+  for (const m of t.matchAll(new RegExp(`${side}(?: = ${side})+`, 'g'))) { const p = m[0].split(' = ').map(val); p.forEach((x, i) => { values.push(x); if (!i) return; const a = p[i - 1]; if (Number.isNaN(x) || Number.isNaN(a)) return bad.push('cannot read ' + m[0]); if (![x, x * 100, x / 100].some(y => Math.abs(a - y) <= Math.max(1e-9, Math.abs(a) * .006))) bad.push(m[0]); }); }
+  return { bad, values };
+}
+
 for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root, d, 'meta.json')))) {
   const load = f => JSON.parse(fs.readFileSync(path.join(root, exam, f + '.json'), 'utf8'));
-  const meta = load('meta'), cards = load('cards'), questions = load('questions'), cases = load('cases'), tasks = load('tasks'), mocks = load('mocks'), guide = load('guide');
+  const meta = load('meta'), cards = load('cards'), questions = load('questions'), cases = load('cases'), tasks = load('tasks'), mocks = load('mocks'), guide = load('guide'), explanations = load('explanations'), chapters = load('chapters'), reading = load('reading');
   const err = (id, m) => { errors++; console.error(`  ERROR ${id}: ${m}`); };
   const str = (id, o, ks) => ks.forEach(k => { if (typeof o[k] !== 'string' || !o[k].trim()) err(id, `missing ${k}`); });
   const all = new Set(Object.values(meta.outcomes).flat()), E = meta.expected;
@@ -43,7 +51,7 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
     types[q.type] = (types[q.type] || 0) + 1; levels[q.level] = (levels[q.level] || 0) + 1;
     const uniq = (a, w) => { if (new Set(a).size !== a.length) e('repeated ' + w); };
     if (q.type === 'number') {
-      if (!Number.isFinite(q.answer) || !(q.tolerance >= 0)) e('bad answer'); str(q.id, q, ['explanation', 'unit']);
+      if (!Number.isFinite(q.answer) || !(q.tolerance >= 0)) e('bad answer'); str(q.id, q, ['unit']);
       (q.commonErrors || []).forEach(x => { if (!x.why) e('error not explained'); if (Math.abs(x.value - q.answer) <= q.tolerance) e('common error equals the answer'); });
       if (!(q.commonErrors || []).length) e('no common errors');
     } else if (q.type === 'match') {
@@ -69,6 +77,46 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
   TYPES.forEach(t => { if (!types[t]) err('questions', 'no question of type ' + t); });
   Object.entries(pos).forEach(([n, a]) => { const tot = a.reduce((x, y) => x + y, 0); if (tot > 20) a.forEach((v, i) => { const s = v / tot; if (s < 0.6 / n || s > 1.5 / n) err('position', `right answer in place ${i + 1} of ${n}: ${v} of ${tot}`); }); });
   if (longest / picks > 0.35) err('length', `the right option is the longest in ${longest} of ${picks}`);
+
+  // explanations: all parts, within length limits, specific to the question
+  const X = E.explain, len = {}, total = [], qid = new Set(questions.map(q => q.id));
+  Object.keys(explanations).forEach(k => { if (!qid.has(k)) err(k, 'explanation for an unknown question'); });
+  questions.forEach(q => {
+    const x = explanations[q.id], e = m => err(q.id, m); if (!x) return e('no explanation');
+    str(q.id, x, ['idea', 'exam', 'remember']); if (!Array.isArray(x.reasoning) || x.reasoning.length < 3 || x.reasoning.some(s => !s.trim())) return e('reasoning needs three steps');
+    let sum = 0; for (const [k, t] of [['idea', x.idea], ['reasoning', x.reasoning.join(' ')], ['exam', x.exam], ['remember', x.remember]]) { const n = words(t); sum += n; (len[k] = len[k] || []).push(n); if (n < X[k][0] || n > X[k][1]) e(`${k} has ${n} words, not ${X[k].join(' to ')}`); }
+    total.push(sum); if (sum < X.total[0] || sum > X.total[1]) e(`explanation has ${sum} words`);
+    const all = [x.idea, ...x.reasoning, x.exam, x.remember, x.note || ''].join(' '); if (/\b(option|answer) [A-F]\b/.test(all)) e('explanation refers to a letter, but options are shuffled');
+    if (q.type === 'sceptic' && /“[^”]*\?|"[^"]*\?/.test(x.exam)) e('sceptical model sentence is a question');
+    (q.options || []).concat(q.items || [], q.steps || []).forEach(o => { if (words(o.why) < 5 || /^(wrong|right|on target|correct|sound|relevant|reasonable)[.:]?$/i.test(o.why.trim())) e('reason is too thin: ' + o.why); });
+    // every sum shown must be right, and the working must reach the keyed answer
+    const sums = checkSums(all); sums.bad.forEach(s => e('arithmetic: ' + s));
+    if (q.type === 'number') { const near = sums.values.some(n => [1, 100, 1e-3].some(k => Math.abs(n * k - q.answer) <= Math.max(q.tolerance, 1e-6))); if (!near) e('the working never reaches ' + q.answer); }
+  });
+  const avg = a => Math.round(a.reduce((x, y) => x + y, 0) / a.length);
+  // near-duplicate text: shared five-word runs between questions, and with the concept card
+  const grams = t => { const w = t.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean), s = new Set(); for (let i = 0; i + 5 <= w.length; i++) s.add(w.slice(i, i + 5).join(' ')); return s; };
+  const share = (a, b) => { let n = 0; for (const g of a) if (b.has(g)) n++; return n / Math.max(1, Math.min(a.size, b.size)); };
+  const G = questions.filter(q => explanations[q.id]).map(q => { const x = explanations[q.id]; return { q, parts: { idea: grams(x.idea), reasoning: grams(x.reasoning.join(' ')), exam: grams(x.exam), remember: grams(x.remember) } }; }); let worst = [0, ''];
+  G.forEach((a, i) => { for (let j = i + 1; j < G.length; j++) for (const k in a.parts) { const s = share(a.parts[k], G[j].parts[k]); if (s > worst[0]) worst = [s, `${a.q.id} and ${G[j].q.id}, ${k}`]; if (s > X.maxShared) err(a.q.id, `${k} is close to ${G[j].q.id} (${Math.round(s * 100)}% shared)`); }
+    const c = cards.find(c => c.id === a.q.card), s = share(a.parts.idea, grams([c.idea, c.why, c.example, c.trap].join(' '))); if (s > X.maxShared) err(a.q.id, `idea repeats the concept card (${Math.round(s * 100)}% shared)`); });
+  const seenS = {}; G.forEach(({ q }) => { const x = explanations[q.id]; [x.idea, ...x.reasoning, x.exam, x.remember].join(' ').split(/(?<=[.!?:])\s+/).forEach(s => { if (words(s) < 7) return; if (seenS[s] && seenS[s] !== q.id) err(q.id, 'same sentence as ' + seenS[s] + ': ' + s); seenS[s] = q.id; }); });
+  if (total.length) console.log(`  explanations: average ${avg(total)} words (${Math.min(...total)} to ${Math.max(...total)}); idea ${avg(len.idea)}, reasoning ${avg(len.reasoning)}, exam ${avg(len.exam)}, remember ${avg(len.remember)}; most alike: ${Math.round(worst[0] * 100)}% (${worst[1]})`);
+
+  // chapters: one for each area plus exam technique; every card in one section; every link target exists
+  const home = {}, secs = new Set(); meta.areas.forEach(a => { const c = chapters.find(c => c.id === a.id); if (!c) err('chapters', 'none for area ' + a.id); });
+  chapters.forEach(c => {
+    str('chapter ' + c.id, c, ['title']); const at = c.sections.map(s => s.id), n = words(c.sections.map(s => s.body).join(' ')); if (n < E.chapterWords[0] || n > E.chapterWords[1]) err('chapter ' + c.id, `has ${n} words`);
+    if (at[0] !== 'covers' || at.slice(-3).join() !== 'terms,exam,mistakes' || at.length < 6) err('chapter ' + c.id, 'sections missing or out of order');
+    c.sections.forEach(s => { const id = c.id + '-' + s.id; if (secs.has(id)) err(id, 'duplicate section'); secs.add(id); str(id, s, ['id', 'title', 'body']); (s.cards || []).forEach(k => { const K = cards.find(x => x.id === k); if (!K) return err(id, 'unknown card ' + k); if (K.area !== c.id) err(id, k + ' belongs to another area'); home[k] = home[k] || id; }); });
+  });
+  cards.forEach(c => { if (!home[c.id]) err(c.id, 'not in any chapter'); });
+  const every = k => chapters.flatMap(c => c.sections.flatMap(s => s[k] || [])); Object.keys(meta.skills).forEach(s => { if (!every('skill').includes(s)) err('chapters', 'no section for skill ' + s); }); ['decode', 'upgrade', 'flaw', 'exhibit'].forEach(t => { if (!every('types').includes(t)) err('chapters', 'no section for type ' + t); });
+
+  // outside pages: known hosts, known targets
+  const linkIds = new Set(); reading.links.forEach(l => { str(l.id, l, ['id', 'source', 'text', 'url']); if (linkIds.has(l.id)) err(l.id, 'duplicate link'); linkIds.add(l.id); if (!/^https:\/\/(www\.accaglobal\.com|opentuition\.com)\/[\w\/.-]+$/.test(l.url)) err(l.id, 'unexpected address ' + l.url); l.codes.forEach(c => { if (!all.has(c)) err(l.id, 'unknown code ' + c); }); [...(l.also || []), ...(l.not || [])].forEach(q => { if (!qid.has(q)) err(l.id, 'unknown question ' + q); }); (l.cards || []).forEach(c => { if (!home[c]) err(l.id, 'unknown card ' + c); }); (l.sections || []).forEach(s => { if (!secs.has(s)) err(l.id, 'unknown section ' + s); }); if (!l.codes.length && !l.also && !l.cards && !l.sections) err(l.id, 'link is never shown'); });
+  const covered = questions.filter(q => reading.links.some(l => !(l.not || []).includes(q.id) && ((l.also || []).includes(q.id) || l.codes.some(c => q.codes.includes(c))))).length;
+  console.log(`  ${chapters.length} chapters, ${secs.size} sections; ${reading.links.length} outside links (${reading.links.filter(l => l.source === 'ACCA').length} ACCA), shown with ${covered} of ${questions.length} questions`);
 
   // written tasks
   const written = (t, exhibitsNeeded) => {

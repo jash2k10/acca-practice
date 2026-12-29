@@ -19,7 +19,7 @@
     "id": "b",
     "text": "She uses a directive approach when safety is at risk",
     "correct": false,
-    "why": "This names a style of leading, which is a different requirement."
+    "why": "This names a style of leading. It is easy to confuse with a quality, but a style is chosen for a situation and does not describe her character."
    },
    {
     "id": "c",
@@ -31,7 +31,7 @@
     "id": "d",
     "text": "She gives each depot a monthly punctuality target and follows up every miss",
     "correct": false,
-    "why": "Setting and checking targets is a management task."
+    "why": "Setting and checking targets is a management task. It shows energy, but not what kind of person she is."
    }
   ]
  },
@@ -86,7 +86,7 @@
     "id": "a",
     "text": "Great leaders are open, honest, visionary, resilient, inspiring and good at communicating with their people at all times",
     "correct": false,
-    "why": "A list of qualities that would fit any company in any situation."
+    "why": "This mistakes knowing the theory for using it. The list would fit any leader in any company."
    },
    {
     "id": "b",
@@ -98,7 +98,7 @@
     "id": "c",
     "text": "She has met both workforces and has published the reasons for closing one of the two factories",
     "correct": false,
-    "why": "This restates the case. No meaning has been added."
+    "why": "This restates the case. Quoting facts can feel like evidence, but no meaning has been added."
    },
    {
     "id": "d",
@@ -122,25 +122,25 @@
     "id": "a",
     "text": "The director shows resilience: she kept the museum open through two years of funding cuts.",
     "correct": false,
-    "why": "This is on target. It links a quality to evidence."
+    "why": "Sound. You may have thought that funding cuts are off the subject, but they are the evidence for her resilience."
    },
    {
     "id": "b",
     "text": "That matters because the refurbishment will bring setbacks, and staff will look to her for calm.",
     "correct": false,
-    "why": "This develops the first point by explaining why it matters next."
+    "why": "Sound. It names no new quality, so it can look like padding. In fact it develops the first point by explaining why resilience matters next."
    },
    {
     "id": "c",
     "text": "She should therefore use Lewin's three stages, starting by unfreezing the current ways of working.",
     "correct": true,
-    "why": "This is advice on a change process. The requirement was to assess her qualities."
+    "why": "This is advice on a change process. It may have looked right because refurbishment is a change, but the requirement was to assess her qualities."
    },
    {
     "id": "d",
     "text": "However, she rarely explains her decisions, which may weaken trust when galleries begin to close.",
     "correct": false,
-    "why": "This is on target. A balanced assessment includes limits."
+    "why": "Sound. Criticism can seem out of place in a question about qualities, but a balanced assessment includes limits."
    }
   ]
  },
@@ -236,25 +236,25 @@
     "id": "a",
     "text": "The redesign is a mistake because customers over 60 still prefer to be served at a counter.",
     "correct": true,
-    "why": "This judges the change itself. The requirement was about how to lead it."
+    "why": "This judges the change itself. It uses a real fact, so it feels like analysis, but the requirement was about how to lead the redesign."
    },
    {
     "id": "b",
     "text": "Branch staff know what customers ask for, so managers should involve them in the layout.",
     "correct": false,
-    "why": "This is relevant: it links a participative element to a fact."
+    "why": "Relevant. It may seem to be about layout, but it links involvement, which is part of style, to what staff know."
    },
    {
     "id": "c",
     "text": "The opening date is fixed by the lease, so the timetable itself should be set from the centre.",
     "correct": false,
-    "why": "This is relevant: it explains why some direction is needed."
+    "why": "Relevant. A lease date looks like background, but it explains why some direction is needed."
    },
    {
     "id": "d",
     "text": "A mix of firm deadlines and shared design would suit both the time limit and staff knowledge.",
     "correct": false,
-    "why": "This is relevant: it reaches a reasoned conclusion on style."
+    "why": "Relevant. A mix can look like avoiding a choice. Here each half is justified by a fact."
    }
   ]
  },
@@ -286,13 +286,13 @@
     "id": "c",
     "text": "Benefits and costs of handheld scanners, ending with whether the company should buy them",
     "correct": false,
-    "why": "The decision to move has already been taken. This evaluates the technology."
+    "why": "This evaluates the technology. It assumes that the purchase is still open, but the decision to move has already been taken."
    },
    {
     "id": "d",
     "text": "A full explanation of several change theories, followed by a short note on the scanners",
     "correct": false,
-    "why": "Theory first, application last. Naming models earns nothing."
+    "why": "Theory first, application last. It assumes that naming models earns marks, and it does not."
    }
   ]
  },
@@ -398,13 +398,13 @@
     "id": "b",
     "text": "\"The fortress\" is an example of a story or a symbol, and stories and symbols are two of the elements that make up the cultural web",
     "correct": false,
-    "why": "Correct labelling, with no effect on the strategy and no change."
+    "why": "Correct labelling, which can feel like analysis. It has no effect on the strategy and suggests no change."
    },
    {
     "id": "c",
     "text": "Culture is very important in hospitals and poor culture can lead to worse outcomes for patients",
     "correct": false,
-    "why": "True of any hospital. It uses no clue from the case."
+    "why": "True of any hospital. It mistakes the importance of the topic for a point about this ward."
    },
    {
     "id": "d",
@@ -544,25 +544,25 @@
     "id": "a",
     "text": "Leaders gave the town nine months' notice, which let families and shops plan ahead.",
     "correct": false,
-    "why": "Relevant: it judges conduct towards people affected."
+    "why": "This earns credit. Notice periods can look like routine administration, but this one judges conduct towards people affected."
    },
    {
     "id": "b",
     "text": "They did not disclose that the tailings dam needs repair, so residents face a risk they cannot see.",
     "correct": false,
-    "why": "Relevant and serious: it shows a failure of openness with consequences."
+    "why": "This earns credit. It is a serious failure of openness, not an engineering detail, because residents face a risk that they cannot see."
    },
    {
     "id": "c",
     "text": "Leaders should set clear objectives, motivate their teams and monitor performance against targets.",
     "correct": true,
-    "why": "This is general management. It says nothing about responsibility in this closure."
+    "why": "This is general management. It sounds positive and professional, but it says nothing about responsibility in this closure."
    },
    {
     "id": "d",
     "text": "Funding retraining was a positive step, although it covers only half of the workers who lost their jobs.",
     "correct": false,
-    "why": "Relevant and balanced: it gives credit and notes a limit."
+    "why": "This earns credit. Praise with a limit may read as indecision. In an evaluation it shows balance."
    }
   ]
  },
@@ -705,19 +705,19 @@
     "id": "a",
     "text": "This is a self-interest threat, which is one of the five threats described in the ethical codes used by accountants",
     "correct": false,
-    "why": "The label is right. The consequence and the safeguard are missing."
+    "why": "The label is right, and it is easy to stop there. The consequence and the safeguard are missing."
    },
    {
     "id": "b",
     "text": "The treasurer is corrupt and has been taking money from the charity",
     "correct": false,
-    "why": "The case gives no evidence of this. It is an unsupported allegation."
+    "why": "This confuses a threat with proof. The case gives no evidence that money has been taken."
    },
    {
     "id": "c",
     "text": "The treasurer runs the firm that supplies the charity's IT, and this contract is worth $80,000 every year",
     "correct": false,
-    "why": "This only repeats the facts."
+    "why": "This only repeats the facts. A figure looks like analysis, but nothing says why it matters."
    },
    {
     "id": "d",
@@ -826,7 +826,7 @@
     "id": "b",
     "text": "Ask the manager to sign a yearly statement that no fraud has taken place",
     "correct": false,
-    "why": "A person committing fraud would sign it. It is weak alone."
+    "why": "This relies on the honesty of the person being checked. Somebody committing fraud would sign it."
    },
    {
     "id": "c",
@@ -864,7 +864,7 @@
     "id": "a",
     "text": "\"Three contracts in a month at 14% shows that bribes are being paid. Her contract should end today.\"",
     "correct": false,
-    "why": "It makes an allegation without evidence and acts on it."
+    "why": "This mistakes a warning sign for proof. It makes an allegation without evidence and acts on it."
    },
    {
     "id": "b",
@@ -1073,7 +1073,7 @@
     "id": "d",
     "text": "The offer was 40% above the market price, and executives rejected it without telling shareholders",
     "correct": false,
-    "why": "Restating the exhibit earns nothing."
+    "why": "Restating the exhibit earns nothing. The facts are the right ones, but the reader still does not know what to do about them."
    }
   ]
  },
@@ -1133,25 +1133,25 @@
     "id": "a",
     "text": "The bottle supplier has high interest, because the brewery buys half of its output.",
     "correct": false,
-    "why": "Sound: interest is tied to this decision, with a reason."
+    "why": "Sound. You may have thought that a supplier cannot have high interest, but losing half of its sales is a direct effect of this decision."
    },
    {
     "id": "b",
     "text": "Employees have high interest because they depend on the brewery for their wages.",
     "correct": true,
-    "why": "This explains interest in the business. It does not say how the bottle decision affects them."
+    "why": "This explains interest in the business. It feels right because employees do depend on their wages, but it never says how the bottle decision affects them."
    },
    {
     "id": "c",
     "text": "The largest supermarket has high power, since it takes 40% of sales and can refuse the new cans.",
     "correct": false,
-    "why": "Sound: power is explained by what it could do."
+    "why": "Sound. It rates power rather than interest, and it proves the rating by what the supermarket could do."
    },
    {
     "id": "d",
     "text": "Local residents have low power, as no planning permission is needed for the change.",
     "correct": false,
-    "why": "Sound: it gives a relevant reason."
+    "why": "Sound. A low rating can look careless. This one is backed by a relevant fact about planning permission."
    }
   ]
  },
@@ -1226,7 +1226,7 @@
     "id": "d",
     "text": "An article on the history of the ministry and its previous ministers",
     "correct": false,
-    "why": "Background. It gives no evidence about this decision."
+    "why": "Background. It is about the ministry, which makes it tempting, but it gives no evidence about this decision."
    }
   ]
  },
@@ -1288,7 +1288,7 @@
     "id": "b",
     "text": "Returned clothes are sent to landfill",
     "correct": false,
-    "why": "Waste is an environmental effect."
+    "why": "Waste is an environmental effect. It may feel social because customers cause the returns, but the harm falls on land."
    },
    {
     "id": "c",
@@ -1306,7 +1306,7 @@
     "id": "e",
     "text": "Dyeing its fabric uses 90 litres of water for each shirt",
     "correct": false,
-    "why": "Water use is an environmental effect."
+    "why": "Water use is an environmental effect. It would become social only if the facts showed people going short of water."
    }
   ]
  },
@@ -1326,7 +1326,7 @@
     "id": "a",
     "text": "The airline should take its social responsibility seriously by treating all of its passengers and other stakeholders with care and respect at all times",
     "correct": false,
-    "why": "Nobody could disagree, and nobody would know what to do on Monday."
+    "why": "Nobody could disagree, and nobody would know what to do on Monday. This mistakes a good intention for a recommendation."
    },
    {
     "id": "b",
@@ -1362,7 +1362,7 @@
     "id": "a",
     "text": "They fell by 14%",
     "correct": false,
-    "why": "Adding the two percentages has no meaning here."
+    "why": "This adds the two percentages. They measure different things, emissions per tonne and tonnes, and they move in opposite directions."
    },
    {
     "id": "b",
@@ -1374,7 +1374,7 @@
     "id": "c",
     "text": "They fell by 4%, because that is the figure which has been reported to stakeholders",
     "correct": false,
-    "why": "The 4% is per tonne. It is not the total."
+    "why": "The 4% is per tonne. This reads an efficiency figure as if it were the total."
    },
    {
     "id": "d",
@@ -1416,7 +1416,7 @@
     "id": "d",
     "text": "A two-tier system",
     "correct": false,
-    "why": "That describes a board structure, not the approach to regulation."
+    "why": "That describes how a board is built, not the approach to regulation. The two topics are often studied together and then confused."
    }
   ]
  },
@@ -1596,13 +1596,13 @@
     "id": "a",
     "text": "It would replace the audited financial statements, so readers would have one document",
     "correct": false,
-    "why": "It does not replace them."
+    "why": "This takes \"integrated\" to mean one document in place of others. The audited financial statements are still required."
    },
    {
     "id": "b",
     "text": "It would list all of the social and environmental projects that we support",
     "correct": false,
-    "why": "A list is not connected to strategy or results."
+    "why": "This treats integrated reporting as a list of good deeds. A list is not connected to strategy or results."
    },
    {
     "id": "c",
@@ -1635,7 +1635,7 @@
     "id": "a",
     "text": "Profit rose 6%, the training budget was halved and guest scores slipped",
     "correct": false,
-    "why": "These are the facts without a reason to act."
+    "why": "These are the facts without a reason to act. The board already knows them, so nothing here would persuade it."
    },
    {
     "id": "b",
@@ -1653,7 +1653,7 @@
     "id": "d",
     "text": "Integrated reporting covers the financial, manufactured, intellectual, human, social and relationship, and natural capitals in one place",
     "correct": false,
-    "why": "A correct list that would not persuade a busy board."
+    "why": "A correct list of the six capitals. It proves knowledge to a tutor, but would not persuade a busy board."
    }
   ]
  },
@@ -1671,13 +1671,13 @@
     "id": "a",
     "text": "It allows directors to pass responsibility for the report to the assurance firm",
     "correct": false,
-    "why": "Directors remain responsible for the report."
+    "why": "This confuses checking with responsibility. Directors remain responsible for the report, whoever checks it."
    },
    {
     "id": "b",
     "text": "The financial statements would otherwise not be audited",
     "correct": false,
-    "why": "The statutory audit is separate from this."
+    "why": "This mixes up two pieces of work. The statutory audit of the financial statements is separate and goes ahead anyway."
    },
    {
     "id": "c",
@@ -1757,7 +1757,7 @@
    {
     "id": "s4",
     "text": "Carry out the changes and train staff",
-    "why": "Action follows the plan."
+    "why": "Action comes after the plan, so that effort goes to the impacts that matter most."
    },
    {
     "id": "s5",
@@ -1791,7 +1791,7 @@
     "id": "b",
     "text": "Printing the certificate on every pack",
     "correct": false,
-    "why": "This shows certification, not performance."
+    "why": "This shows certification again, not performance. It mistakes having a system for publishing results."
    },
    {
     "id": "c",
@@ -1803,7 +1803,7 @@
     "id": "d",
     "text": "Asking its financial auditor to mention trees in the audit report",
     "correct": false,
-    "why": "The audit opinion covers the financial statements."
+    "why": "The financial auditor's opinion covers the financial statements. It assumes that any auditor can give an opinion on anything."
    }
   ]
  },
@@ -1863,13 +1863,13 @@
     "id": "a",
     "text": "Shareholders no longer need to receive reports",
     "correct": false,
-    "why": "Accountability to shareholders remains."
+    "why": "Accountability to shareholders remains. A second board adds oversight for them and does not replace their reports."
    },
    {
     "id": "b",
     "text": "Decisions are always faster, because two boards share the work of making them",
     "correct": false,
-    "why": "Two boards may slow decisions down."
+    "why": "Two boards may slow decisions down. This assumes that sharing work saves time, but approval can now take two stages."
    },
    {
     "id": "c",
@@ -1899,25 +1899,25 @@
     "id": "a",
     "text": "They approved the budget in one meeting, although the papers arrived only the evening before.",
     "correct": false,
-    "why": "On target: it judges their conduct with evidence."
+    "why": "Sound. Late papers might look like an excuse for the directors, but approving the budget anyway is conduct that can be judged."
    },
    {
     "id": "b",
     "text": "When costs first rose, none of them asked for a revised forecast, so the overspend grew for five months.",
     "correct": false,
-    "why": "On target: a failure and its consequence."
+    "why": "Sound. It is about something that did not happen, which can seem weak as evidence. A failure to ask is still performance, and it had a cost."
    },
    {
     "id": "c",
     "text": "Non-executive directors should bring independence, outside experience and constructive challenge to the board.",
     "correct": true,
-    "why": "This describes the general role. It does not assess what these directors did."
+    "why": "This describes the general role. Every word of it is true, which is the attraction, but it does not assess what these directors did."
    },
    {
     "id": "d",
     "text": "One of them did ask for an outside cost review, which finally revealed the scale of the problem.",
     "correct": false,
-    "why": "On target: it gives balanced credit."
+    "why": "Sound. Credit may seem out of place after a failure, but a fair judgement needs both sides."
    }
   ]
  },
@@ -1942,7 +1942,7 @@
     "id": "b",
     "text": "Mr Okafor, who often disagrees with the chief executive",
     "correct": false,
-    "why": "Disagreement may show independence rather than harm it."
+    "why": "Disagreement may show independence rather than harm it. This confuses being difficult with being compromised."
    },
    {
     "id": "c",
@@ -1984,7 +1984,7 @@
     "id": "b",
     "text": "The amount may be material to the financial statements",
     "correct": false,
-    "why": "The cost is small, so this is unlikely."
+    "why": "The cost is small, so this is unlikely. It assumes that only the amount of money can make something important."
    },
    {
     "id": "c",
@@ -2088,13 +2088,13 @@
     "id": "a",
     "text": "Ask the chair to write a longer report on each meeting",
     "correct": false,
-    "why": "It is still one person judging a process that he leads."
+    "why": "More words from the same source. It is still one person judging a process that he leads."
    },
    {
     "id": "b",
     "text": "Compare the number and length of meetings with those of similar companies",
     "correct": false,
-    "why": "Counting activity does not show effectiveness."
+    "why": "This counts activity. Many long meetings may still produce poor challenge and poor decisions."
    },
    {
     "id": "c",
@@ -2144,7 +2144,7 @@
     "id": "d",
     "text": "\"Three women out of seven is a good proportion, so I agree that no further action is needed this year.\"",
     "correct": false,
-    "why": "It accepts the claim without testing it."
+    "why": "It accepts the claim without testing it. The fact is true, but it does not support \"no further action\"."
    }
   ]
  },
@@ -2204,25 +2204,25 @@
     "id": "a",
     "text": "The unexplained cash differences should be examined by people who do not handle cash.",
     "correct": false,
-    "why": "Sound: it calls for independent review."
+    "why": "Sound. It may look obvious, but independent review by people who do not handle the cash is what this case needs."
    },
    {
     "id": "b",
     "text": "The charity's audit committee should therefore meet the box office manager this week.",
     "correct": true,
-    "why": "The charity has no audit committee. The adviser has assumed one."
+    "why": "The charity has no audit committee. The adviser has assumed one from what larger organisations have."
    },
    {
     "id": "c",
     "text": "If the trustees lack the skills, they could ask an outside accountant to help.",
     "correct": false,
-    "why": "Sound and practical for a small body."
+    "why": "Sound. Paying for outside help can seem too much for a small charity, but it is practical when trustees lack the skills."
    },
    {
     "id": "d",
     "text": "The trustees as a whole should then receive a short report and agree what to change.",
     "correct": false,
-    "why": "Sound: responsibility stays with all trustees."
+    "why": "Sound. It may seem slow to involve every trustee, but responsibility stays with all of them."
    }
   ]
  },
@@ -2252,7 +2252,7 @@
     "id": "c",
     "text": "Committees should not include anybody who has ideas about recruitment",
     "correct": false,
-    "why": "Suggestions are welcome. The issue is influence over one's own overseers."
+    "why": "Suggestions are welcome. This turns a concern about influence over one's own overseers into a ban on ideas."
    },
    {
     "id": "d",
@@ -2276,7 +2276,7 @@
     "id": "a",
     "text": "Ask the finance director to chair, because he understands the figures best",
     "correct": false,
-    "why": "It would make the self-review problem worse."
+    "why": "Understanding the figures best is the problem, because he prepares them. As chair, he would lead the review of his own work."
    },
    {
     "id": "b",
@@ -2324,7 +2324,7 @@
     "id": "b",
     "text": "A bonus for each full year that the director stays",
     "correct": false,
-    "why": "It rewards presence, not better services."
+    "why": "It rewards presence, not better services. It confuses keeping a director with motivating one."
    },
    {
     "id": "c",
@@ -2352,7 +2352,6 @@
   "answer": 140,
   "tolerance": 0,
   "unit": "$000",
-  "explanation": "Growth is 7 points above the 4% threshold. 7 × 5% = 35% of salary, and 35% × $400,000 = $140,000. The implication matters more than the sum: a large bonus is paid in a year when profit fell, so the scheme rewards growth at any cost. Adding a profit or return measure would align pay with owners' interests.",
   "stem": "A chief executive's salary is $400,000. The bonus is 5% of salary for each full percentage point by which revenue growth exceeds 4%, up to a maximum of 50% of salary. Revenue grew by 11%, while operating profit fell. What bonus is payable, in $000?",
   "commonErrors": [
    {
@@ -2391,25 +2390,25 @@
     "id": "a",
     "text": "Paying a third of the bonus in shares held for three years should discourage short-term cuts to maintenance.",
     "correct": false,
-    "why": "Sound: a merit is linked to this industry's risk."
+    "why": "Sound. A share award can look like a routine benefit, but holding it for three years answers this industry's risk of poor maintenance."
    },
    {
     "id": "b",
     "text": "The 24-month notice period could make it expensive to remove a director who performs badly.",
     "correct": false,
-    "why": "Sound: a weakness with its consequence."
+    "why": "Sound. Notice periods look like legal detail, but 24 months has a real cost if a director fails."
    },
    {
     "id": "c",
     "text": "The bonus for completing two years' service is a strength, because it rewards directors for performing well.",
     "correct": true,
-    "why": "Staying for two years is not performance. It could help retention, but not for the reason given."
+    "why": "Staying for two years is not performance. It could help to keep a director, but not for the reason given."
    },
    {
     "id": "d",
     "text": "Passenger complaints are not measured, although the company's licence depends on service quality.",
     "correct": false,
-    "why": "Sound: it finds a gap that matters to this company."
+    "why": "Sound. It criticises something that is missing, which is fair, because the licence depends on service quality."
    }
   ]
  },
@@ -2436,7 +2435,7 @@
     "id": "b",
     "text": "\"If our directors are paid 30% less than average, we must correct this or risk losing them.\"",
     "correct": false,
-    "why": "It accepts an unsuitable average as proof."
+    "why": "It accepts an unsuitable average as proof, because the fear of losing directors makes the figure feel urgent."
    },
    {
     "id": "c",
@@ -2448,7 +2447,7 @@
     "id": "d",
     "text": "\"Consultants gain when they recommend higher pay, so this report can be set aside.\"",
     "correct": false,
-    "why": "It attacks motive without testing the evidence."
+    "why": "It attacks motive without testing the evidence. A person who gains may still be right."
    }
   ]
  },
@@ -2502,7 +2501,7 @@
     "id": "a",
     "text": "Carry on with the approved plan, and consider meals when it ends",
     "correct": false,
-    "why": "This ignores democratic control."
+    "why": "This treats an approved plan as fixed. It ignores democratic control, which gives a new council the right to change priorities."
    },
    {
     "id": "b",
@@ -2535,7 +2534,6 @@
   "answer": 2000,
   "tolerance": 0,
   "unit": "$",
-  "explanation": "$360,000 ÷ 180 = $2,000. The cost for each person trained is only $800, but the charity's aim is lasting work, so $2,000 is the more meaningful figure. The implication is that raising the 40% success rate may matter more than training larger numbers.",
   "stem": "A job-training charity spent $360,000 last year. It trained 450 people, and 180 of them found work that lasted at least six months. Its aim is lasting work. What was the cost for each person who found lasting work, in $?",
   "commonErrors": [
    {
@@ -2604,13 +2602,13 @@
     "id": "b",
     "text": "A failure to control printing costs",
     "correct": false,
-    "why": "Cost may matter, but the evidence points to customers' behaviour."
+    "why": "Cost may matter, but the evidence points to customers' behaviour. This looks inside the company for a cause that is outside."
    },
    {
     "id": "c",
     "text": "A successful niche strategy",
     "correct": false,
-    "why": "Six years of falling sales does not support this."
+    "why": "A niche can be small and healthy. Six years of falling sales shows a market that is leaving, not a successful focus."
    },
    {
     "id": "d",
@@ -2708,13 +2706,13 @@
     "id": "a",
     "text": "It has decided to close on Sundays",
     "correct": false,
-    "why": "This is the company's own choice."
+    "why": "This is the company's own choice. It may affect sales, but nothing outside forced it."
    },
    {
     "id": "b",
     "text": "Its staff have strong design skills",
     "correct": false,
-    "why": "This is an internal strength."
+    "why": "This is an internal strength. It may help the company to respond to change, but it is not a cause of change."
    },
    {
     "id": "c",
@@ -2726,7 +2724,7 @@
     "id": "d",
     "text": "Its machines are old and break down",
     "correct": false,
-    "why": "This is an internal weakness."
+    "why": "This is an internal weakness. It puts up costs, as an outside driver might, but the company controls it."
    },
    {
     "id": "e",
@@ -2800,19 +2798,19 @@
     "id": "b",
     "text": "The ski school should move to another country",
     "correct": false,
-    "why": "A drastic answer with no reasoning."
+    "why": "A drastic answer with no reasoning. It jumps from the fact to a remedy and skips the effect on income."
    },
    {
     "id": "c",
     "text": "The snow season has become 19 days shorter over the last ten years, and most income is earned between December and March",
     "correct": false,
-    "why": "Restated facts without a conclusion."
+    "why": "The two right facts, side by side. The reader is left to work out what they mean together."
    },
    {
     "id": "d",
     "text": "Climate change is an environmental factor in PESTEL and is one of the most important issues facing all organisations today",
     "correct": false,
-    "why": "True of everyone. It has no effect stated for the ski school."
+    "why": "True of everyone. It names the PESTEL heading and stops before any effect on the ski school."
    }
   ]
  },
@@ -2836,7 +2834,7 @@
     "id": "b",
     "text": "It will break the rules of the Diamond model",
     "correct": false,
-    "why": "Models describe. They do not set rules."
+    "why": "Models describe. They do not set rules, so a company cannot \"break\" the Diamond. Ask what it helps you to predict."
    },
    {
     "id": "c",
@@ -2868,7 +2866,7 @@
     "id": "a",
     "text": "A profile of the chief executive",
     "correct": false,
-    "why": "Background, with no evidence on outside change."
+    "why": "Background. It feels relevant because the chief executive leads the plan, but it has no evidence on outside change."
    },
    {
     "id": "b",
@@ -2943,7 +2941,6 @@
   "answer": 55,
   "tolerance": 0.1,
   "unit": "%",
-  "explanation": "($9m + $4.2m) ÷ $24m = 55%. Reason and implication: over half of revenue depends on two buyers, so they have strong bargaining power. Losing either would be hard to replace. This supports a plan to win smaller customers before contracts are renewed.",
   "stem": "A packaging firm's revenue is $24m. Its largest customer buys $9m, and its second-largest buys $4.2m. What percentage of revenue comes from these two customers?",
   "commonErrors": [
    {
@@ -2982,13 +2979,13 @@
     "id": "b",
     "text": "Supplier power is one of the five forces, and it affects how profitable the industry can be",
     "correct": false,
-    "why": "Correct theory without application."
+    "why": "Correct theory without application. It says what the force is and not how strong it is here."
    },
    {
     "id": "c",
     "text": "Suppliers are important to taxi companies",
     "correct": false,
-    "why": "This says nothing about strength or effect."
+    "why": "Being important is not the same as being powerful. This says nothing about strength or effect."
    },
    {
     "id": "d",
@@ -3171,7 +3168,7 @@
     "id": "a",
     "text": "Choosing and tasting cocoa beans",
     "correct": false,
-    "why": "Bean quality shapes the recipes for which the maker is known."
+    "why": "Bean quality shapes the recipes for which the maker is known. Buying can look like routine work, but here it is part of the advantage."
    },
    {
     "id": "b",
@@ -3183,7 +3180,7 @@
     "id": "c",
     "text": "Quality checks before release",
     "correct": false,
-    "why": "Control over quality protects the luxury name."
+    "why": "Control over quality protects the luxury name. Checking may seem a simple task to hand over, but failure would harm the brand."
    },
    {
     "id": "d",
@@ -3224,7 +3221,7 @@
     "id": "i2",
     "text": "The only permit to train on Mount Harle",
     "answer": "Unique resource",
-    "why": "Competitors cannot get it."
+    "why": "Competitors cannot get it, however much they spend."
    },
    {
     "id": "i3",
@@ -3248,13 +3245,13 @@
     "id": "a",
     "text": "Strength: its bread won a national award last year.",
     "correct": false,
-    "why": "Correct: internal and positive."
+    "why": "Correct place. An award comes from outsiders, which may confuse, but it reflects the bakery's own quality."
    },
    {
     "id": "b",
     "text": "Weakness: its ovens are already full from 2:00 to 6:00 each morning.",
     "correct": false,
-    "why": "Correct: an internal limit that matters for this plan."
+    "why": "Correct place. Full ovens can look like good news. For a plan to supply hotels, they are an internal limit."
    },
    {
     "id": "c",
@@ -3266,7 +3263,7 @@
     "id": "d",
     "text": "Threat: a large food group has started to sell part-baked bread to hotels.",
     "correct": false,
-    "why": "Correct: external and negative."
+    "why": "Correct place. It is external and negative, because the rival will act whatever the bakery decides."
    }
   ]
  },
@@ -3329,7 +3326,7 @@
     "id": "b",
     "text": "As a weakness, because rivals have it too",
     "correct": false,
-    "why": "It is still needed. Matching rivals is not a weakness."
+    "why": "Matching rivals is not a weakness. This assumes that anything which is not special must be bad."
    },
    {
     "id": "c",
@@ -3341,7 +3338,7 @@
     "id": "d",
     "text": "As a core competence, because the company was the first to offer it to its customers",
     "correct": false,
-    "why": "Being first does not help once others match it."
+    "why": "Being first does not help once others match it. This confuses history with advantage today."
    }
   ]
  },
@@ -3356,7 +3353,6 @@
   "answer": 0.6,
   "tolerance": 0.01,
   "unit": "times",
-  "explanation": "15% ÷ 25% = 0.6. Below 1 means that it is not the market leader. If the market is growing fast, this is a question mark: the company must decide whether to invest to catch up or to leave.",
   "stem": "A tea company has 15% of the herbal tea market. Its largest rival has 25%. What is the tea company's relative market share? Give your answer to one decimal place.",
   "commonErrors": [
    {
@@ -3384,7 +3380,6 @@
   "answer": 1.2,
   "tolerance": 0.005,
   "unit": "times",
-  "explanation": "$36m ÷ $30m = 1.2. Its absolute share is 18%, while the rival's is 15%: 18 ÷ 15 gives 1.2 too. It leads the market even though 18% may sound small. In a slow market, that suggests a cash cow, whose cash can support newer products.",
   "stem": "A garden tools company has sales of $36m in a market worth $200m. Its largest rival has sales of $30m. What is the company's relative market share?",
   "commonErrors": [
    {
@@ -3451,7 +3446,7 @@
     "id": "a",
     "text": "Refuse collection: strong public support, delivered well at a reasonable cost",
     "correct": false,
-    "why": "It is already working. It should be protected."
+    "why": "It is already working and well supported. It should be protected, because there is no gap in ability to close."
    },
    {
     "id": "b",
@@ -3463,7 +3458,7 @@
     "id": "c",
     "text": "A printed council magazine: few readers, and often late",
     "correct": false,
-    "why": "Low on both. It may be a candidate for closure."
+    "why": "Low on both need and ability. Being late suggests that it needs help, but few people would benefit."
    },
    {
     "id": "d",
@@ -3493,25 +3488,25 @@
     "id": "i1",
     "text": "A loyalty scheme to sell more baby food to present customers",
     "answer": "Market penetration",
-    "why": "Same products, same market."
+    "why": "Same products, same market. The aim is to sell more to people who already buy."
    },
    {
     "id": "i2",
     "text": "Selling the same baby food in a neighbouring country",
     "answer": "Market development",
-    "why": "Existing products, new market."
+    "why": "Existing products, new market. The company must learn about new customers and rules."
    },
    {
     "id": "i3",
     "text": "Launching baby bath products for present customers",
     "answer": "Product development",
-    "why": "New products, existing market."
+    "why": "New products, existing market. The company knows these customers, but not how to make bath products."
    },
    {
     "id": "i4",
     "text": "Opening a chain of business hotels",
     "answer": "Diversification",
-    "why": "New products and a new market."
+    "why": "New products and a new market. Little of what the company knows would help."
    }
   ]
  },
@@ -3609,25 +3604,25 @@
     "id": "a",
     "text": "The brand stands for craftsmanship, so a cheap version could weaken what current buyers pay for.",
     "correct": false,
-    "why": "Sound: it links the plan to brand value."
+    "why": "Sound. It can seem unduly negative about growth, but a cheap version really could weaken what present buyers pay for."
    },
    {
     "id": "b",
     "text": "Supermarkets demand large volumes at low prices, which the small workshop is not equipped to supply.",
     "correct": false,
-    "why": "Sound: it tests capability."
+    "why": "Sound. It is about capability, not about branding, and a small workshop may not cope with supermarket volumes."
    },
    {
     "id": "c",
     "text": "As the pen is in the same product category, there is no risk in making it for a new type of customer.",
     "correct": true,
-    "why": "New customers, new channel and new production all bring risk. \"Same category\" does not remove it."
+    "why": "New customers, a new channel and new production all bring risk. The shared category hides them, and does not remove them."
    },
    {
     "id": "d",
     "text": "A separate brand name could be tested through one chain before the company commits to machinery.",
     "correct": false,
-    "why": "Sound: it is a practical way to limit the risk."
+    "why": "Sound. Going slowly may look timid, but a trial under another name limits the risk before money goes into machinery."
    }
   ]
  },
@@ -3679,7 +3674,6 @@
   "answer": 8,
   "tolerance": 0.05,
   "unit": "years",
-  "explanation": "$18m ÷ ($1.5m + $0.75m) = 8 years. Without the savings it would be 12 years. A third of the yearly benefit depends on savings that have not yet been proved, so the company should challenge them. It should also look at integration costs, staff losses and strategic fit.",
   "stem": "A company can buy a rival for $18m. The rival's profit is $1.5m a year. The company believes that it can save $0.75m a year by combining offices. On these figures, how many years of the combined benefit equal the price?",
   "commonErrors": [
    {
@@ -3706,25 +3700,25 @@
     "id": "a",
     "text": "A joint venture partner knows the local licensing rules, which the company has never dealt with.",
     "correct": false,
-    "why": "A relevant point linked to a gap in knowledge."
+    "why": "This earns credit. It links a feature of the joint venture to a real gap in the company's knowledge."
    },
    {
     "id": "b",
     "text": "However, profits would be shared, and the partners could disagree about how fast to grow.",
     "correct": false,
-    "why": "A separate limitation of the joint venture."
+    "why": "This earns credit. It discusses the same option as the previous point, but the idea is new: shared profit and possible disagreement."
    },
    {
     "id": "c",
     "text": "A takeover gives full control of the recipes, which matter because the brand is built on them.",
     "correct": false,
-    "why": "A separate point about the takeover."
+    "why": "This earns credit. It is a separate point about the takeover, based on why the recipes matter."
    },
    {
     "id": "d",
     "text": "With a takeover, there would be no local partner to explain the licensing rules to the company.",
     "correct": true,
-    "why": "This repeats the first point from the other side. One idea is credited once."
+    "why": "This repeats the first point from the other side. It reads like balance, but one idea is credited once."
    }
   ]
  },
@@ -3742,7 +3736,7 @@
     "id": "a",
     "text": "A franchise, with one hospital licensing its name to the other",
     "correct": false,
-    "why": "Neither wants to use the other's brand or system."
+    "why": "Neither wants to use the other's brand or system. A franchise licenses a business format, and does not share an asset."
    },
    {
     "id": "b",
@@ -3894,13 +3888,13 @@
     "id": "a",
     "text": "\"Our appetite for new ideas remains high, with small trials before a full launch.\"",
     "correct": false,
-    "why": "Reasonable: it links appetite to a limit."
+    "why": "Reasonable. A high appetite may sound alarming, but it comes with a limit: small trials before a full launch."
    },
    {
     "id": "b",
     "text": "\"Each country manager now reports key risks to a group team each month.\"",
     "correct": false,
-    "why": "Reasonable: it gives a view across the whole group."
+    "why": "Reasonable. Reports from three countries can look like bureaucracy, but they give one view across the whole group."
    },
    {
     "id": "c",
@@ -3912,7 +3906,7 @@
     "id": "d",
     "text": "\"We accept some late deliveries in the first month in a new city.\"",
     "correct": false,
-    "why": "Reasonable: it is a conscious acceptance of a modest risk."
+    "why": "Reasonable. Accepting failure may seem careless, but this is a conscious choice about a modest and temporary risk."
    }
   ]
  },
@@ -3938,7 +3932,7 @@
     "id": "b",
     "text": "There is a high level of operational risk that will need to be managed with great care by the company's managers",
     "correct": false,
-    "why": "A label without an event or a consequence."
+    "why": "A label without an event or a consequence. Risk vocabulary makes it sound complete, but nobody could act on it."
    },
    {
     "id": "c",
@@ -3950,7 +3944,7 @@
     "id": "d",
     "text": "The company should buy a second freezer",
     "correct": false,
-    "why": "This is a response, not a risk."
+    "why": "This is a response, not a risk. It jumps to the remedy before saying what could go wrong."
    }
   ]
  },
@@ -3990,7 +3984,7 @@
     "id": "i4",
     "text": "A booking clerk could enter the wrong dates for a guest",
     "answer": "Operational",
-    "why": "An everyday processing error."
+    "why": "An everyday processing error, which a check at the desk could catch."
    }
   ]
  },
@@ -4008,7 +4002,7 @@
     "id": "a",
     "text": "The risks are negatively correlated, so they cancel each other out",
     "correct": false,
-    "why": "They move in the same direction, not in opposite directions."
+    "why": "They move in the same direction, so the correlation is positive. This confuses two losses together with one offsetting the other."
    },
    {
     "id": "b",
@@ -4042,7 +4036,6 @@
   "answer": 4,
   "tolerance": 0,
   "unit": "points",
-  "explanation": "2 × 2 = 4, down from 10. The barrier reduces the impact, not the chance of a flood. Staff shortage scores 12, so it now stands out. But scores are only a guide: a rare event that could close the site may deserve attention even with a lower score than a frequent nuisance.",
   "stem": "A risk register scores probability and impact from 1 to 5, and multiplies them. Flood: probability 2, impact 5. Staff shortage: probability 4, impact 3. A new flood barrier would reduce the flood's impact to 2. What would the flood score become?",
   "commonErrors": [
    {
@@ -4124,7 +4117,7 @@
     "id": "b",
     "text": "There is a serious risk that a driver could be killed, which would harm the bakery's reputation",
     "correct": false,
-    "why": "This describes the risk. Mitigation was asked for."
+    "why": "This describes the risk at greater length. Mitigation was asked for, so it answers a different question."
    },
    {
     "id": "c",
@@ -4274,7 +4267,7 @@
     "id": "b",
     "text": "Ask kitchen staff to check food safety twice as often",
     "correct": false,
-    "why": "More checks by the same people do not give an independent view."
+    "why": "This confuses more checking with better checking. The same people would still be judging their own work."
    },
    {
     "id": "c",
@@ -4304,13 +4297,13 @@
     "id": "a",
     "text": "Plant operators test the water every hour and record the results.",
     "correct": false,
-    "why": "Correct: this is a first-line control."
+    "why": "Correct. Hourly tests are a check, which may suggest a higher line, but operators doing them in daily work are the first line."
    },
    {
     "id": "b",
     "text": "A quality team that is separate from the operators reviews the results each day.",
     "correct": false,
-    "why": "Correct: this is second-line oversight."
+    "why": "Correct. Being separate from operators may sound like audit, but the team works for management, so it is second-line oversight."
    },
    {
     "id": "c",
@@ -4322,7 +4315,7 @@
     "id": "d",
     "text": "External audit adds outside assurance, mainly on the financial statements.",
     "correct": false,
-    "why": "Correct: this is the fourth line and its usual focus."
+    "why": "Correct. It is the fourth line, and its usual focus is the financial statements, not water quality."
    }
   ]
  },
@@ -4352,7 +4345,7 @@
     "id": "c",
     "text": "External audit would have to take over the group's payroll",
     "correct": false,
-    "why": "There is no such link."
+    "why": "There is no such link. External audit's duties do not grow to fill gaps in the company's own management."
    },
    {
     "id": "d",
@@ -4373,7 +4366,6 @@
   "answer": 25,
   "tolerance": 0,
   "unit": "$000",
-  "explanation": "Owned: $300,000 + (5 × $40,000) = $500,000. Cloud: 5 × $95,000 = $475,000. The cloud is $25,000 cheaper, which is only 5%. Implication: cost alone should not decide this. A price rise of just over 5% would remove the saving, so flexibility, service levels and the cost of leaving matter more.",
   "stem": "A magazine printer compares two options over five years. Owned servers: $300,000 now, plus $40,000 a year to run. Cloud: $95,000 a year with no upfront cost. Ignore discounting. By how much is the cloud cheaper over five years, in $000?",
   "commonErrors": [
    {
@@ -4495,7 +4487,7 @@
     "id": "b",
     "text": "Two slides comparing the prices and features of three cloud providers for the clinic",
     "correct": false,
-    "why": "Choosing a provider was excluded."
+    "why": "The requirement excluded choosing a provider. This answers the question that would come next."
    },
    {
     "id": "c",
@@ -4507,7 +4499,7 @@
     "id": "d",
     "text": "A four-page report on the history and future of cloud computing in health care",
     "correct": false,
-    "why": "Wrong format, and too general."
+    "why": "Wrong format, and too general. Knowing a lot about the cloud is not the same as meeting this board's request."
    }
   ]
  },
@@ -4661,7 +4653,7 @@
     "id": "d",
     "text": "Buy the plants for every shop, because the data covers the whole chain and not only a sample of shops",
     "correct": false,
-    "why": "Complete data can still be read wrongly."
+    "why": "Complete data can still be read wrongly. A full set removes doubts about sampling, but not about cause."
    }
   ]
  },
@@ -4737,7 +4729,7 @@
     "id": "b",
     "text": "Use social media, email, a blog, search advertising, online videos and influencers to raise awareness among as many people as possible",
     "correct": false,
-    "why": "A list of channels with no link to these customers."
+    "why": "A list of channels with no link to these customers. It mistakes being seen for being wanted."
    },
    {
     "id": "c",
@@ -4918,7 +4910,7 @@
     "id": "a",
     "text": "Password length, software update settings and the technical design of a new firewall",
     "correct": false,
-    "why": "Operational detail. The board asked for a strategic response."
+    "why": "Operational detail. These steps are needed, but the board asked for a strategic response."
    },
    {
     "id": "b",
@@ -5016,7 +5008,7 @@
     "id": "i3",
     "text": "One person orders food, receives it and approves payment",
     "answer": "Control activities",
-    "why": "Duties are not separated."
+    "why": "Duties are not separated, so nobody would notice a false order or a missing delivery."
    },
    {
     "id": "i4",
@@ -5067,7 +5059,7 @@
     "id": "d",
     "text": "The zoo needs better internal controls over cash",
     "correct": false,
-    "why": "True, but too vague to act on."
+    "why": "True, but too vague to act on. It names the subject of the answer without giving one."
    }
   ]
  },
@@ -5276,7 +5268,7 @@
     "id": "b",
     "text": "A draft of the internal control report, ready for the company to publish",
     "correct": false,
-    "why": "The task was to explain why, not to write the report."
+    "why": "The task was to explain why, not to write the report. It confuses the document with the case for having it."
    },
    {
     "id": "c",
@@ -5288,7 +5280,7 @@
     "id": "d",
     "text": "A description of how to test each control in the purchasing system",
     "correct": false,
-    "why": "This is an audit programme."
+    "why": "This is an audit programme. It answers how controls are tested, not why owners should be told about them."
    }
   ]
  },
@@ -5303,7 +5295,6 @@
   "answer": 7.5,
   "tolerance": 0.05,
   "unit": "%",
-  "explanation": "$2.7m ÷ $36m = 7.5%. The figure means little by itself. Compare it with last year, the target and similar chains, then ask why it differs.",
   "stem": "A bookshop chain's operating profit was $2.7m on revenue of $36m. What was its operating margin, in %?",
   "commonErrors": [
    {
@@ -5331,7 +5322,6 @@
   "answer": -8,
   "tolerance": 0.05,
   "unit": "%",
-  "explanation": "Before: $8.0m ÷ 40 = $200,000 a site. After: $9.2m ÷ 50 = $184,000. Change: −$16,000 ÷ $200,000 = −8%. Total revenue rose by 15%, but each site earns less on average. New sites may need time, or may be taking customers from old ones. Managers should compare old and new sites before opening more.",
   "stem": "A chain of launderettes grew its revenue from $8.0m to $9.2m while opening new sites. The number of sites rose from 40 to 50. By what percentage did revenue per site change? Enter a fall as a negative number.",
   "commonErrors": [
    {
@@ -5364,7 +5354,7 @@
     "id": "a",
     "text": "Occupancy increased by 12 percentage points from 70% to 82%, while returning guests decreased by 7 percentage points from 35% to 28%",
     "correct": false,
-    "why": "Correct arithmetic with no reason and no implication."
+    "why": "Correct arithmetic. It has no reason and no implication, so it leaves the reader to do the analysis."
    },
    {
     "id": "b",
@@ -5376,7 +5366,7 @@
     "id": "c",
     "text": "The hotel needs to work harder on guest loyalty",
     "correct": false,
-    "why": "No evidence, no reason and no specific action."
+    "why": "No evidence, no reason and no specific action. It could be said of any hotel."
    },
    {
     "id": "d",
@@ -5433,7 +5423,6 @@
   "answer": 37.5,
   "tolerance": 0.05,
   "unit": "%",
-  "explanation": "$45m ÷ ($45m + $75m) = 37.5%. Whether this is high depends on the industry, how steady the cash flows are and any limit agreed with lenders.",
   "stem": "A company has debt of $45m and equity of $75m. What is its gearing, measured as debt ÷ (debt + equity), in %?",
   "commonErrors": [
    {
@@ -5457,7 +5446,6 @@
   "answer": 30,
   "tolerance": 0.05,
   "unit": "%",
-  "explanation": "Equity becomes $105m. $45m ÷ ($45m + $105m) = 30%. A rights issue reduces gearing from 37.5%, which leaves more room to borrow later. But shareholders must be willing to invest, so the company needs a convincing reason.",
   "stem": "The same company (debt $45m, equity $75m) raises $30m through a rights issue. Ignoring issue costs, what is its new gearing, measured as debt ÷ (debt + equity), in %?",
   "commonErrors": [
    {
@@ -5489,13 +5477,13 @@
     "id": "a",
     "text": "It will receive no cash until the lease comes to an end",
     "correct": false,
-    "why": "The cash is received at the time of sale."
+    "why": "The cash is received at the time of sale. The later payments go the other way, from the company to the new owner."
    },
    {
     "id": "b",
     "text": "Its shareholders will have to put more money into the company",
     "correct": false,
-    "why": "That describes a rights issue."
+    "why": "That describes a rights issue. The two sources are often confused because both raise cash without a loan."
    },
    {
     "id": "c",
@@ -5561,7 +5549,6 @@
   "answer": -50,
   "tolerance": 0.5,
   "unit": "$",
-  "explanation": "Budget: 10,000 × 0.5 × $0.80 = $4,000. Actual: $4,050, so $50 adverse. The small total hides two larger movements. Price was $0.75 a kg, saving 5,400 × $0.05 = $270. But 400 kg extra was used, costing 400 × $0.80 = $320. Cheaper flour may have caused more waste, so the buyer and the baker should look at it together.",
   "stem": "A bakery planned to make 10,000 loaves using 0.5 kg of flour each at $0.80 a kg. It made 10,000 loaves and used 5,400 kg, which cost $4,050. By how much was the flour cost over budget (adverse) or under budget (favourable) in total? Enter $, with adverse as a negative number.",
   "commonErrors": [
    {
@@ -5589,7 +5576,6 @@
   "answer": 18000,
   "tolerance": 0,
   "unit": "$",
-  "explanation": "Adjusted budget: $600,000 × 1.10 = $660,000. Actual: $642,000, so spending was $18,000 lower. Against the original budget it looked $42,000 over. A fair comparison allows for activity, so the manager deserves credit, not criticism, provided that service quality held up.",
   "stem": "A call centre budgeted $600,000 for wages and spent $642,000. Calls were 10% higher than planned, and wages vary directly with calls. By how much was spending below a budget adjusted for the actual number of calls, in $?",
   "commonErrors": [
    {
@@ -5743,7 +5729,7 @@
     "id": "b",
     "text": "Better routes, cheaper fuel and one brand, which are the reasons for merging",
     "correct": false,
-    "why": "These are benefits of the change, not its context."
+    "why": "These are benefits of the change, not its context. They explain why to merge, not how the setting will affect the merger."
    },
    {
     "id": "c",
@@ -5788,7 +5774,7 @@
    {
     "id": "s4",
     "text": "Extend the roles to all sections, using lessons from the first",
-    "why": "The change is widened."
+    "why": "The change is widened once the first section has shown what works."
    },
    {
     "id": "s5",
@@ -5926,7 +5912,6 @@
   "answer": 3.6,
   "tolerance": 0.05,
   "unit": "years",
-  "explanation": "Net saving: $35,000 − $10,000 = $25,000 a year. $90,000 ÷ $25,000 = 3.6 years. Happier visitors are a real benefit, but the $5,000 is hard to support, so it should be described rather than added in as if it were cash. The $35,000 is realised only if staff hours really fall or are used elsewhere.",
   "stem": "A library's new booking system costs $90,000 to set up and $10,000 a year to run. It should save $35,000 a year in staff time. The project team also counts $5,000 a year for \"happier visitors\". Using only the savings in staff time, how many years will it take to recover the set-up cost?",
   "commonErrors": [
    {
@@ -6077,7 +6062,7 @@
     "id": "b",
     "text": "Talent management covers how an organisation attracts, develops, keeps and rewards the skilled people whom it needs",
     "correct": false,
-    "why": "A sound definition, with no use of the case."
+    "why": "A sound definition, with no use of the case. It would be word for word the same for a bakery."
    },
    {
     "id": "c",
@@ -6193,7 +6178,7 @@
     "id": "b",
     "text": "One in eight small shops have signed up with two payment apps, and card fees bring in 30% of the bank's profit",
     "correct": false,
-    "why": "The right facts, but no meaning has been added."
+    "why": "The right facts, but no meaning has been added. The reader is not told how much profit is at risk or what to do."
    },
    {
     "id": "c",
@@ -6277,7 +6262,7 @@
     "id": "c",
     "text": "Loss of all other payment methods once the new one is accepted",
     "correct": false,
-    "why": "Accepting one method does not end the others."
+    "why": "Accepting one method does not end the others. This assumes that a new technology must replace everything before it."
    },
    {
     "id": "d",
@@ -6657,7 +6642,6 @@
   "answer": 720,
   "tolerance": 0,
   "unit": "$000",
-  "explanation": "$640,000 + $90,000 + $30,000 − $40,000 = $720,000. The ovens are only part of the need. If the company raised $640,000, it could open the site and then run short of cash to buy flour and pay staff. A sensible plan also adds an allowance for delay.",
   "stem": "A bakery chain plans a new site. It needs ovens costing $640,000, working capital of $90,000 and staff training of $30,000. It will sell old ovens for $40,000. How much finance does the plan need in total, in $000?",
   "commonErrors": [
    {
