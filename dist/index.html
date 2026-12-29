@@ -203,7 +203,7 @@ function md(text, label, head3 = 'h3') {
     if (l.startsWith('|')) {
       const rows = []; while (i < L.length && L[i].startsWith('|')) rows.push(L[i++].split('|').slice(1, -1).map(c => c.trim()));
       const head = rows[0], bodyRows = rows.slice(2); const right = head.map((_, k) => k > 0 && bodyRows.every(r => !r[k] || isNum(r[k])));
-      root.append(h('div.tw', { tabindex: 0, role: 'region', 'aria-label': label ? 'Table: ' + label : 'Table' }, h('table',
+      root.append(h('div.tw', { tabindex: 0, role: 'region', 'aria-label': `Table ${root.querySelectorAll('.tw').length + 1}${label ? ': ' + label : ''}` }, h('table',
         h('thead', h('tr', head.map((c, k) => c ? h('th' + (right[k] ? '.r' : ''), { scope: 'col' }, inline(c)) : h('td')))),
         h('tbody', bodyRows.map(r => h('tr', r.map((c, k) => k ? h('td' + (right[k] ? '.r' : ''), inline(c)) : h('th', { scope: 'row' }, inline(c)))))))));
     } else if (l.startsWith('### ')) { root.append(h(head3, inline(l.slice(4)))); i++; }
