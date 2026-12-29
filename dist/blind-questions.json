@@ -14,7 +14,7 @@
    "options": [
     {
      "id": "a",
-     "text": "She chairs the weekly delay meeting and circulates the minutes on the same day"
+     "text": "She keeps the weekly delay meeting short and sends out the minutes on the same day"
     },
     {
      "id": "b",
@@ -22,11 +22,11 @@
     },
     {
      "id": "c",
-     "text": "She admits what went wrong and takes the blame herself"
+     "text": "She told staff that last month's failure was her own decision"
     },
     {
      "id": "d",
-     "text": "She sets each depot a monthly punctuality target"
+     "text": "She gives each depot a monthly punctuality target and follows up every miss"
     }
    ]
   },
@@ -129,7 +129,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Explain the reasons in a newsletter and let each crew adopt the rules when it is ready"
+     "text": "Explain the reasons in person this week, then let each crew choose its own start date"
     },
     {
      "id": "b",
@@ -137,11 +137,11 @@
     },
     {
      "id": "c",
-     "text": "Threaten to dismiss anybody who questions the rules"
+     "text": "Issue the rules by email today, and discipline any crew that breaks them"
     },
     {
      "id": "d",
-     "text": "Invite all staff to design new isolation rules together, so that they feel full ownership"
+     "text": "Invite shift leaders to redesign the rules together, so that crews feel ownership of them"
     }
    ]
   },
@@ -286,15 +286,15 @@
     },
     {
      "id": "b",
-     "text": "Print \"honest advice\" on business cards, office walls and the company's website"
+     "text": "Publish a code of honest advice and ask every agent to sign it"
     },
     {
      "id": "c",
-     "text": "Ask staff to complete an online module that explains the meaning of culture"
+     "text": "Train every agent in balanced advice, with a short test each year"
     },
     {
      "id": "d",
-     "text": "Recruit more agents so that each has fewer clients"
+     "text": "End the morning sales calls and the top seller's reserved parking space"
     }
    ]
   },
@@ -342,7 +342,7 @@
    "options": [
     {
      "id": "a",
-     "text": "There will be no effect, because one manager's role is a private matter"
+     "text": "Little will change, because the policy itself is still in place"
     },
     {
      "id": "b",
@@ -350,11 +350,11 @@
     },
     {
      "id": "c",
-     "text": "The announcement will still work, provided that it is repeated often enough by senior managers"
+     "text": "Staff will be unsure at first, but repeated messages from leaders will restore their trust"
     },
     {
      "id": "d",
-     "text": "Reporting will rise because staff now know that concerns are read"
+     "text": "Small concerns will dry up, but staff will still report serious ones"
     }
    ]
   },
@@ -404,11 +404,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Send the one-week notice to every customer, because equal treatment is fair and the law requires no more"
+     "text": "Send the one-week notice to every customer, because equal treatment is fair"
     },
     {
      "id": "b",
-     "text": "Ask the communications team to prepare a statement in case the centre complains"
+     "text": "Send the notice, and give the centre the name of a manager to call if it has problems"
     },
     {
      "id": "c",
@@ -416,7 +416,7 @@
     },
     {
      "id": "d",
-     "text": "Cancel the pipe replacement so that nobody is affected"
+     "text": "Do the work overnight, when most customers will not notice"
     }
    ]
   },
@@ -530,7 +530,7 @@
    "options": [
     {
      "id": "a",
-     "text": "The council rejects the application to protect its reputation"
+     "text": "The council asks the developer to withdraw and to apply again next year"
     },
     {
      "id": "b",
@@ -542,7 +542,7 @@
     },
     {
      "id": "d",
-     "text": "The council dismisses her for having an undeclared conflict of interest"
+     "text": "She tells her manager in private, and finishes the assessment under closer supervision"
     }
    ]
   },
@@ -621,11 +621,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Pay it this once, because the amount is small and customers are waiting for their goods"
+     "text": "Pay it this once, as it is small, and record it openly as a facilitation payment"
     },
     {
      "id": "b",
-     "text": "Pay it, but record it as \"transport costs\""
+     "text": "Ask the shipping agent to pay it and add the amount to the agent's fee"
     },
     {
      "id": "c",
@@ -633,7 +633,7 @@
     },
     {
      "id": "d",
-     "text": "Stop trading in that country with immediate effect"
+     "text": "Pay it if a senior customs officer confirms that such payments are normal"
     }
    ]
   },
@@ -653,15 +653,15 @@
     },
     {
      "id": "b",
-     "text": "Ask the manager to sign a statement each year confirming that no fraud has taken place"
+     "text": "Ask the manager to sign a yearly statement that no fraud has taken place"
     },
     {
      "id": "c",
-     "text": "Pay invoices faster"
+     "text": "Replace the approved supplier list every two years"
     },
     {
      "id": "d",
-     "text": "Move the manager to a larger office with glass walls"
+     "text": "Have finance check that each invoice matches the manager's order"
     },
     {
      "id": "e",
@@ -683,19 +683,19 @@
    "options": [
     {
      "id": "a",
-     "text": "\"Three contracts in a month at 14% can only mean that bribes are being paid, and you should have realised this yourself.\""
+     "text": "\"Three contracts in a month at 14% shows that bribes are being paid. Her contract should end today.\""
     },
     {
      "id": "b",
-     "text": "\"Three wins is an impressive result. Before we extend her contract, could we see what the additional commission paid for?\""
+     "text": "\"Three wins is an impressive result. However, a 14% commission against the usual 5% is unexplained, so her contract should not be extended until we have evidence of the work it paid for.\""
     },
     {
      "id": "c",
-     "text": "\"Have you considered whether this is right? Are you sure? What do other people think about it?\""
+     "text": "\"Is 14% normal? What did she do to earn it? Should we be worried about how these contracts were won, and who approved the rate?\""
     },
     {
      "id": "d",
-     "text": "\"Congratulations. We should offer the same 14% to all our agents so that they perform as well as she does.\""
+     "text": "\"The wins are impressive. However, 14% is expensive, so we should offer her 10% when the contract is renewed.\""
     }
    ]
   },
@@ -778,15 +778,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Shareholders should have been allowed to run the company themselves"
+     "text": "Owners took no part in the choice of the club"
     },
     {
      "id": "b",
-     "text": "The company did not have a sponsorship policy"
+     "text": "The purchase is outside the company's main business"
     },
     {
      "id": "c",
-     "text": "Football clubs often lose money, so the board should have chosen a different sport to sponsor"
+     "text": "Football clubs often lose money, so the return on the purchase is likely to be poor"
     },
     {
      "id": "d",
@@ -810,15 +810,15 @@
     },
     {
      "id": "b",
-     "text": "Wait for the next annual report, because investors should not speak to companies between reports"
+     "text": "Wait for the annual meeting, so that all shareholders hear the answer together"
     },
     {
      "id": "c",
-     "text": "Instruct the operations director to raise drivers' wages"
+     "text": "Vote against the chair at the next annual meeting"
     },
     {
      "id": "d",
-     "text": "Sell the whole holding at once without any explanation"
+     "text": "Sell half of the holding, and explain the reason in a letter to the board"
     }
    ]
   },
@@ -875,7 +875,7 @@
     },
     {
      "id": "i2",
-     "text": "The bank, whose loan is secured and paid up to date"
+     "text": "The bank, whose loan terms let it veto large changes of use, and which is paid up to date"
     },
     {
      "id": "i3",
@@ -927,7 +927,7 @@
    "options": [
     {
      "id": "a",
-     "text": "They should be treated as the only group that matters"
+     "text": "They should be kept informed by newsletter, because their interest is high and their power is low"
     },
     {
      "id": "b",
@@ -935,11 +935,11 @@
     },
     {
      "id": "c",
-     "text": "Their interest is falling now that a politician speaks for them"
+     "text": "Their concern now belongs to the politician, so the port should deal only with that office"
     },
     {
      "id": "d",
-     "text": "Nothing changes, because residents have no contract with the port and no direct vote on its licence"
+     "text": "Nothing changes, because residents have no contract with the port and no vote on its licence"
     }
    ]
   },
@@ -987,11 +987,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Plant 500 trees at its head office and share photographs"
+     "text": "Plant enough trees to offset the emissions of its factories"
     },
     {
      "id": "b",
-     "text": "Add a page to its website which explains that farmers are important"
+     "text": "Publish a code that asks cocoa traders to treat farmers fairly"
     },
     {
      "id": "c",
@@ -999,7 +999,7 @@
     },
     {
      "id": "d",
-     "text": "Donate chocolate bars to a school fair"
+     "text": "Give 1% of profit to schools in the country where most of its chocolate is sold"
     }
    ]
   },
@@ -1054,11 +1054,11 @@
     },
     {
      "id": "b",
-     "text": "Improve accessibility"
+     "text": "Improve accessibility at every stage of the journey, from booking to arrival"
     },
     {
      "id": "c",
-     "text": "Set up a new charitable foundation to support a range of good causes around the world"
+     "text": "Set up a fund that supports disability charities in each country it flies to"
     },
     {
      "id": "d",
@@ -1114,7 +1114,7 @@
     },
     {
      "id": "c",
-     "text": "Rules-based, because all listed companies are told the same"
+     "text": "Rules-based, because all listed companies are given the same requirement"
     },
     {
      "id": "d",
@@ -1191,7 +1191,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Give the founder a casting vote so that decisions stay quick after the investors arrive"
+     "text": "Make a relative chief executive, with the founder staying as chair"
     },
     {
      "id": "b",
@@ -1199,11 +1199,11 @@
     },
     {
      "id": "c",
-     "text": "Keep the present board, but publish its photographs and biographies"
+     "text": "Invite the new investors to the weekly management meeting"
     },
     {
      "id": "d",
-     "text": "Copy the exact committee structure of a large bank"
+     "text": "Copy the full committee structure of a large listed bank"
     },
     {
      "id": "e",
@@ -1262,11 +1262,11 @@
    "options": [
     {
      "id": "a",
-     "text": "It would replace the audited financial statements, so the company would save money each year"
+     "text": "It would replace the audited financial statements, so readers would have one document"
     },
     {
      "id": "b",
-     "text": "It would contain more pages, so readers would have more information to work with"
+     "text": "It would list all of the social and environmental projects that we support"
     },
     {
      "id": "c",
@@ -1274,7 +1274,7 @@
     },
     {
      "id": "d",
-     "text": "It would prove the company is ethical"
+     "text": "It would present the same figures in plainer language for readers who are not accountants"
     }
    ]
   },
@@ -1297,7 +1297,7 @@
     },
     {
      "id": "b",
-     "text": "Integrated reporting is regarded as best practice around the world, and many leading companies have already adopted it with success"
+     "text": "Investors now expect integrated reports, so publishing one would improve the hotel chain's image"
     },
     {
      "id": "c",
@@ -1349,7 +1349,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Breweries cannot be certified"
+     "text": "Certification looks at waste and water only, so emissions were never considered"
     },
     {
      "id": "b",
@@ -1357,11 +1357,11 @@
     },
     {
      "id": "c",
-     "text": "Nothing is wrong: certification is given only to companies with low emissions"
+     "text": "The certificate says nothing about emissions until it has been renewed once"
     },
     {
      "id": "d",
-     "text": "Certification covers only financial controls over green spending"
+     "text": "Certification shows only that the brewery obeys the environmental law of the country where it operates"
     }
    ]
   },
@@ -1377,7 +1377,7 @@
    "steps": [
     {
      "id": "p",
-     "text": "Identify the main environmental impacts"
+     "text": "Identify the main environmental impacts that the agreed policy must address"
     },
     {
      "id": "q",
@@ -1441,7 +1441,7 @@
    "options": [
     {
      "id": "a",
-     "text": "An end to the need for managers to be involved"
+     "text": "Lower emissions than any competitor of the same size"
     },
     {
      "id": "b",
@@ -1449,7 +1449,7 @@
     },
     {
      "id": "c",
-     "text": "The right to ignore environmental law in its own country"
+     "text": "Exemption from visits by the environmental regulator"
     },
     {
      "id": "d",
@@ -1457,7 +1457,7 @@
     },
     {
      "id": "e",
-     "text": "A guarantee that it will never be fined"
+     "text": "Proof that all of its suppliers meet the same standard"
     }
    ]
   },
@@ -1566,15 +1566,15 @@
     },
     {
      "id": "b",
-     "text": "The amount will be material to the financial statements"
+     "text": "The amount may be material to the financial statements"
     },
     {
      "id": "c",
-     "text": "It shows that the chief executive has committed a serious crime and must be removed"
+     "text": "It is evidence of fraud, which the board must report to the police"
     },
     {
      "id": "d",
-     "text": "The board must approve every use of company cars, and this trip was not in the approved list"
+     "text": "It shows that the board should approve each use of a company car in future"
     }
    ]
   },
@@ -1592,11 +1592,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Appoint one woman to the board to meet expectations on diversity"
+     "text": "Appoint a woman or a younger director, to meet investors' expectations on diversity"
     },
     {
      "id": "b",
-     "text": "Ensure the board has appropriate diversity of thought"
+     "text": "Send all directors on a two-day course about data before the launch"
     },
     {
      "id": "c",
@@ -1620,7 +1620,7 @@
    "options": [
     {
      "id": "a",
-     "text": "No induction, because her outsider's view should be kept fresh"
+     "text": "A week at head office with board minutes, policies and past strategy papers"
     },
     {
      "id": "b",
@@ -1628,11 +1628,11 @@
     },
     {
      "id": "c",
-     "text": "A folder that contains five years of board minutes, all company policies and the full text of maritime law"
+     "text": "Online courses in maritime law and marine insurance"
     },
     {
      "id": "d",
-     "text": "A social dinner with the chief executive"
+     "text": "A lunch with each of the other directors, to hear their views of the company"
     }
    ]
   },
@@ -1652,7 +1652,7 @@
     },
     {
      "id": "b",
-     "text": "Measure the review by the number of meetings held"
+     "text": "Compare the number and length of meetings with those of similar companies"
     },
     {
      "id": "c",
@@ -1660,7 +1660,7 @@
     },
     {
      "id": "d",
-     "text": "Hold the review every two years to give directors more time to improve before the next one"
+     "text": "Have the chair interview each director in private about their own performance"
     }
    ]
   },
@@ -1678,19 +1678,19 @@
    "options": [
     {
      "id": "a",
-     "text": "\"The gender balance is a real strength. However, with seven bankers, who can judge whether our childcare plans are sound?\""
+     "text": "\"The gender balance is a real strength. However, all seven of us are bankers, so nobody on the board can judge whether our childcare plans are sound.\""
     },
     {
      "id": "b",
-     "text": "\"Have you thought about diversity more widely? It would be good to consider all kinds of diversity.\""
+     "text": "\"Is gender the only kind of diversity that counts? What about age and experience? Should we not look at this more widely?\""
     },
     {
      "id": "c",
-     "text": "\"I am afraid that you do not understand diversity, and the board should be replaced as soon as possible.\""
+     "text": "\"The claim is too strong, because four of the seven are still men. One more woman would make the board balanced.\""
     },
     {
      "id": "d",
-     "text": "\"I agree that three women out of seven is a good proportion, and I see no reason to look at this again.\""
+     "text": "\"Three women out of seven is a good proportion, so I agree that no further action is needed this year.\""
     }
    ]
   },
@@ -1828,15 +1828,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Share options that can be used after three years, so that the director thinks about the long term"
+     "text": "A long-term award linked to growth in the charity's reserves"
     },
     {
      "id": "b",
-     "text": "A bonus for each year that the director stays"
+     "text": "A bonus for each full year that the director stays"
     },
     {
      "id": "c",
-     "text": "A percentage of each donation"
+     "text": "A bonus linked to the total donations raised each year"
     },
     {
      "id": "d",
@@ -1899,19 +1899,19 @@
    "options": [
     {
      "id": "a",
-     "text": "\"The comparison group is much larger than we are. Could we see rates at similar companies before we decide?\""
+     "text": "\"The comparison uses companies ten times our size, so it does not show that our directors are underpaid. We need rates from similar companies before we decide.\""
     },
     {
      "id": "b",
-     "text": "\"If our directors are paid 30% less than average, then we have no choice but to correct this to avoid losing them.\""
+     "text": "\"If our directors are paid 30% less than average, we must correct this or risk losing them.\""
     },
     {
      "id": "c",
-     "text": "\"A 30% rise seems a lot, and staff may be unhappy.\""
+     "text": "\"A 30% rise would upset our staff, so it should be refused whatever the comparison shows.\""
     },
     {
      "id": "d",
-     "text": "\"Consultants always recommend higher pay because they want more work, so the whole report should be ignored.\""
+     "text": "\"Consultants gain when they recommend higher pay, so this report can be set aside.\""
     }
    ]
   },
@@ -1957,7 +1957,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Continue with the plan unchanged, because it was approved by the last council and has three years left to run"
+     "text": "Carry on with the approved plan, and consider meals when it ends"
     },
     {
      "id": "b",
@@ -1965,11 +1965,11 @@
     },
     {
      "id": "c",
-     "text": "Refuse, because officials know more about education than politicians do"
+     "text": "Write a paper for councillors that explains why the promise was a mistake"
     },
     {
      "id": "d",
-     "text": "Start free meals tomorrow without any estimate of cost"
+     "text": "Start meals in a few schools at once, to show quick progress"
     }
    ]
   },
@@ -1996,11 +1996,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Whether the car park company is likely to earn a good profit from the arrangement"
+     "text": "Whether the rent matches what the company would pay for a similar site"
     },
     {
      "id": "b",
-     "text": "Whether other hospices have car parks"
+     "text": "Whether neighbours would object to the extra traffic"
     },
     {
      "id": "c",
@@ -2008,7 +2008,7 @@
     },
     {
      "id": "d",
-     "text": "Whether the $200,000 can be paid to the trustees as a dividend"
+     "text": "Whether an extra $200,000 a year would improve the charity's yearly surplus"
     }
    ]
   },
@@ -2084,7 +2084,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Stop using scenarios, because nobody can know what will happen"
+     "text": "Plan for the scenario in which cities ban scooters, because preparing for the worst is the safest course"
     },
     {
      "id": "b",
@@ -2092,7 +2092,7 @@
     },
     {
      "id": "c",
-     "text": "Take an average of all three scenarios and base next year's budget on it"
+     "text": "Take an average of the three, and base next year's budget on it"
     },
     {
      "id": "d",
@@ -2221,7 +2221,7 @@
     },
     {
      "id": "d",
-     "text": "It will certainly fail, because no company can design equipment in another country"
+     "text": "It will certainly fail, because no company can design equipment in a country other than its own"
     }
    ]
   },
@@ -2347,15 +2347,15 @@
     },
     {
      "id": "b",
-     "text": "Charge all members the same and advertise \"a gym for everyone\" across the whole city"
+     "text": "Cut the price for every member who comes between 10:00 and 15:00"
     },
     {
      "id": "c",
-     "text": "Close from 10:00 to 15:00"
+     "text": "Buy more equipment for the evening, when students come"
     },
     {
      "id": "d",
-     "text": "Focus on students, because young people are the most interested in fitness"
+     "text": "Send all three groups the same message about the benefits of fitness"
     }
    ]
   },
@@ -2438,7 +2438,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Replace the wholesaler at once with the maker's own lorries across the whole country"
+     "text": "Move to another wholesaler that promises faster delivery to every shop"
     },
     {
      "id": "b",
@@ -2446,11 +2446,11 @@
     },
     {
      "id": "c",
-     "text": "Improve the cheese recipe, as quality is the basis of any food company's reputation"
+     "text": "Ask people who buy the cheese to email the maker about faults"
     },
     {
      "id": "d",
-     "text": "Print larger labels"
+     "text": "Test each new label in a cold room before it is used"
     }
    ]
   },
@@ -2467,7 +2467,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Recipe development"
+     "text": "Choosing and tasting cocoa beans"
     },
     {
      "id": "b",
@@ -2475,7 +2475,7 @@
     },
     {
      "id": "c",
-     "text": "Tasting and quality checks before release"
+     "text": "Quality checks before release"
     },
     {
      "id": "d",
@@ -2483,7 +2483,7 @@
     },
     {
      "id": "e",
-     "text": "Office cleaning"
+     "text": "Support for office computers"
     }
    ]
   },
@@ -2559,7 +2559,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Recognise that knowledge is an important resource for organisations"
+     "text": "Offer her a bonus for each year that she stays past the age of 63"
     },
     {
      "id": "b",
@@ -2567,11 +2567,11 @@
     },
     {
      "id": "c",
-     "text": "Recruit a replacement when she retires"
+     "text": "Recruit an experienced glass artist from another studio when she gives notice"
     },
     {
      "id": "d",
-     "text": "Introduce a knowledge management system with a searchable database, discussion boards and artificial intelligence for all employees"
+     "text": "Ask her to write a full manual of her colour recipes before she retires"
     }
    ]
   },
@@ -2732,15 +2732,15 @@
     },
     {
      "id": "b",
-     "text": "Buy the paint company, because owning two different businesses always spreads risk"
+     "text": "Buy the paint company, because owning two businesses spreads risk"
     },
     {
      "id": "c",
-     "text": "Do nothing, because growth has always brought problems"
+     "text": "Cut prices at home to win builders from rivals"
     },
     {
      "id": "d",
-     "text": "Open showrooms in six countries so that the company has a global presence from the start"
+     "text": "Open its own showroom in one nearby country"
     }
    ]
   },
@@ -2826,7 +2826,7 @@
     },
     {
      "id": "c",
-     "text": "The company would pay fees to the franchisees each month"
+     "text": "The company would pay fees to the franchisees each month for the right to use their buildings"
     },
     {
      "id": "d",
@@ -2889,7 +2889,7 @@
     },
     {
      "id": "b",
-     "text": "An informal promise to help each other"
+     "text": "A contract in which one hospital owns the scanner and sells time to the other"
     },
     {
      "id": "c",
@@ -2897,7 +2897,7 @@
     },
     {
      "id": "d",
-     "text": "A merger of the two hospitals, so that all costs can be combined in the longer term"
+     "text": "A merger of the two hospitals, so that all costs can be combined"
     }
    ]
   },
@@ -2913,15 +2913,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Lend to every museum that asks, because the board accepts risk"
+     "text": "Lend widely, and insure each work for its full market value"
     },
     {
      "id": "b",
-     "text": "Let each curator decide what level of risk feels right"
+     "text": "Let each curator decide, because curators know the works best"
     },
     {
      "id": "c",
-     "text": "Stop lending, because any journey could damage a painting"
+     "text": "Lend only to museums in the same city, so that journeys are short"
     },
     {
      "id": "d",
@@ -2941,15 +2941,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Only external auditors can manage risk"
+     "text": "The risk manager should take only operational risks, and leave strategic ones to department heads"
     },
     {
      "id": "b",
-     "text": "Nothing is wrong, as the post exists to take risk away from departments"
+     "text": "The company needs one risk manager in each department, not one for all"
     },
     {
      "id": "c",
-     "text": "The risk manager should report to the head of sales"
+     "text": "The company should have set up a risk committee first"
     },
     {
      "id": "d",
@@ -2969,7 +2969,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Send the 90-page risk policy to all staff by email each January"
+     "text": "Have every worker sign each January that they have read the 90-page risk policy"
     },
     {
      "id": "b",
@@ -2977,7 +2977,7 @@
     },
     {
      "id": "c",
-     "text": "Discipline any worker who reports a near miss"
+     "text": "Hold an inquiry at any site that reports more near misses than average"
     },
     {
      "id": "d",
@@ -2985,7 +2985,7 @@
     },
     {
      "id": "e",
-     "text": "Discuss risk only at the annual board meeting"
+     "text": "Give the risk manager sole charge of site risk assessments"
     }
    ]
   },
@@ -3011,7 +3011,7 @@
     },
     {
      "id": "c",
-     "text": "\"The risk register was prepared when we started, and it has not needed changes since.\""
+     "text": "\"Each year we check that the risks which we recorded at the start still apply.\""
     },
     {
      "id": "d",
@@ -3170,7 +3170,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Stop all deliveries"
+     "text": "Replace the two drivers with more experienced ones"
     },
     {
      "id": "b",
@@ -3182,7 +3182,7 @@
     },
     {
      "id": "d",
-     "text": "Drivers should be reminded that they must take more care on the road and that safety is everybody's responsibility at all times"
+     "text": "Send every driver on a road-safety course each year"
     }
    ]
   },
@@ -3198,7 +3198,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Close the quarry, because the risk is not zero"
+     "text": "Buy it, but spread the cost over three years so that the quarry can afford it"
     },
     {
      "id": "b",
@@ -3210,7 +3210,7 @@
     },
     {
      "id": "d",
-     "text": "Raise dust to the legal limit, because the company is allowed to"
+     "text": "Do not buy it, and stop monitoring, because dust is far below the limit"
     }
    ]
   },
@@ -3226,7 +3226,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Rent more land for red roses to increase profit in good years"
+     "text": "Buy insurance against disease in the crop before the festival"
     },
     {
      "id": "b",
@@ -3292,11 +3292,11 @@
     },
     {
      "id": "b",
-     "text": "Remove the kitchen checks, since they are only the first line of defence"
+     "text": "Ask kitchen staff to check food safety twice as often"
     },
     {
      "id": "c",
-     "text": "Add a fifth layer of review to refunds, because so many people already find it important"
+     "text": "Keep the refund reviews as they are, because customers notice refunds first"
     },
     {
      "id": "d",
@@ -3388,11 +3388,11 @@
     },
     {
      "id": "b",
-     "text": "Whether the cloud provider has a well-known name and many large customers in other industries"
+     "text": "Whether the provider has large customers in the hotel industry who recommend its service"
     },
     {
      "id": "c",
-     "text": "Whether cloud computing is modern enough for the hotel's image"
+     "text": "How many staff will need training on the new booking screens"
     },
     {
      "id": "d",
@@ -3412,7 +3412,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Customers will never be able to change supplier"
+     "text": "Farmers will pay less for each tonne of feed"
     },
     {
      "id": "b",
@@ -3420,7 +3420,7 @@
     },
     {
      "id": "c",
-     "text": "The feed will be of better quality"
+     "text": "The animals will need less feed"
     },
     {
      "id": "d",
@@ -3428,7 +3428,7 @@
     },
     {
      "id": "e",
-     "text": "There will be no need for a contract with farmers"
+     "text": "Farmers will find it easier to change supplier"
     }
    ]
   },
@@ -3474,11 +3474,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Give up all use of data in lending"
+     "text": "Give up the model and return to manual decisions for good"
     },
     {
      "id": "b",
-     "text": "Continue, because the model only reflects the bank's own history"
+     "text": "Set the approval rate for women's firms to match that for men's"
     },
     {
      "id": "c",
@@ -3503,15 +3503,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Counting how many terabytes of data are collected each month"
+     "text": "Adding up total sales of all products for each month"
     },
     {
      "id": "b",
-     "text": "Storing the data for as long as possible in case it is useful"
+     "text": "Keeping every customer's records for ten years in case they become useful"
     },
     {
      "id": "c",
-     "text": "Showing the chief executive that rivals also use big data"
+     "text": "Reporting the average spend of all loyalty-card holders"
     },
     {
      "id": "d",
@@ -3538,11 +3538,11 @@
    "options": [
     {
      "id": "a",
-     "text": "\"Robots put people out of work, so this proposal should not be considered by the company.\""
+     "text": "\"Robots will cost jobs, so the company needs a staff plan before it discusses the saving.\""
     },
     {
      "id": "b",
-     "text": "\"Could we trial them on our own fragile items first? The demonstration may have used standard boxes, so 40% may not apply here.\""
+     "text": "\"The demonstration may have used standard boxes, and our goods are fragile and odd-shaped, so 40% may not apply here. A trial on our own items should come first.\""
     },
     {
      "id": "c",
@@ -3550,7 +3550,7 @@
     },
     {
      "id": "d",
-     "text": "\"Are you sure about 40%? It seems very high to me.\""
+     "text": "\"Are you sure about 40%? Did the site handle goods like ours? Who paid for the demonstration?\""
     }
    ]
   },
@@ -3570,7 +3570,7 @@
     },
     {
      "id": "b",
-     "text": "Collect ten more years of data before taking any decision at all"
+     "text": "Ask shops with few plants to explain their low sales"
     },
     {
      "id": "c",
@@ -3578,7 +3578,7 @@
     },
     {
      "id": "d",
-     "text": "Buy the plants, because the data comes from every shop and so must be reliable"
+     "text": "Buy the plants for every shop, because the data covers the whole chain and not only a sample of shops"
     }
    ]
   },
@@ -3648,7 +3648,7 @@
     },
     {
      "id": "d",
-     "text": "Close the shop and sell only online, because rents are high"
+     "text": "Put the full range of wools online, with free delivery for orders above $50"
     }
    ]
   },
@@ -3664,15 +3664,15 @@
    "options": [
     {
      "id": "a",
-     "text": "The brand matters less online, because customers mainly compare prices on the internet"
+     "text": "Online customers care most about price, so the photo will soon be forgotten"
     },
     {
      "id": "b",
-     "text": "The company should ask websites to remove all photos that customers post"
+     "text": "The company should not reply until it knows which shop was at fault"
     },
     {
      "id": "c",
-     "text": "Traditional branding is no longer needed once a company has a website"
+     "text": "Traditional branding has more effect, so warm service in the shops will repair the damage"
     },
     {
      "id": "d",
@@ -3693,7 +3693,7 @@
    "options": [
     {
      "id": "a",
-     "text": "An auction each morning in which the 40 suppliers must cut prices to win"
+     "text": "A weekly online auction in which suppliers cut prices to win orders"
     },
     {
      "id": "b",
@@ -3701,11 +3701,11 @@
     },
     {
      "id": "c",
-     "text": "A new website that shows the menus to customers"
+     "text": "An automated phone line that records each order"
     },
     {
      "id": "d",
-     "text": "An email to all suppliers, which asks them to listen more carefully when an order is given"
+     "text": "A standard form sent by email, with each order then confirmed by phone"
     }
    ]
   },
@@ -3730,7 +3730,7 @@
     },
     {
      "id": "r",
-     "text": "Tell those who need to know, such as leaders, regulators and customers at risk"
+     "text": "Once the facts are clear, tell those who need to know, such as leaders, regulators and customers at risk"
     },
     {
      "id": "s",
@@ -3755,7 +3755,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Send a reminder that changing details without permission is misconduct"
+     "text": "Have payroll review a yearly list of all bank details"
     },
     {
      "id": "b",
@@ -3767,7 +3767,7 @@
     },
     {
      "id": "d",
-     "text": "Back up the payroll file every night"
+     "text": "Record every change in a log that all managers can read"
     }
    ]
   },
@@ -3790,11 +3790,11 @@
     },
     {
      "id": "b",
-     "text": "A legal history of data protection in several countries"
+     "text": "A legal review of the group's liability for the stolen data"
     },
     {
      "id": "c",
-     "text": "A calculation of the hotel group's profit for the last three years"
+     "text": "A new advertising campaign about comfort and service"
     },
     {
      "id": "d",
@@ -3815,7 +3815,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Buy a faster disk so that the backup finishes earlier each night"
+     "text": "Buy a faster disk so that the backup can run twice a day"
     },
     {
      "id": "b",
@@ -3823,7 +3823,7 @@
     },
     {
      "id": "c",
-     "text": "Put a label on the disk that says \"Important\""
+     "text": "Protect the backup disk with a password"
     },
     {
      "id": "d",
@@ -3831,7 +3831,7 @@
     },
     {
      "id": "e",
-     "text": "Back up only the finished drawings"
+     "text": "Keep the last thirty backups on the same disk"
     }
    ]
   },
@@ -3893,11 +3893,11 @@
     },
     {
      "id": "b",
-     "text": "Keepers write amounts in a notebook, which is a weak control because notebooks are old-fashioned and could easily be replaced by something else"
+     "text": "The notebook could be lost or damaged, so give each keeper a bound book with numbered pages"
     },
     {
      "id": "c",
-     "text": "Keepers are clearly dishonest and should be watched on camera all day"
+     "text": "Keepers handle cash alone, so put a camera at each feeding area"
     },
     {
      "id": "d",
@@ -3917,11 +3917,11 @@
    "options": [
     {
      "id": "a",
-     "text": "A quarterly meeting at which all 70 pages are read aloud"
+     "text": "The same 70-page report every month, so that warnings arrive sooner"
     },
     {
      "id": "b",
-     "text": "No report, because managers should tell her if anything is wrong"
+     "text": "A short note from each depot manager on how well controls are working"
     },
     {
      "id": "c",
@@ -3929,7 +3929,7 @@
     },
     {
      "id": "d",
-     "text": "A longer report, so that each warning can be explained in depth"
+     "text": "The same report with an index and a full page on each warning"
     }
    ]
   },
@@ -3950,7 +3950,7 @@
     },
     {
      "id": "b",
-     "text": "Close the shop to remove the risk"
+     "text": "Ask the volunteer who runs the shop to count the cash and sign for it each week"
     },
     {
      "id": "c",
@@ -4004,7 +4004,7 @@
    "options": [
     {
      "id": "a",
-     "text": "The whole internal audit team should be replaced"
+     "text": "She should report to the finance director"
     },
     {
      "id": "b",
@@ -4012,11 +4012,11 @@
     },
     {
      "id": "c",
-     "text": "The external auditor should check the warehouse instead"
+     "text": "The external auditor should approve her report before the board sees it"
     },
     {
      "id": "d",
-     "text": "She should write longer reports, so that nobody can shorten them without being noticed"
+     "text": "She should send a copy of each report to the board and to the director on the same day"
     }
    ]
   },
@@ -4032,11 +4032,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Ask internal audit to choose, install and operate a new alarm"
+     "text": "Ask internal audit to choose and run a cheaper alarm"
     },
     {
      "id": "b",
-     "text": "Ignore the report and hope that the issue is forgotten"
+     "text": "Accept the recommendation, but delay it until next year's budget"
     },
     {
      "id": "c",
@@ -4050,7 +4050,7 @@
   },
   {
    "id": "sbl-q140",
-   "card": "sbl-c35",
+   "card": "sbl-c44",
    "type": "decode",
    "level": 3,
    "codes": [
@@ -4072,7 +4072,7 @@
     },
     {
      "id": "c",
-     "text": "An argument that the finance director should be more positive about good governance"
+     "text": "The fines that companies in several countries have paid for poor reporting"
     },
     {
      "id": "d",
@@ -4120,7 +4120,7 @@
     },
     {
      "id": "b",
-     "text": "Occupancy of 82% is excellent, so the discounts have been a success"
+     "text": "Occupancy of 82% shows that the discounts worked, although loyalty needs some attention"
     },
     {
      "id": "c",
@@ -4228,15 +4228,15 @@
    "options": [
     {
      "id": "a",
-     "text": "\"A positive figure is encouraging. Could we see the result if it takes a year to reach full capacity?\""
+     "text": "\"A positive figure is encouraging. However, it assumes a full café from the first week, which is unlikely, so the result should be tested with a slower start before approval.\""
     },
     {
      "id": "b",
-     "text": "\"Models are only guesses, so we should decide by instinct instead.\""
+     "text": "\"Net present value ignores the timing of cash flows, so we should rely on payback instead.\""
     },
     {
      "id": "c",
-     "text": "\"Your model is unrealistic, and I am surprised that you sent it to the board.\""
+     "text": "\"The café will clearly not be full in week one. It was careless of you to send the board a model like this.\""
     },
     {
      "id": "d",
@@ -4279,7 +4279,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Keep entering invoices by hand, because it protects jobs"
+     "text": "Automate the matching, and use the time saved to check each match by hand"
     },
     {
      "id": "b",
@@ -4291,7 +4291,7 @@
     },
     {
      "id": "d",
-     "text": "Dismiss the whole finance team, because software can now do everything that they did before"
+     "text": "Move all finance work, including pricing advice, to an outside provider with specialist staff"
     }
    ]
   },
@@ -4314,7 +4314,7 @@
     },
     {
      "id": "b",
-     "text": "Congratulate the manager and ask other factories to use the same supplier"
+     "text": "Keep the supplier for a year, then compare the results of all factories"
     },
     {
      "id": "c",
@@ -4328,7 +4328,7 @@
   },
   {
    "id": "sbl-q153",
-   "card": "sbl-c39",
+   "card": "sbl-c42",
    "type": "match",
    "level": 2,
    "codes": [
@@ -4362,7 +4362,7 @@
   },
   {
    "id": "sbl-q154",
-   "card": "sbl-c39",
+   "card": "sbl-c43",
    "type": "decode",
    "level": 3,
    "codes": [
@@ -4375,7 +4375,7 @@
    "options": [
     {
      "id": "a",
-     "text": "A list of steps for the first 100 days"
+     "text": "The stages of the merger, from telling drivers the reasons to fixing the new rotas in place"
     },
     {
      "id": "b",
@@ -4387,13 +4387,13 @@
     },
     {
      "id": "d",
-     "text": "The history of the two companies since they were founded"
+     "text": "The leadership style that would suit drivers and office staff best"
     }
    ]
   },
   {
    "id": "sbl-q155",
-   "card": "sbl-c39",
+   "card": "sbl-c43",
    "type": "order",
    "level": 2,
    "codes": [
@@ -4404,7 +4404,7 @@
    "steps": [
     {
      "id": "p",
-     "text": "Listen to concerns and involve respected staff"
+     "text": "Listen to concerns about the evidence and involve respected staff"
     },
     {
      "id": "q",
@@ -4438,7 +4438,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Staff are lazy and should be told to use the software properly"
+     "text": "The launch was too fast, and a longer one would have solved the problem"
     },
     {
      "id": "b",
@@ -4446,11 +4446,11 @@
     },
     {
      "id": "c",
-     "text": "The company should have bought the most expensive software"
+     "text": "The software does not suit insurance claims, so another product is needed"
     },
     {
      "id": "d",
-     "text": "Technology never improves insurance companies"
+     "text": "Staff resist change, so managers should have enforced its use from the first day"
     }
    ]
   },
@@ -4460,6 +4460,7 @@
    "type": "single",
    "level": 2,
    "codes": [
+    "H6a",
     "H6b",
     "H6g"
    ],
@@ -4467,11 +4468,11 @@
    "options": [
     {
      "id": "a",
-     "text": "The cycle lane must be refused, because a project's scope can never change"
+     "text": "The scope has been agreed, so the cycle lane must be refused"
     },
     {
      "id": "b",
-     "text": "The festival must be moved to suit the project"
+     "text": "The lane can be paid for from the money set aside for bad weather"
     },
     {
      "id": "c",
@@ -4547,15 +4548,579 @@
     },
     {
      "id": "b",
-     "text": "A review of how well the project team kept to its timetable, meetings and reports"
+     "text": "A review of how well the project team kept to its timetable, its budget and the agreed standard of building"
     },
     {
      "id": "c",
-     "text": "A party to thank the builders"
+     "text": "A survey asking ward staff whether the project was well run"
     },
     {
      "id": "d",
-     "text": "A new project plan for building another ward"
+     "text": "A forecast of next winter based on the business case"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q161",
+   "card": "sbl-c11",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "B4c",
+    "B4b"
+   ],
+   "stem": "A rail group's integrated report has 180 pages. Staff turnover is on page 40, late trains on page 97 and lost profit on page 150. The report never says that one led to another. Which guiding principle would do most to show readers why profit fell?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conciseness"
+    },
+    {
+     "id": "b",
+     "text": "Connectivity of information"
+    },
+    {
+     "id": "c",
+     "text": "Consistency and comparability"
+    },
+    {
+     "id": "d",
+     "text": "Reliability and completeness"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q162",
+   "card": "sbl-c39",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "H1a"
+   ],
+   "stem": "A lighting maker now sells to hospitals, hotels and schools, which need very different service. Each order passes through four departments, and nobody is responsible for a customer. Which change of structure fits this strategy best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A new layer of managers to coordinate the four departments"
+    },
+    {
+     "id": "b",
+     "text": "A separate company for each customer group, each with its own factory"
+    },
+    {
+     "id": "c",
+     "text": "Control of all four departments for the sales director"
+    },
+    {
+     "id": "d",
+     "text": "A team for each customer group, using one shared factory"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q163",
+   "card": "sbl-c39",
+   "type": "upgrade",
+   "level": 2,
+   "codes": [
+    "H3a",
+    "I3c"
+   ],
+   "skill": "analysis",
+   "stem": "Case: an engineering firm plans to double its offshore wind work. Five of its 14 wind specialists left last year, and most said that they could see no career path. Which is the strongest point?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Losing a third of its specialists puts the wind plan at risk, so a clear senior technical grade should come before new bids"
+    },
+    {
+     "id": "b",
+     "text": "Talent management covers how an organisation attracts, develops, keeps and rewards the skilled people whom it needs"
+    },
+    {
+     "id": "c",
+     "text": "The firm should pay all of its engineers more, because skilled people always leave for higher salaries"
+    },
+    {
+     "id": "d",
+     "text": "Five of the 14 wind specialists left last year, although the firm plans to double its offshore wind work"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q164",
+   "card": "sbl-c39",
+   "type": "match",
+   "level": 2,
+   "codes": [
+    "H3b"
+   ],
+   "stem": "A hospital's new patient app is not being used well. Match each finding to the POPIT view that it concerns most.",
+   "targets": [
+    "Information technology",
+    "Organisation",
+    "People",
+    "Processes"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "Nurses have not been shown how to answer messages"
+    },
+    {
+     "id": "i2",
+     "text": "Two departments each believe that the other is in charge of the app"
+    },
+    {
+     "id": "i3",
+     "text": "Requests that arrive through the app are printed and typed in again"
+    },
+    {
+     "id": "i4",
+     "text": "The app cannot read the patient record system"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q165",
+   "card": "sbl-c41",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "H2a"
+   ],
+   "stem": "A money-transfer company charges 6% and pays out cash through 900 local agents. A fintech app now sends money between bank accounts in minutes for 1%. Many of the company's customers have no bank account. What is the best assessment of the threat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Low, because the company's agents give it a network that no app could copy"
+    },
+    {
+     "id": "b",
+     "text": "High for all customers, so the company should close its agents now"
+    },
+    {
+     "id": "c",
+     "text": "High for customers with bank accounts, lower for those who depend on cash"
+    },
+    {
+     "id": "d",
+     "text": "Low for now, because new financial technology must first be approved by regulators"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q166",
+   "card": "sbl-c41",
+   "type": "upgrade",
+   "level": 3,
+   "codes": [
+    "H2a",
+    "I3c"
+   ],
+   "skill": "analysis",
+   "stem": "Case: a regional bank earns 30% of its profit from card fees paid by small shops. In one year, two payment apps have signed up one in eight of these shops. Which is the best-developed point?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fintech is a disruptive technology that is changing banking around the world, and all banks must respond quickly"
+    },
+    {
+     "id": "b",
+     "text": "One in eight small shops have signed up with two payment apps, and card fees bring in 30% of the bank's profit"
+    },
+    {
+     "id": "c",
+     "text": "The bank should build its own payment app at once, so that it keeps all of the shops"
+    },
+    {
+     "id": "d",
+     "text": "If more shops follow, almost a third of profit is exposed, so the bank could offer a low-fee service tied to its loans"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q167",
+   "card": "sbl-c41",
+   "type": "multi",
+   "level": 2,
+   "codes": [
+    "H2b"
+   ],
+   "stem": "A furniture retailer's strategy is to sell more online and to reduce returns, which are 14% of orders. It is testing a tool that shows a sofa in a photograph of the customer's own room. Which TWO results would best show whether this innovation supports the strategy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The return rate of customers who used the tool, compared with those who did not"
+    },
+    {
+     "id": "b",
+     "text": "The number of people who tried the tool in its first month"
+    },
+    {
+     "id": "c",
+     "text": "The number of rivals that offer a similar tool"
+    },
+    {
+     "id": "d",
+     "text": "The share of visitors who buy, with the tool and without it"
+    },
+    {
+     "id": "e",
+     "text": "The average time that visitors spend on the site"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q168",
+   "card": "sbl-c41",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "H2a"
+   ],
+   "stem": "A travel agency keeps 3% of each booking and pays hotels in ordinary money 30 days later. It is considering whether to accept payment in a cryptocurrency and hold it until the hotels are paid. Which risk should worry it most?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A fall in the currency's value before the hotels are paid"
+    },
+    {
+     "id": "b",
+     "text": "Slower bookings, because customers will need time to learn how to pay"
+    },
+    {
+     "id": "c",
+     "text": "Loss of all other payment methods once the new one is accepted"
+    },
+    {
+     "id": "d",
+     "text": "Complaints from hotels, which would have to accept the cryptocurrency"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q169",
+   "card": "sbl-c42",
+   "type": "match",
+   "level": 2,
+   "codes": [
+    "H4a"
+   ],
+   "stem": "A hotel group uses the Baldrige model to review itself. Match each finding to the area that it concerns most.",
+   "targets": [
+    "Customers",
+    "Leadership",
+    "Measurement and knowledge",
+    "Workforce"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "Senior managers give staff different accounts of the group's values"
+    },
+    {
+     "id": "i2",
+     "text": "Nobody asks guests why they did not return"
+    },
+    {
+     "id": "i3",
+     "text": "Each hotel keeps its own records, so good ideas do not spread"
+    },
+    {
+     "id": "i4",
+     "text": "Trained staff leave because they are never asked for ideas"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q170",
+   "card": "sbl-c42",
+   "type": "single",
+   "level": 3,
+   "codes": [
+    "H5a",
+    "H5d"
+   ],
+   "stem": "A lender takes 12 days to answer a loan request. The work itself takes three hours. The rest is waiting between four approvals, two of which have not refused anything in five years. Which redesign should it consider first?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buy software that sends the file to each of the four approvers automatically"
+    },
+    {
+     "id": "b",
+     "text": "Drop the two approvals that add nothing, and run the other two at the same time"
+    },
+    {
+     "id": "c",
+     "text": "Recruit more staff, so that each request is worked on sooner"
+    },
+    {
+     "id": "d",
+     "text": "Pass the whole process to an outside provider, with a target of five days"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q171",
+   "card": "sbl-c42",
+   "type": "order",
+   "level": 2,
+   "codes": [
+    "H5e",
+    "H5a"
+   ],
+   "stem": "A builders' merchant wants a method for redesigning its order process. Put the steps into the most sensible order.",
+   "steps": [
+    {
+     "id": "p",
+     "text": "Extend it to all branches, and keep measuring"
+    },
+    {
+     "id": "q",
+     "text": "Test the chosen design at one branch"
+    },
+    {
+     "id": "r",
+     "text": "Map how orders are handled now, and measure the time and errors"
+    },
+    {
+     "id": "s",
+     "text": "Agree the aim and the limits of the review"
+    },
+    {
+     "id": "t",
+     "text": "Compare possible designs, and choose one"
+    },
+    {
+     "id": "u",
+     "text": "Find the causes of delay and error"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q172",
+   "card": "sbl-c43",
+   "type": "match",
+   "level": 2,
+   "codes": [
+    "H5g"
+   ],
+   "stem": "A cosmetics maker must move production to a new site. Match each fact to the contextual feature of change that it describes.",
+   "targets": [
+    "Capability",
+    "Capacity",
+    "Preservation",
+    "Readiness",
+    "Time"
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "text": "The lease on the old site ends in five months"
+    },
+    {
+     "id": "i2",
+     "text": "The hand-blending skills of 12 staff must not be lost"
+    },
+    {
+     "id": "i3",
+     "text": "Staff saw the last move fail, and expect the same again"
+    },
+    {
+     "id": "i4",
+     "text": "No manager there has ever led a move"
+    },
+    {
+     "id": "i5",
+     "text": "There is no spare cash, and everybody is already working overtime"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q173",
+   "card": "sbl-c43",
+   "type": "single",
+   "level": 3,
+   "codes": [
+    "H5b",
+    "H5g"
+   ],
+   "stem": "A printed newspaper has cash for ten months. It must become a digital subscription business, but most staff think of themselves as printers. Which description of the change, and of what follows from it, is best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Limited and gradual: cut print costs a little each year and protect the culture"
+    },
+    {
+     "id": "b",
+     "text": "Fundamental and gradual: let teams find new ways of working over three years"
+    },
+    {
+     "id": "c",
+     "text": "Fundamental and fast: direct it closely, and be open about why the old model cannot last"
+    },
+    {
+     "id": "d",
+     "text": "Limited and fast: buy a digital system this month and leave roles as they are"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q174",
+   "card": "sbl-c44",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "F3a",
+    "F3b"
+   ],
+   "stem": "A listed retailer found serious weaknesses in its stock controls this year and has corrected most of them. What should its report on internal control tell shareholders?",
+   "options": [
+    {
+     "id": "a",
+     "text": "That the board is satisfied with internal control, because the main weaknesses have now been corrected"
+    },
+    {
+     "id": "b",
+     "text": "What the main weaknesses were, what has been done, and what is still open"
+    },
+    {
+     "id": "c",
+     "text": "Each control test that internal audit carried out, with the names of the managers involved"
+    },
+    {
+     "id": "d",
+     "text": "Nothing until next year, when all of the corrections have been completed"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q175",
+   "card": "sbl-c44",
+   "type": "single",
+   "level": 3,
+   "codes": [
+    "F3c"
+   ],
+   "stem": "A dairy publishes its water use for each litre of milk. Site managers email their own figures, and a clerk types them into the report. Managers' bonuses depend on the result. Which control would do most to make the published figure reliable?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A second clerk who checks that the emails were typed correctly"
+    },
+    {
+     "id": "b",
+     "text": "A statement signed by each site manager that the figures are fair"
+    },
+    {
+     "id": "c",
+     "text": "A clear explanation in the report of how the figure is calculated"
+    },
+    {
+     "id": "d",
+     "text": "Automatic meter readings, with surprise checks by internal audit"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q176",
+   "card": "sbl-c44",
+   "type": "multi",
+   "level": 2,
+   "codes": [
+    "F3b"
+   ],
+   "stem": "A shipping company is preparing its first report on internal control for shareholders. Which TWO items belong in it?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The passwords policy, with the settings used on each system"
+    },
+    {
+     "id": "b",
+     "text": "How the board reviews the main risks and controls during the year"
+    },
+    {
+     "id": "c",
+     "text": "The bonus that each member of the audit team received"
+    },
+    {
+     "id": "d",
+     "text": "A promise that no fraud will take place next year"
+    },
+    {
+     "id": "e",
+     "text": "The work of internal audit, including its reviews of environmental data"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q177",
+   "card": "sbl-c35",
+   "type": "single",
+   "level": 2,
+   "codes": [
+    "F2a"
+   ],
+   "stem": "A family bakery has grown from three shops to 45 in four years. Managers in the shops buy locally, three stock frauds were found last year, and the external audit covers only the financial statements. Its board asks if it needs internal audit. Which answer is best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No, because the external auditors already test the company's controls each year"
+    },
+    {
+     "id": "b",
+     "text": "Yes, because every company with more than 40 shops is required to have one"
+    },
+    {
+     "id": "c",
+     "text": "Yes: size, spread and recent frauds have outgrown informal checks"
+    },
+    {
+     "id": "d",
+     "text": "Not yet: shop managers should first review their own controls for a year"
+    }
+   ]
+  },
+  {
+   "id": "sbl-q178",
+   "card": "sbl-c37",
+   "type": "number",
+   "level": 1,
+   "codes": [
+    "G2a"
+   ],
+   "stem": "A bakery chain plans a new site. It needs ovens costing $640,000, working capital of $90,000 and staff training of $30,000. It will sell old ovens for $40,000. How much finance does the plan need in total, in $000?",
+   "unit": "$000"
+  },
+  {
+   "id": "sbl-q179",
+   "card": "sbl-c37",
+   "type": "single",
+   "level": 3,
+   "codes": [
+    "G2c",
+    "G2d"
+   ],
+   "stem": "An exhibit gives a project's cost and its yearly cash flows for six years. It gives no cost of capital. A candidate wants to use a net present value in the answer. What is the best approach?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comment on the size, timing and certainty of the cash flows, and say that a discount rate is needed"
+    },
+    {
+     "id": "b",
+     "text": "Discount at 10%, because it is a common rate, and present the result as the project's value"
+    },
+    {
+     "id": "c",
+     "text": "Add up the six cash flows, take away the cost, and call the result the net present value"
+    },
+    {
+     "id": "d",
+     "text": "Leave the figures out, and discuss only how well the project fits the strategy"
     }
    ]
   }
@@ -4565,7 +5130,7 @@
    "id": "sbl-case-ferry",
    "name": "Skarnholm Ferries",
    "summary": "An island ferry operator, part-owned by the local council",
-   "preseen": "Skarnholm Ferries (Skarnholm) carries passengers, cars and freight between the mainland and the Norrey Isles, an invented island group with 24,000 residents. It runs four vessels on four routes. The council owns 51% of the shares. Brannick Capital, a private investor, owns the other 49%.\n\n**Purpose.** Skarnholm's aim is \"a dependable crossing for every islander, run without waste\". Its board has set three objectives for 20X4 to 20X8:\n\n- keep every island connected all year\n- earn an operating margin of at least 5%, so that vessels can be renewed\n- halve carbon emissions for each crossing by 20X8.\n\n**Subsidy.** Two smaller routes could not survive on fares. The council pays a yearly subsidy for the services it specifies. The agreement is renewed every three years and next ends in December 20X7. The council alone decides whether it continues. It considers access for residents as well as cost.\n\n**Passengers.** Visitors fill the vessels from June to September. Residents travel all year, for hospital visits, school and work. Around a quarter of residents are over 65, and mobile coverage on the outer islands is poor.\n\n**People.** Skarnholm employs 310 people. Many crew families have worked on the boats for generations. The chief executive, Ingrid Solheim, joined from a bus company in 20X5. The chair, Peter Aldane, is a former harbour master. Rolf Tannick, the commercial director, was hired by Brannick Capital's nominee on the board.\n\n**Fleet.** The oldest vessel, *Skua*, is 34 years old. It burns the most fuel and needs frequent repairs. The board has agreed in principle to replace it with a low-carbon vessel.\n\n| Summary, $m | 20X5 | 20X6 |\n|---|---|---|\n| Fares and freight | 31.00 | 32.20 |\n| Council subsidy | 11.00 | 10.80 |\n| Total revenue | 42.00 | 43.00 |\n| Operating profit | 2.10 | 0.86 |\n| Operating margin | 5.0% | 2.0% |\n| Debt at year end | 18.00 | 18.00 |\n| Equity at year end | 41.70 | 42.00 |\n\nSkarnholm has no separate risk committee. Its audit committee has three non-executive directors and meets four times a year. No dividend has been paid since 20X4. The next council election is in May 20X7."
+   "preseen": "Skarnholm Ferries (Skarnholm) carries passengers, cars and freight between the mainland and the Norrey Isles, an invented island group with 24,000 residents. It runs four vessels on four routes. The council owns 51% of the shares. Brannick Capital, a private investor, owns the other 49%.\n\n**Purpose.** Skarnholm's aim is \"a dependable crossing for every islander, run without waste\". Its board has set three objectives for 20X4 to 20X8:\n\n- keep every island connected all year\n- earn an operating margin of at least 5%, so that vessels can be renewed\n- halve carbon emissions for each crossing by 20X8.\n\n**Subsidy.** Two smaller routes could not survive on fares. The council pays a yearly subsidy for the services it specifies. It also pays for winter sailings on the busier routes. The agreement is renewed every three years and next ends in December 20X7. The council alone decides whether it continues. It considers access for residents as well as cost.\n\n**Passengers.** Visitors fill the vessels from June to September. Residents travel all year, for hospital visits, school and work. Around a quarter of residents are over 65, and mobile coverage on the outer islands is poor.\n\n**People.** Skarnholm employs 310 people. Many crew families have worked on the boats for generations. The chief executive, Ingrid Solheim, joined from a bus company in 20X5. The chair, Peter Aldane, is a former harbour master. Rolf Tannick, the commercial director, was hired by Brannick Capital's nominee on the board.\n\n**Fleet.** The oldest vessel, *Skua*, is 34 years old. It burns the most fuel and needs frequent repairs. The board has agreed in principle to replace it with a low-carbon vessel.\n\n| Summary, $m | 20X5 | 20X6 |\n|---|---|---|\n| Fares and freight | 31.00 | 32.20 |\n| Council subsidy | 11.00 | 10.80 |\n| Total revenue | 42.00 | 43.00 |\n| Operating profit | 2.10 | 0.86 |\n| Operating margin | 5.0% | 2.0% |\n| Debt at year end | 18.00 | 18.00 |\n| Equity at year end | 41.70 | 42.00 |\n\nSkarnholm has no separate risk committee. Its audit committee has three non-executive directors and meets four times a year. No dividend has been paid since 20X4. The next council election is in May 20X7."
   },
   {
    "id": "sbl-case-hearing",
@@ -5161,7 +5726,7 @@
    "minutes": 195,
    "company": "Pellimor Uniforms",
    "summary": "A school uniform rental company whose growth has outrun its controls",
-   "preseen": "**About this document.** This is background for the mock exam. In the real exam you would receive it two weeks before the day. Know the terms, the strategy and the people. Do not try to guess the tasks.\n\n### The industry\n\nSchool uniforms in the Republic of Tessaly are usually bought new. Children outgrow them quickly, and families complain about cost. In a national survey, 58% of parents said that uniform was a source of worry each August. Around 1.4 million children wear a uniform. Most families buy from supermarkets, from specialist shops named by schools, or second-hand from friends.\n\nRental is new. A family pays a monthly fee and exchanges clothes as a child grows. Returned items are cleaned, repaired and rented again. A blazer can be used by four or five children. Rental firms claim that this lowers cost for families and reduces waste. Three rental companies operate in Tessaly, and none makes large profits. The key measures in this industry are:\n\n- **Active subscribers:** children with a current rental plan.\n- **Leaving rate:** the share of subscribers who cancel in a year.\n- **Rentals for each garment:** how many times an item is rented before it is thrown away. More is better, both for profit and for the environment.\n- **On-time exchange:** the share of exchanges delivered within five days of a request.\n\nThe government plans a law on textile waste. It would require sellers of clothing to pay for the collection of old garments. Rental firms may be treated differently, but this has not been decided.\n\n### Pellimor's story\n\nPellimor Uniforms (Pellimor) was started six years ago by two friends, Nadia Brandt and Callum Reyes, in a church hall. Nadia, a former teacher, had seen children miss school because they had no clean uniform. Callum had run a dry-cleaning shop. Their first customers were 300 families at one school.\n\nToday Pellimor has 92,000 active subscribers in 410 schools. It has one warehouse with a laundry, in the city of Orrin, and employs 260 people. About 45 are seamstresses who repair garments. Pellimor calls them \"menders\", and tours of the mending room are popular with schools.\n\n### Purpose and strategy\n\nPellimor's purpose is \"Every child dressed with dignity, and nothing wasted.\" Its values are fairness, care and thrift. For every 20 paying subscribers, it provides one free uniform to a family chosen by the school.\n\nThe board approved a three-year plan in 20X5. Its aims for the end of 20X8 are:\n\n1. 150,000 active subscribers\n2. an operating margin of 8%\n3. an average of 6 rentals for each garment\n4. 95% of exchanges on time.\n\n### Ownership and board\n\nNadia and Callum own 30% each. Greenlea Partners, an investment firm which looks for social as well as financial returns, owns 25%. Employees own the remaining 15% through a trust.\n\n| Director | Role | Background |\n|---|---|---|\n| Helena Voss | Independent chair | Former head of a children's charity |\n| Nadia Brandt | Chief executive | Founder, former teacher |\n| Callum Reyes | Operations director | Founder, former owner of a dry-cleaning shop |\n| Priya Raman | Finance director | Accountant; joined in 20X6 |\n| Jonas Whitlock | Growth director | Joined in 20X6 from a fast-fashion website |\n| Edmund Sayle | Non-executive | Partner at Greenlea Partners |\n| Rosa Imbert | Non-executive | Head teacher; elected by the employee trust |\n\nThere is an audit committee: Helena, Edmund and Rosa. There is no internal audit function. No director has a background in technology.\n\n### How it works\n\nParents choose a plan on Pellimor's website or app, enter the child's measurements and pay monthly by card. The plan costs $15 a month for a full set. Schools receive a small fee for each subscriber, and some use this to fund trips. Each garment has a sewn-in tag with a number, which is typed into the stock system when it leaves and returns.\n\nDemand is very seasonal. In August and September, Pellimor sends out as many garments as in the rest of the year. It hires about 120 temporary workers for those weeks.\n\n### Finance\n\n| $m | 20X5 | 20X6 |\n|---|---|---|\n| Subscription revenue | 9.6 | 12.0 |\n| Operating profit | 0.72 | 0.60 |\n| Cash at year end | 2.1 | 0.9 |\n| Debt | 1.5 | 3.0 |\n| Equity | 6.0 | 6.4 |\n\nNew garments are bought each summer and paid for before most subscriptions begin, so cash is lowest in August. The bank has agreed to an overdraft of up to $1.0m.\n\n### Competitors\n\n**Tuckley** is a supermarket group with 600 stores. It sells low-cost uniforms and has recently shown interest in rental. **ReWear Threads** is the second-largest rental firm, with 38,000 subscribers in the north of the country, where Pellimor is weak. It is known for poor service but has a modern laundry. Many schools also run second-hand sales.\n\n### People and culture\n\nPellimor is proud of its friendly culture. Staff eat together on Fridays, and the founders know most people by name. Growth has made this harder. Some long-serving staff say that decisions now come \"from the screen upstairs\", meaning the data team that Jonas has built. Staff turnover in the warehouse was 31% last year.",
+   "preseen": "**About this document.** This is background for the mock exam. In the real exam you would receive it two weeks before the day. Know the terms, the strategy and the people. Do not try to guess the tasks. It was prepared in December 20X7, so the latest full-year results are for 20X6. All years end on 31 December.\n\n### 1. The school uniform industry in Tessaly\n\nAbout 1.4 million children in the Republic of Tessaly wear a school uniform. Each school decides its own colours and badge, and most require a blazer, a jumper, two shirts, and trousers or a skirt. Children outgrow these clothes quickly. Families spend about $230 a year for each child, and many complain about the cost. In a national survey, 58% of parents said that uniform was a source of worry each August.\n\nUniforms reach families in four main ways. Supermarkets sell plain items at low prices. Specialist shops, usually named by a school, sell items with badges. Online sellers offer both. Rental is the newest and smallest channel. Second-hand sales between families are common, but nobody records them.\n\n| Share of money spent on uniforms | 20X2 | 20X4 | 20X6 |\n|---|---|---|---|\n| Supermarkets | 47% | 47% | 46% |\n| Specialist shops | 44% | 39% | 34% |\n| Online sellers | 8% | 11% | 14% |\n| Rental | 1% | 3% | 6% |\n| Total market, $m | 306 | 314 | 322 |\n\nIn the rental model, a family pays a monthly fee and exchanges clothes as a child grows. Returned items are cleaned, repaired and rented again. A blazer can be used by four or five children. Rental firms claim that this lowers the cost for families and reduces waste.\n\nThree rental companies operate in Tessaly, and none makes large profits. Garments are bought long before they have earned their cost. Cleaning and delivery must be paid for at every exchange. The industry watches these measures:\n\n- **Active subscribers:** children with a current rental plan.\n- **Leaving rate:** the share of subscribers who cancel in a year.\n- **Rentals for each garment:** how many times an item is rented before it is thrown away. More is better, both for profit and for the environment.\n- **On-time exchange:** the share of exchanges delivered within five days of a request.\n\nDemand follows the school year. About half of all orders arrive in August and September. A second, smaller peak comes in January, when children return after a growing season and cold weather begins.\n\n### 2. Outside influences\n\n**Government.** A law on textile waste is planned. It would require sellers of clothing to pay for the collection of old garments. Rental firms may be treated differently, but this has not been decided. The education ministry has also asked schools to limit the number of items that carry a badge. Fewer badges would make it easier to use the same garment in several schools.\n\n**Economy.** Prices in Tessaly rose by 4% in 20X6, and average wages by 3%. Cotton cost 9% more than a year earlier. Electricity, which laundries use heavily, rose by 7%.\n\n**Society.** Parents are more willing to rent than they were. In 20X2, 12% said that they would consider renting clothes for their children. In 20X6 the figure was 31%. Those who would not consider it gave two main reasons: worry about cleanliness, and the wish to own a new item on the first day of school.\n\n**Technology.** Electric delivery vans are now cheaper to run than diesel ones over five years, although they cost more to buy. Some fashion rental firms abroad use software to predict which sizes will be needed.\n\n**Population.** The number of school-age children is expected to fall by about 1% a year until 20Y5.\n\n### 3. Pellimor's story\n\nPellimor Uniforms (Pellimor) was started six years ago by two friends, Nadia Brandt and Callum Reyes, in a church hall. Nadia, a former teacher, had seen children miss school because they had no clean uniform. Callum had run a dry-cleaning shop. Their first customers were 300 families at one school.\n\n- **20X1:** the first 300 families sign up. Nadia and Callum wash the clothes themselves at night.\n- **20X2:** the company rents a warehouse in the city of Orrin and hires its first seamstress.\n- **20X3:** the free uniform promise begins: one for every 20 paying subscribers.\n- **20X4:** Greenlea Partners invests. Pellimor buys its own laundry machines.\n- **20X5:** the board approves its first three-year plan. The employee trust is created.\n- **20X6:** a finance director and a growth director join. A new app replaces paper order forms.\n- **20X7:** the number of partner schools passes 400.\n\nToday Pellimor has 92,000 active subscribers in 410 schools. It has one warehouse with a laundry, in Orrin, and employs 260 people. About 45 are seamstresses who repair garments. Pellimor calls them \"menders\", and tours of the mending room are popular with schools.\n\n### 4. Purpose and strategy\n\nPellimor's purpose is \"Every child dressed with dignity, and nothing wasted.\" Its values are fairness, care and thrift. For every 20 paying subscribers, it provides one free uniform to a family chosen by the school.\n\nThe board approved a three-year plan in 20X5. Its aims for the end of 20X8 are:\n\n1. 150,000 active subscribers\n2. an operating margin of 8%\n3. an average of 6 rentals for each garment\n4. 95% of exchanges on time.\n\nThe plan says that growth should come first from new families in schools that already use Pellimor, then from schools in the south and west. It describes sports kit, costumes for school plays and rental for adults as \"ideas for later\". It does not mention other countries.\n\n### 5. Five years of results\n\n| | 20X2 | 20X3 | 20X4 | 20X5 | 20X6 |\n|---|---|---|---|---|---|\n| Partner schools | 45 | 110 | 190 | 280 | 350 |\n| New subscribers, 000 | 13 | 18 | 21 | 21 | 28 |\n| Subscribers who left, 000 | 1 | 2 | 4 | 8 | 13 |\n| Active subscribers at year end, 000 | 14 | 30 | 47 | 60 | 75 |\n| Rentals for each garment | 2.1 | 3.2 | 3.9 | 4.3 | 4.4 |\n| Exchanges on time | 97% | 96% | 95% | 93% | 91% |\n| Free uniforms provided | none | 1,500 | 2,350 | 3,000 | 3,750 |\n| Employees at year end | 48 | 95 | 142 | 188 | 224 |\n\nAt the end of 20X6, 41,000 subscribers were in Orrin and the central region, 18,000 in the east, 12,000 in the south and west, and 4,000 in the north.\n\n### 6. Ownership and board\n\nNadia and Callum own 30% each. Greenlea Partners, an investment firm which looks for social as well as financial returns, owns 25%. Employees own the remaining 15% through a trust. No dividend has been paid. The shareholders agreed in 20X4 that profits would stay in the company until the end of 20X8.\n\n| Director | Role | Background |\n|---|---|---|\n| Helena Voss | Independent chair | Former head of a children's charity |\n| Nadia Brandt | Chief executive | Founder, former teacher |\n| Callum Reyes | Operations director | Founder, former owner of a dry-cleaning shop |\n| Priya Raman | Finance director | Accountant; joined in 20X6 |\n| Jonas Whitlock | Growth director | Joined in 20X6 from a fast-fashion website |\n| Edmund Sayle | Non-executive | Partner at Greenlea Partners |\n| Rosa Imbert | Non-executive | Head teacher; elected by the employee trust |\n\nThe board meets eight times a year. There is an audit committee: Helena, Edmund and Rosa. There is no internal audit function. No director has a background in technology. Each spring the board holds one meeting at a partner school and invites parents to speak.\n\n### 7. How it works\n\nParents choose a plan on Pellimor's website or app, enter the child's measurements and pay monthly by card. The plan costs $15 a month for a full set. Schools receive a fee of $4 a year for each subscriber, and some use this to fund trips. Each garment has a sewn-in tag with a number, which is typed into the stock system when it leaves and returns.\n\nAn exchange has five steps: the family makes a request; the warehouse picks and packs the new size; a delivery firm takes it to the home or school; the family sends back the old item; and the laundry cleans it, checks it and passes it to the menders if needed.\n\n| When garments are sent out, 20X6 | Share of the year |\n|---|---|\n| January and February | 17% |\n| March and April | 9% |\n| May to July | 13% |\n| August and September | 50% |\n| October to December | 11% |\n\nIn August and September, Pellimor sends out as many garments as in the rest of the year. It hires about 120 temporary workers for those weeks. Permanent staff do not take holidays then, and the company gives everybody an extra day off in October.\n\n| Permanent employees, December 20X7 | Number |\n|---|---|\n| Warehouse and stock | 90 |\n| Laundry | 25 |\n| Menders | 45 |\n| Customer service | 38 |\n| Schools and marketing | 26 |\n| Data and technology | 14 |\n| Finance, people and administration | 22 |\n| Total | 260 |\n\n**Suppliers.** Three companies make Pellimor's garments. Harrow Mill, in Tessaly, supplies 55% by value and has worked with Pellimor since 20X2. Two overseas makers supply 30% and 15%. They are cheaper, but orders must be placed five months ahead. Pellimor visits every factory once a year. Two delivery firms share its parcels, under contracts that end in December 20X9.\n\n### 8. Families, schools and the environment\n\n**Families.** The typical subscriber is aged between 5 and 11, because younger children change size most often. About 40% of families have more than one child with Pellimor. In a survey in May 20X7, parents were asked for the main reason why they had joined.\n\n| Main reason for joining | Share of parents |\n|---|---|\n| Lower or more even cost | 54% |\n| Convenience when a child grows | 23% |\n| Less waste | 14% |\n| The school suggested it | 9% |\n\n**Schools.** A school signs an agreement for one year at a time. It lists Pellimor among its approved sources of uniform, but families stay free to buy elsewhere. Pellimor's six school advisers each look after about 70 schools. They fit samples, train office staff and collect ideas. Schools often work in groups, and the largest group has 85 schools.\n\n**The environment.** Garments that can no longer be repaired go to a charity, which turns them into cleaning cloths and stuffing for furniture. The laundry reuses about a third of its water. Pellimor has not published a report on its effect on the environment, although Greenlea has said that it would welcome one.\n\n**The community.** The menders run a free sewing class for parents one evening a month in Orrin. In 20X6, 220 people attended. Pellimor also gives each partner school a box of spare buttons and thread, and a short guide to simple repairs.\n\n### 9. Finance\n\n| Summary income statement, $m | 20X5 | 20X6 |\n|---|---|---|\n| Subscription revenue | 9.60 | 12.00 |\n| Garment costs | (2.80) | (3.60) |\n| Laundry and repair | (1.90) | (2.40) |\n| Delivery | (1.40) | (1.80) |\n| Marketing | (0.80) | (1.20) |\n| Other costs | (1.98) | (2.40) |\n| Operating profit | 0.72 | 0.60 |\n| Interest | (0.08) | (0.14) |\n| Tax | (0.12) | (0.06) |\n| Profit for the year | 0.52 | 0.40 |\n\n| Financial position at year end, $m | 20X5 | 20X6 |\n|---|---|---|\n| Garments, after wear | 3.9 | 5.6 |\n| Laundry and other equipment | 2.6 | 3.6 |\n| Cash | 2.1 | 0.9 |\n| Other items, net | (1.1) | (0.7) |\n| Debt | (1.5) | (3.0) |\n| Equity | 6.0 | 6.4 |\n\nNew garments are bought each summer and paid for before most subscriptions begin, so cash is lowest in August. The bank has agreed to an overdraft of up to $1.0m. Debt consists of bank loans, secured on the laundry equipment.\n\nCash fell by $1.2m in 20X6. Profit after tax brought in $0.4m and new loans brought in $1.5m. The company put a further $1.7m into garments and $1.0m into equipment, and other items used $0.4m.\n\n### 10. Competitors\n\n**Tuckley** is a supermarket group with 600 stores. It sells low-cost uniforms and has recently shown interest in rental. Its yearly revenue is more than 300 times Pellimor's.\n\n**ReWear Threads** is the second-largest rental firm, with 38,000 subscribers in the north of the country, where Pellimor is weak. It is known for poor service but has a modern laundry.\n\n**Loopwear** is the third rental firm. It has about 9,000 subscribers, all in private schools, and charges $26 a month for tailored items.\n\nMany schools also run second-hand sales, often organised by parents. Pellimor lends clothes rails to some of these sales and does not see them as a threat.\n\n### 11. People and culture\n\nPellimor is proud of its friendly culture. Staff eat together on Fridays, and the founders know most people by name. Growth has made this harder. Some long-serving staff say that decisions now come \"from the screen upstairs\", meaning the data team that Jonas has built. Staff turnover in the warehouse was 31% last year.\n\nNew employees spend their first day in the mending room, whatever their job. The employee trust elects one director and shares news from the board each quarter. In the last staff survey, 84% said that they were proud to work for Pellimor, and 52% said that they knew how their team's work was measured.\n\n### 12. Risks that the board reviews\n\nThe board looks at a short list of risks each December. For 20X7 it recorded:\n\n- a poor harvest or shipping delay that raises garment prices\n- loss of a large group of schools\n- a fire or long power failure at Orrin\n- higher wages for warehouse staff\n- a change in the rules on school uniform.\n\n### 13. What others say\n\n**From Pellimor's website.** \"Your child will grow. Your bill will not. One monthly price covers every size change, every wash that needs an expert and every lost button. When your child has finished with a blazer, another child begins with it.\"\n\n**From the magazine *Tessaly Schools*, October 20X6.** \"Pellimor's vans are now a familiar sight. Heads like the free uniforms and the menders' visits. Parents like the price. One mother told us, 'I used to dread August.' Others would like more choice of sizes for tall children. Rental is still a small business, and nobody yet knows how large it can become.\"\n\n**From an industry newsletter, March 20X7.** \"Investors ask whether rental can ever earn good profits. Supporters point out that clothes are paid for once and rented many times. Doubters point to the washing, the vans and the lost jumpers. Both sides agree that the next few years will be interesting.\"",
    "intros": {
     "1": "The board is meeting to review progress at the end of 20X7, the second full year of its three-year plan. Exhibits 1 and 2 are relevant to both parts of this task.",
     "2": "The board has postponed the marketing proposal. It is now considering two ways to strengthen the company, and has money for only one. Exhibit 3 is relevant to this task.",
@@ -5274,7 +5839,7 @@
        "id": "sbl-m1-2a-e1",
        "title": "Two proposals",
        "source": "Exhibit 3, summary prepared by the finance director",
-       "body": "**Proposal 1: buy ReWear Threads**\n\nReWear is the second-largest rental firm, with 38,000 subscribers in the north. The price is **$4.5m**. Greenlea Partners would provide this in return for new shares, which would raise its holding from 25% to about 45%.\n\n| ReWear, year to December 20X7 | |\n|---|---|\n| Revenue | $5.7m |\n| Operating profit | $0.3m |\n| Subscribers who left in the year | 41% |\n| Laundry capacity in use | 55% |\n\n- ReWear's laundry was built two years ago. It could clean all of Pellimor's clothes as well as its own, but it is 280 km from Orrin.\n- The seller estimates savings of $0.7m a year after the first year. Most would come from closing Pellimor's laundry and mending room, where 70 people work.\n- ReWear's stock system cannot exchange data with Pellimor's.\n- ReWear's founder would leave on the day of sale.\n\n**Proposal 2: a joint venture with Tuckley**\n\nTuckley and Pellimor would set up a new company, owned half each. It would offer rental through Tuckley's 600 stores under the name \"Pellimor at Tuckley\".\n\n- Each partner would invest **$1.0m**. Pellimor's bank has agreed in principle to lend this.\n- Families could collect and return clothes in stores. Tuckley expects 40,000 subscribers by the end of the second year. Its estimate is based on sales of new uniforms.\n- Pellimor would clean and mend the clothes for a fee. Its laundry is already 94% full.\n- Tuckley wants the right to buy Pellimor's half after four years, at a price \"to be agreed\".\n- Tuckley would hold the customer data. It would continue to sell new uniforms at low prices.\n- In 20X6 a newspaper reported poor conditions at a factory that supplies Tuckley. Tuckley has since changed its supplier.\n\n**Comments from directors**\n\n- Callum Reyes: \"Our menders are the heart of this company. I cannot support a plan that ends the mending room.\"\n- Edmund Sayle, Greenlea: \"Either could work. We care about impact as well as return, and of course I should declare that Greenlea would gain a larger share under the first.\"\n- Rosa Imbert: \"Head teachers would like more places to return clothes. They would also ask about Tuckley's factories.\""
+       "body": "**Proposal 1: buy ReWear Threads**\n\nReWear is the second-largest rental firm, with 38,000 subscribers in the north. The price is **$4.5m**. Greenlea Partners would provide this in return for new shares, which would raise its holding from 25% to about 45%.\n\n| ReWear, year to December 20X7 | |\n|---|---|\n| Revenue | $5.7m |\n| Operating profit | $0.3m |\n| Subscribers who left in the year | 41% |\n| Laundry capacity in use | 28% |\n\n- ReWear's laundry was built two years ago. It could clean all of Pellimor's clothes as well as its own, but it is 280 km from Orrin.\n- The seller estimates savings of $0.7m a year after the first year. Most would come from closing Pellimor's laundry and mending room, where 70 people work.\n- ReWear's stock system cannot exchange data with Pellimor's.\n- ReWear's founder would leave on the day of sale.\n\n**Proposal 2: a joint venture with Tuckley**\n\nTuckley and Pellimor would set up a new company, owned half each. It would offer rental through Tuckley's 600 stores under the name \"Pellimor at Tuckley\".\n\n- Each partner would invest **$1.0m**. Pellimor's bank has agreed in principle to lend this.\n- Families could collect and return clothes in stores. Tuckley expects 40,000 subscribers by the end of the second year. Its estimate is based on sales of new uniforms.\n- Pellimor would clean and mend the clothes for a fee. Its laundry is already 94% full.\n- Tuckley wants the right to buy Pellimor's half after four years, at a price \"to be agreed\".\n- Tuckley would hold the customer data. It would continue to sell new uniforms at low prices.\n- In 20X6 a newspaper reported poor conditions at a factory that supplies Tuckley. Tuckley has since changed its supplier.\n\n**Comments from directors**\n\n- Callum Reyes: \"Our menders are the heart of this company. I cannot support a plan that ends the mending room.\"\n- Edmund Sayle, Greenlea: \"Either could work. We care about impact as well as return, and of course I should declare that Greenlea would gain a larger share under the first.\"\n- Rosa Imbert: \"Head teachers would like more places to return clothes. They would also ask about Tuckley's factories.\""
       }
      ],
      "requirement": "Prepare a report for the board which **evaluates the two proposals** and recommends which one, if either, Pellimor should pursue.",

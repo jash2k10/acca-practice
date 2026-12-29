@@ -9,8 +9,8 @@
  "skillsMarks": 20,
  "defaultSitting": "2027-06",
  "sittings": [
-  { "id": "2027-03", "label": "March 2027", "from": "2027-03-01" },
-  { "id": "2027-06", "label": "June 2027", "from": "2027-06-01", "note": "The last SBL sitting before the exam is redesigned." }
+  { "id": "2027-03", "label": "March 2027", "from": "2027-03-02" },
+  { "id": "2027-06", "label": "June 2027", "from": "2027-06-08", "note": "The last SBL sitting before the exam is redesigned." }
  ],
  "areas": [
   { "id": "A", "name": "Leadership" },
@@ -43,7 +43,9 @@
  "links": [
   { "text": "ACCA past exams and question practice for SBL", "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/past-exam-papers.html" },
   { "text": "ACCA SBL technical articles, including the four lines of defence", "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/defence-assurance-mapping.html" },
-  { "text": "ACCA SBL syllabus and study guide, 2026 to 2027 (copy hosted by a training provider)", "url": "https://www.academyofbusiness.pl/wp-content/uploads/2025/08/sbl_s26_j27_syllabus_and_study_guide.pdf" },
+  { "text": "ACCA SBL syllabus and study guide, September 2026 to June 2027", "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf" },
+  { "id": "preseen", "text": "ACCA specimen exam 1 pre-seen", "url": "https://www.accaglobal.com/content/dam/ACCA_Global/Students/exam/SBL_Specimen_Exam_1_Pre-seen.pdf" },
+  { "text": "ACCA exam timetable", "url": "https://www.accaglobal.com/uk/en/student/exam-entry-and-administration/exam-timetables.html" },
   { "text": "ACCA transition tool for the new qualification", "url": "https://www.accaglobal.com/future-acca-qualification-transition-tool.html" },
   { "text": "ACCA timeline for the new qualification", "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html" }
  ],
@@ -59,5 +61,5 @@
   "I": ["I1a","I1b","I1c","I2a","I2b","I2c","I3a","I3b","I3c","I4a","I4b","I4c","I5a","I5b","I5c"],
   "J": ["J1","J2","J3","J4"]
  },
- "expected": { "cards": 40, "questions": 160, "questionsPerCard": 4, "tasks": 12, "cases": 3, "mocks": 1, "skillMarksEach": 4, "numericRange": [12, 20], "cardWords": [130, 210] }
+ "expected": { "cards": 44, "questions": 179, "questionsPerCard": [4, 6], "tasks": 12, "cases": 3, "mocks": 1, "skillMarksEach": 4, "numericRange": [12, 20], "cardWords": [130, 260], "preseenWords": [2300, 2800] }
 }

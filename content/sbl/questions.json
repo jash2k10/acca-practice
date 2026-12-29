@@ -11,7 +11,7 @@
   "options": [
    {
     "id": "a",
-    "text": "She chairs the weekly delay meeting and circulates the minutes on the same day",
+    "text": "She keeps the weekly delay meeting short and sends out the minutes on the same day",
     "correct": false,
     "why": "This is a management activity. It may be done well, but it does not say what she is like as a leader."
    },
@@ -23,15 +23,15 @@
    },
    {
     "id": "c",
-    "text": "She admits what went wrong and takes the blame herself",
+    "text": "She told staff that last month's failure was her own decision",
     "correct": true,
     "why": "Accountability is a personal attribute that makes people willing to follow her."
    },
    {
     "id": "d",
-    "text": "She sets each depot a monthly punctuality target",
+    "text": "She gives each depot a monthly punctuality target and follows up every miss",
     "correct": false,
-    "why": "Setting targets is a management task."
+    "why": "Setting and checking targets is a management task."
    }
   ]
  },
@@ -156,9 +156,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Explain the reasons in a newsletter and let each crew adopt the rules when it is ready",
+    "text": "Explain the reasons in person this week, then let each crew choose its own start date",
     "correct": false,
-    "why": "Education alone is too slow, and voluntary adoption risks closure or an accident."
+    "why": "Explanation helps, but crews could choose a date after the regulator's deadline."
    },
    {
     "id": "b",
@@ -168,15 +168,15 @@
    },
    {
     "id": "c",
-    "text": "Threaten to dismiss anybody who questions the rules",
+    "text": "Issue the rules by email today, and discipline any crew that breaks them",
     "correct": false,
-    "why": "Force may silence the very staff who could point out a safety problem. It goes further than the situation needs."
+    "why": "The speed is right, but discipline without a briefing ignores staff who know the plant. They may hide problems or misapply the rules."
    },
    {
     "id": "d",
-    "text": "Invite all staff to design new isolation rules together, so that they feel full ownership",
+    "text": "Invite shift leaders to redesign the rules together, so that crews feel ownership of them",
     "correct": false,
-    "why": "Collaboration builds commitment, but ten days is too short and the rules are already required."
+    "why": "Collaboration builds commitment, but the rules are already required and ten days is too short."
    }
   ]
  },
@@ -357,21 +357,21 @@
    },
    {
     "id": "b",
-    "text": "Print \"honest advice\" on business cards, office walls and the company's website",
+    "text": "Publish a code of honest advice and ask every agent to sign it",
     "correct": false,
-    "why": "Slogans without a change in rewards invite cynicism."
+    "why": "A code states the value, but the bonus still rewards quick sales."
    },
    {
     "id": "c",
-    "text": "Ask staff to complete an online module that explains the meaning of culture",
+    "text": "Train every agent in balanced advice, with a short test each year",
     "correct": false,
-    "why": "Knowledge of the term does not change what pays."
+    "why": "Agents may know what to do and still be paid to do something else."
    },
    {
     "id": "d",
-    "text": "Recruit more agents so that each has fewer clients",
+    "text": "End the morning sales calls and the top seller's reserved parking space",
     "correct": false,
-    "why": "This changes workload, not the values that guide behaviour."
+    "why": "These are real cultural clues, but pay would still depend only on the number of sales."
    }
   ]
  },
@@ -427,9 +427,9 @@
   "options": [
    {
     "id": "a",
-    "text": "There will be no effect, because one manager's role is a private matter",
+    "text": "Little will change, because the policy itself is still in place",
     "correct": false,
-    "why": "Staff will notice. Events like this become the stories that define a culture."
+    "why": "Staff judge a policy by what happens to people who use it."
    },
    {
     "id": "b",
@@ -439,15 +439,15 @@
    },
    {
     "id": "c",
-    "text": "The announcement will still work, provided that it is repeated often enough by senior managers",
+    "text": "Staff will be unsure at first, but repeated messages from leaders will restore their trust",
     "correct": false,
     "why": "Repetition cannot outweigh a visible contradiction. It may increase cynicism."
    },
    {
     "id": "d",
-    "text": "Reporting will rise because staff now know that concerns are read",
+    "text": "Small concerns will dry up, but staff will still report serious ones",
     "correct": false,
-    "why": "They have seen that a concern was followed by what looks like a penalty."
+    "why": "A safety report was the one that seemed to be punished. Serious concerns carry the greatest personal risk."
    }
   ]
  },
@@ -505,15 +505,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Send the one-week notice to every customer, because equal treatment is fair and the law requires no more",
+    "text": "Send the one-week notice to every customer, because equal treatment is fair",
     "correct": false,
     "why": "The legal minimum ignores a serious and foreseeable harm."
    },
    {
     "id": "b",
-    "text": "Ask the communications team to prepare a statement in case the centre complains",
+    "text": "Send the notice, and give the centre the name of a manager to call if it has problems",
     "correct": false,
-    "why": "This protects the company's image, not the patients."
+    "why": "This is better than the minimum, but it leaves patients to solve a problem that the company can foresee."
    },
    {
     "id": "c",
@@ -523,9 +523,9 @@
    },
    {
     "id": "d",
-    "text": "Cancel the pipe replacement so that nobody is affected",
+    "text": "Do the work overnight, when most customers will not notice",
     "correct": false,
-    "why": "This avoids today's problem but leaves an ageing pipe that could fail without warning."
+    "why": "This helps most homes, but the cut lasts a day and the centre would still have no water."
    }
   ]
  },
@@ -665,9 +665,9 @@
   "options": [
    {
     "id": "a",
-    "text": "The council rejects the application to protect its reputation",
+    "text": "The council asks the developer to withdraw and to apply again next year",
     "correct": false,
-    "why": "This punishes the developer for a problem that the council can manage internally."
+    "why": "This makes the developer pay for a problem that the council can manage internally."
    },
    {
     "id": "b",
@@ -683,9 +683,9 @@
    },
    {
     "id": "d",
-    "text": "The council dismisses her for having an undeclared conflict of interest",
+    "text": "She tells her manager in private, and finishes the assessment under closer supervision",
     "correct": false,
-    "why": "She has just discovered it and has done nothing improper. This is out of proportion."
+    "why": "Telling someone is right, but her judgement would still shape the result. She has not started her recommendation, so a full handover is easy and cleaner."
    }
   ]
  },
@@ -782,15 +782,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Pay it this once, because the amount is small and customers are waiting for their goods",
+    "text": "Pay it this once, as it is small, and record it openly as a facilitation payment",
     "correct": false,
-    "why": "Size does not change the nature of the payment, and one payment invites the next."
+    "why": "An honest record does not change what the payment is, and one payment invites the next."
    },
    {
     "id": "b",
-    "text": "Pay it, but record it as \"transport costs\"",
+    "text": "Ask the shipping agent to pay it and add the amount to the agent's fee",
     "correct": false,
-    "why": "This adds a false record to a possible bribe."
+    "why": "Paying through someone else does not remove the company's responsibility. It also hides the payment."
    },
    {
     "id": "c",
@@ -800,9 +800,9 @@
    },
    {
     "id": "d",
-    "text": "Stop trading in that country with immediate effect",
+    "text": "Pay it if a senior customs officer confirms that such payments are normal",
     "correct": false,
-    "why": "This is extreme before the facts are known and before other routes have been tried."
+    "why": "Local custom, or one official's word, does not make an unreceipted cash payment proper."
    }
   ]
  },
@@ -824,21 +824,21 @@
    },
    {
     "id": "b",
-    "text": "Ask the manager to sign a statement each year confirming that no fraud has taken place",
+    "text": "Ask the manager to sign a yearly statement that no fraud has taken place",
     "correct": false,
     "why": "A person committing fraud would sign it. It is weak alone."
    },
    {
     "id": "c",
-    "text": "Pay invoices faster",
+    "text": "Replace the approved supplier list every two years",
     "correct": false,
-    "why": "Speed reduces the time available for checks."
+    "why": "The same manager would still choose, agree prices and approve."
    },
    {
     "id": "d",
-    "text": "Move the manager to a larger office with glass walls",
+    "text": "Have finance check that each invoice matches the manager's order",
     "correct": false,
-    "why": "Visibility of the room does not provide control over the transactions."
+    "why": "This catches billing errors. But the manager also writes the order, so a false purchase would match."
    },
    {
     "id": "e",
@@ -862,27 +862,27 @@
   "options": [
    {
     "id": "a",
-    "text": "\"Three contracts in a month at 14% can only mean that bribes are being paid, and you should have realised this yourself.\"",
+    "text": "\"Three contracts in a month at 14% shows that bribes are being paid. Her contract should end today.\"",
     "correct": false,
-    "why": "It makes an allegation without evidence and attacks a colleague."
+    "why": "It makes an allegation without evidence and acts on it."
    },
    {
     "id": "b",
-    "text": "\"Three wins is an impressive result. Before we extend her contract, could we see what the additional commission paid for?\"",
+    "text": "\"Three wins is an impressive result. However, a 14% commission against the usual 5% is unexplained, so her contract should not be extended until we have evidence of the work it paid for.\"",
     "correct": true,
-    "why": "It is courteous, focuses on the unexplained fact, and asks for evidence tied to a decision."
+    "why": "It gives credit, states the doubt and the reason, and ties it to a decision. ACCA's examiners give no marks for a list of questions."
    },
    {
     "id": "c",
-    "text": "\"Have you considered whether this is right? Are you sure? What do other people think about it?\"",
+    "text": "\"Is 14% normal? What did she do to earn it? Should we be worried about how these contracts were won, and who approved the rate?\"",
     "correct": false,
-    "why": "Vague questions do not explain the concern or say what evidence is needed."
+    "why": "The doubts are fair, but they are left as questions. State the concern and the reason for it instead."
    },
    {
     "id": "d",
-    "text": "\"Congratulations. We should offer the same 14% to all our agents so that they perform as well as she does.\"",
+    "text": "\"The wins are impressive. However, 14% is expensive, so we should offer her 10% when the contract is renewed.\"",
     "correct": false,
-    "why": "It accepts the claim and ignores the warning sign."
+    "why": "It treats the rate only as a cost. The warning sign is that nobody can explain it."
    }
   ]
  },
@@ -978,19 +978,19 @@
   "options": [
    {
     "id": "a",
-    "text": "Shareholders should have been allowed to run the company themselves",
+    "text": "Owners took no part in the choice of the club",
     "correct": false,
     "why": "Delegating to managers is normal. The issue is how they are held to account."
    },
    {
     "id": "b",
-    "text": "The company did not have a sponsorship policy",
+    "text": "The purchase is outside the company's main business",
     "correct": false,
-    "why": "A policy might help, but it is a detail beside the conflict of interest."
+    "why": "This is a fair strategic doubt, but it is not what makes this a governance problem."
    },
    {
     "id": "c",
-    "text": "Football clubs often lose money, so the board should have chosen a different sport to sponsor",
+    "text": "Football clubs often lose money, so the return on the purchase is likely to be poor",
     "correct": false,
     "why": "This judges the investment, not the governance problem."
    },
@@ -1020,21 +1020,21 @@
    },
    {
     "id": "b",
-    "text": "Wait for the next annual report, because investors should not speak to companies between reports",
+    "text": "Wait for the annual meeting, so that all shareholders hear the answer together",
     "correct": false,
-    "why": "Investors may engage during the year, provided that they are not given unfair private information."
+    "why": "Months would be lost. Investors may talk to a chair during the year, provided that no private information is shared unfairly."
    },
    {
     "id": "c",
-    "text": "Instruct the operations director to raise drivers' wages",
+    "text": "Vote against the chair at the next annual meeting",
     "correct": false,
-    "why": "Shareholders do not manage the company day to day."
+    "why": "This is a proper step if talks fail. It is not the constructive place to begin."
    },
    {
     "id": "d",
-    "text": "Sell the whole holding at once without any explanation",
+    "text": "Sell half of the holding, and explain the reason in a letter to the board",
     "correct": false,
-    "why": "Selling is an option, but it gives up influence and tells the board nothing."
+    "why": "Selling is an option, but it gives up influence before the board has had a chance to respond."
    }
   ]
  },
@@ -1101,9 +1101,9 @@
    },
    {
     "id": "i2",
-    "text": "The bank, whose loan is secured and paid up to date",
+    "text": "The bank, whose loan terms let it veto large changes of use, and which is paid up to date",
     "answer": "Keep satisfied",
-    "why": "It has power through the loan terms, but little interest while payments are safe."
+    "why": "It could block the plan, so its power is high. It has little interest while payments are safe."
    },
    {
     "id": "i3",
@@ -1167,9 +1167,9 @@
   "options": [
    {
     "id": "a",
-    "text": "They should be treated as the only group that matters",
+    "text": "They should be kept informed by newsletter, because their interest is high and their power is low",
     "correct": false,
-    "why": "Shipping lines and others still matter. The aim is to resolve a conflict, not to replace one view with another."
+    "why": "That was their old position. It misses what has just changed."
    },
    {
     "id": "b",
@@ -1179,13 +1179,13 @@
    },
    {
     "id": "c",
-    "text": "Their interest is falling now that a politician speaks for them",
+    "text": "Their concern now belongs to the politician, so the port should deal only with that office",
     "correct": false,
-    "why": "Enlisting a politician shows stronger interest, not weaker."
+    "why": "The residents still hold the concern. Going around them could harden their opposition."
    },
    {
     "id": "d",
-    "text": "Nothing changes, because residents have no contract with the port and no direct vote on its licence",
+    "text": "Nothing changes, because residents have no contract with the port and no vote on its licence",
     "correct": false,
     "why": "This ignores the influence they gain through an ally."
    }
@@ -1243,15 +1243,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Plant 500 trees at its head office and share photographs",
+    "text": "Plant enough trees to offset the emissions of its factories",
     "correct": false,
-    "why": "Pleasant, but unrelated to its largest impact."
+    "why": "A real benefit, but an environmental one. It does not touch farmers' income."
    },
    {
     "id": "b",
-    "text": "Add a page to its website which explains that farmers are important",
+    "text": "Publish a code that asks cocoa traders to treat farmers fairly",
     "correct": false,
-    "why": "A statement without action may be seen as an empty claim."
+    "why": "It asks others to act, with no money and no check that anything changes."
    },
    {
     "id": "c",
@@ -1261,9 +1261,9 @@
    },
    {
     "id": "d",
-    "text": "Donate chocolate bars to a school fair",
+    "text": "Give 1% of profit to schools in the country where most of its chocolate is sold",
     "correct": false,
-    "why": "Kind, but very small beside the issue in its supply chain."
+    "why": "Worthwhile, but it leaves the largest impact unchanged."
    }
   ]
  },
@@ -1330,15 +1330,15 @@
    },
    {
     "id": "b",
-    "text": "Improve accessibility",
+    "text": "Improve accessibility at every stage of the journey, from booking to arrival",
     "correct": false,
     "why": "The direction is right, but it does not say what, who or how."
    },
    {
     "id": "c",
-    "text": "Set up a new charitable foundation to support a range of good causes around the world",
+    "text": "Set up a fund that supports disability charities in each country it flies to",
     "correct": false,
-    "why": "It avoids the airline's own proven problem, and it is costly for a budget airline."
+    "why": "The theme is right, but it leaves the airline's own proven failing in place."
    },
    {
     "id": "d",
@@ -1408,7 +1408,7 @@
    },
    {
     "id": "c",
-    "text": "Rules-based, because all listed companies are told the same",
+    "text": "Rules-based, because all listed companies are given the same requirement",
     "correct": false,
     "why": "What matters is whether departure is allowed. Here it is, with an explanation."
    },
@@ -1503,9 +1503,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Give the founder a casting vote so that decisions stay quick after the investors arrive",
+    "text": "Make a relative chief executive, with the founder staying as chair",
     "correct": false,
-    "why": "This adds to the concentration of power that investors would worry about."
+    "why": "There would be two people, but neither is independent, so power stays where it was."
    },
    {
     "id": "b",
@@ -1515,13 +1515,13 @@
    },
    {
     "id": "c",
-    "text": "Keep the present board, but publish its photographs and biographies",
+    "text": "Invite the new investors to the weekly management meeting",
     "correct": false,
-    "why": "Publicity does not add independence or oversight."
+    "why": "This mixes ownership with management. It does not create oversight by a board."
    },
    {
     "id": "d",
-    "text": "Copy the exact committee structure of a large bank",
+    "text": "Copy the full committee structure of a large listed bank",
     "correct": false,
     "why": "Principles should be applied in proportion to size. This would be costly and slow."
    },
@@ -1594,15 +1594,15 @@
   "options": [
    {
     "id": "a",
-    "text": "It would replace the audited financial statements, so the company would save money each year",
+    "text": "It would replace the audited financial statements, so readers would have one document",
     "correct": false,
     "why": "It does not replace them."
    },
    {
     "id": "b",
-    "text": "It would contain more pages, so readers would have more information to work with",
+    "text": "It would list all of the social and environmental projects that we support",
     "correct": false,
-    "why": "More is not better. The aim is concise, connected information."
+    "why": "A list is not connected to strategy or results."
    },
    {
     "id": "c",
@@ -1612,9 +1612,9 @@
    },
    {
     "id": "d",
-    "text": "It would prove the company is ethical",
+    "text": "It would present the same figures in plainer language for readers who are not accountants",
     "correct": false,
-    "why": "A report can support trust, but it cannot prove this."
+    "why": "Clarity helps, but the gain is a wider view of value, not simpler wording."
    }
   ]
  },
@@ -1639,7 +1639,7 @@
    },
    {
     "id": "b",
-    "text": "Integrated reporting is regarded as best practice around the world, and many leading companies have already adopted it with success",
+    "text": "Investors now expect integrated reports, so publishing one would improve the hotel chain's image",
     "correct": false,
     "why": "An appeal to fashion. It does not use the case."
    },
@@ -1705,9 +1705,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Breweries cannot be certified",
+    "text": "Certification looks at waste and water only, so emissions were never considered",
     "correct": false,
-    "why": "Organisations of many kinds can use such systems."
+    "why": "A system covers all of the organisation's significant impacts, including emissions."
    },
    {
     "id": "b",
@@ -1717,15 +1717,15 @@
    },
    {
     "id": "c",
-    "text": "Nothing is wrong: certification is given only to companies with low emissions",
+    "text": "The certificate says nothing about emissions until it has been renewed once",
     "correct": false,
-    "why": "Certification looks at the system, not at a fixed level of emissions."
+    "why": "Renewal checks the system again. It still does not set a level of emissions."
    },
    {
     "id": "d",
-    "text": "Certification covers only financial controls over green spending",
+    "text": "Certification shows only that the brewery obeys the environmental law of the country where it operates",
     "correct": false,
-    "why": "The system covers environmental impacts, not only money."
+    "why": "Knowing the law is part of it, but the system also covers aims, action and review."
    }
   ]
  },
@@ -1746,7 +1746,7 @@
    },
    {
     "id": "s2",
-    "text": "Identify the main environmental impacts",
+    "text": "Identify the main environmental impacts that the agreed policy must address",
     "why": "The factory must know where its effects are."
    },
    {
@@ -1819,9 +1819,9 @@
   "options": [
    {
     "id": "a",
-    "text": "An end to the need for managers to be involved",
+    "text": "Lower emissions than any competitor of the same size",
     "correct": false,
-    "why": "It needs continuing leadership and review."
+    "why": "The system manages the processor's own impacts. It makes no promise about rivals."
    },
    {
     "id": "b",
@@ -1831,9 +1831,9 @@
    },
    {
     "id": "c",
-    "text": "The right to ignore environmental law in its own country",
+    "text": "Exemption from visits by the environmental regulator",
     "correct": false,
-    "why": "No voluntary system replaces the law."
+    "why": "No voluntary system replaces the law or its inspectors."
    },
    {
     "id": "d",
@@ -1843,9 +1843,9 @@
    },
    {
     "id": "e",
-    "text": "A guarantee that it will never be fined",
+    "text": "Proof that all of its suppliers meet the same standard",
     "correct": false,
-    "why": "Good management lowers the chance, but it cannot remove it."
+    "why": "It covers the processor's own activities. Suppliers can be encouraged, but they are not certified by it."
    }
   ]
  },
@@ -1982,21 +1982,21 @@
    },
    {
     "id": "b",
-    "text": "The amount will be material to the financial statements",
+    "text": "The amount may be material to the financial statements",
     "correct": false,
     "why": "The cost is small, so this is unlikely."
    },
    {
     "id": "c",
-    "text": "It shows that the chief executive has committed a serious crime and must be removed",
+    "text": "It is evidence of fraud, which the board must report to the police",
     "correct": false,
     "why": "Nothing here supports this. The facts need to be checked first."
    },
    {
     "id": "d",
-    "text": "The board must approve every use of company cars, and this trip was not in the approved list",
+    "text": "It shows that the board should approve each use of a company car in future",
     "correct": false,
-    "why": "Boards do not control daily details like this."
+    "why": "Boards do not control daily details like this. The issue is the example set."
    }
   ]
  },
@@ -2014,15 +2014,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Appoint one woman to the board to meet expectations on diversity",
+    "text": "Appoint a woman or a younger director, to meet investors' expectations on diversity",
     "correct": false,
-    "why": "Gender balance matters, but as worded this is tokenism and does not address the gap."
+    "why": "Balance matters, but as worded this is tokenism and does not address the gap."
    },
    {
     "id": "b",
-    "text": "Ensure the board has appropriate diversity of thought",
+    "text": "Send all directors on a two-day course about data before the launch",
     "correct": false,
-    "why": "This is a wish, not an action."
+    "why": "Useful support, but a short course does not replace experience, and the group would still think alike."
    },
    {
     "id": "c",
@@ -2050,9 +2050,9 @@
   "options": [
    {
     "id": "a",
-    "text": "No induction, because her outsider's view should be kept fresh",
+    "text": "A week at head office with board minutes, policies and past strategy papers",
     "correct": false,
-    "why": "Fresh eyes help only when she understands enough to ask good questions."
+    "why": "Papers give background, but she would not see how ships and ports work or who runs them."
    },
    {
     "id": "b",
@@ -2062,15 +2062,15 @@
    },
    {
     "id": "c",
-    "text": "A folder that contains five years of board minutes, all company policies and the full text of maritime law",
+    "text": "Online courses in maritime law and marine insurance",
     "correct": false,
-    "why": "Too much reading with no guidance or human contact."
+    "why": "Too narrow and too technical for a non-executive who first needs the whole picture."
    },
    {
     "id": "d",
-    "text": "A social dinner with the chief executive",
+    "text": "A lunch with each of the other directors, to hear their views of the company",
     "correct": false,
-    "why": "Pleasant, but it gives one person's view and little knowledge."
+    "why": "Relationships help, but she would hear only the board's own view."
    }
   ]
  },
@@ -2092,7 +2092,7 @@
    },
    {
     "id": "b",
-    "text": "Measure the review by the number of meetings held",
+    "text": "Compare the number and length of meetings with those of similar companies",
     "correct": false,
     "why": "Counting activity does not show effectiveness."
    },
@@ -2104,9 +2104,9 @@
    },
    {
     "id": "d",
-    "text": "Hold the review every two years to give directors more time to improve before the next one",
+    "text": "Have the chair interview each director in private about their own performance",
     "correct": false,
-    "why": "Less frequent review of the same kind adds nothing."
+    "why": "This adds evidence, but the chair still leads the process and nobody reviews the chair."
    }
   ]
  },
@@ -2124,25 +2124,25 @@
   "options": [
    {
     "id": "a",
-    "text": "\"The gender balance is a real strength. However, with seven bankers, who can judge whether our childcare plans are sound?\"",
+    "text": "\"The gender balance is a real strength. However, all seven of us are bankers, so nobody on the board can judge whether our childcare plans are sound.\"",
     "correct": true,
-    "why": "It gives fair credit, then shows with evidence what the claim leaves out and why it matters."
+    "why": "It gives fair credit, then states what the claim leaves out and why it matters. ACCA's examiners give no marks for a list of questions."
    },
    {
     "id": "b",
-    "text": "\"Have you thought about diversity more widely? It would be good to consider all kinds of diversity.\"",
+    "text": "\"Is gender the only kind of diversity that counts? What about age and experience? Should we not look at this more widely?\"",
     "correct": false,
-    "why": "It hints at a problem but gives no evidence or consequence."
+    "why": "It hints at the problem, but only through questions. It gives no evidence and no consequence."
    },
    {
     "id": "c",
-    "text": "\"I am afraid that you do not understand diversity, and the board should be replaced as soon as possible.\"",
+    "text": "\"The claim is too strong, because four of the seven are still men. One more woman would make the board balanced.\"",
     "correct": false,
-    "why": "Rude, and out of proportion."
+    "why": "It challenges the figure, but stays with gender and misses the gap in experience."
    },
    {
     "id": "d",
-    "text": "\"I agree that three women out of seven is a good proportion, and I see no reason to look at this again.\"",
+    "text": "\"Three women out of seven is a good proportion, so I agree that no further action is needed this year.\"",
     "correct": false,
     "why": "It accepts the claim without testing it."
    }
@@ -2316,21 +2316,21 @@
   "options": [
    {
     "id": "a",
-    "text": "Share options that can be used after three years, so that the director thinks about the long term",
+    "text": "A long-term award linked to growth in the charity's reserves",
     "correct": false,
-    "why": "A charity has no shares to offer."
+    "why": "Reserves are not the mission. This could reward holding money back from services."
    },
    {
     "id": "b",
-    "text": "A bonus for each year that the director stays",
+    "text": "A bonus for each full year that the director stays",
     "correct": false,
     "why": "It rewards presence, not better services."
    },
    {
     "id": "c",
-    "text": "A percentage of each donation",
+    "text": "A bonus linked to the total donations raised each year",
     "correct": false,
-    "why": "It could encourage aggressive fundraising, and donors would object."
+    "why": "It rewards fundraising, and could encourage pressure on donors. Services might not improve."
    },
    {
     "id": "d",
@@ -2370,6 +2370,10 @@
    {
     "value": 20,
     "why": "This is the bonus for one percentage point only."
+   },
+   {
+    "value": 140000,
+    "why": "Right amount, but the answer is asked for in $000."
    }
   ]
  },
@@ -2424,25 +2428,25 @@
   "options": [
    {
     "id": "a",
-    "text": "\"The comparison group is much larger than we are. Could we see rates at similar companies before we decide?\"",
+    "text": "\"The comparison uses companies ten times our size, so it does not show that our directors are underpaid. We need rates from similar companies before we decide.\"",
     "correct": true,
-    "why": "It identifies the weakness in the evidence, stays courteous and asks for something useful."
+    "why": "It states the weakness in the evidence, stays courteous and says what is needed. ACCA's examiners give no marks for a list of questions."
    },
    {
     "id": "b",
-    "text": "\"If our directors are paid 30% less than average, then we have no choice but to correct this to avoid losing them.\"",
+    "text": "\"If our directors are paid 30% less than average, we must correct this or risk losing them.\"",
     "correct": false,
     "why": "It accepts an unsuitable average as proof."
    },
    {
     "id": "c",
-    "text": "\"A 30% rise seems a lot, and staff may be unhappy.\"",
+    "text": "\"A 30% rise would upset our staff, so it should be refused whatever the comparison shows.\"",
     "correct": false,
-    "why": "This is a fair worry, but it does not challenge the evidence behind the claim."
+    "why": "A fair worry, but it does not challenge the evidence behind the claim."
    },
    {
     "id": "d",
-    "text": "\"Consultants always recommend higher pay because they want more work, so the whole report should be ignored.\"",
+    "text": "\"Consultants gain when they recommend higher pay, so this report can be set aside.\"",
     "correct": false,
     "why": "It attacks motive without testing the evidence."
    }
@@ -2496,7 +2500,7 @@
   "options": [
    {
     "id": "a",
-    "text": "Continue with the plan unchanged, because it was approved by the last council and has three years left to run",
+    "text": "Carry on with the approved plan, and consider meals when it ends",
     "correct": false,
     "why": "This ignores democratic control."
    },
@@ -2508,15 +2512,15 @@
    },
    {
     "id": "c",
-    "text": "Refuse, because officials know more about education than politicians do",
+    "text": "Write a paper for councillors that explains why the promise was a mistake",
     "correct": false,
-    "why": "Expertise should inform the decision. It does not replace the mandate."
+    "why": "Advice should set out facts and options. It should not argue against a mandate."
    },
    {
     "id": "d",
-    "text": "Start free meals tomorrow without any estimate of cost",
+    "text": "Start meals in a few schools at once, to show quick progress",
     "correct": false,
-    "why": "Acting without a budget could harm other services and break spending rules."
+    "why": "Acting before councillors have agreed a budget could harm other services and break spending rules."
    }
   ]
  },
@@ -2556,15 +2560,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Whether the car park company is likely to earn a good profit from the arrangement",
+    "text": "Whether the rent matches what the company would pay for a similar site",
     "correct": false,
-    "why": "That is a matter for the company, apart from its ability to pay."
+    "why": "This matters only after the trustees have decided that the idea helps patients."
    },
    {
     "id": "b",
-    "text": "Whether other hospices have car parks",
+    "text": "Whether neighbours would object to the extra traffic",
     "correct": false,
-    "why": "This may be interesting, but does not settle what is right for these patients."
+    "why": "A fair point to consider, but it does not settle what is right for patients."
    },
    {
     "id": "c",
@@ -2574,9 +2578,9 @@
    },
    {
     "id": "d",
-    "text": "Whether the $200,000 can be paid to the trustees as a dividend",
+    "text": "Whether an extra $200,000 a year would improve the charity's yearly surplus",
     "correct": false,
-    "why": "Charities do not distribute profit to trustees."
+    "why": "It would. But a surplus is a means to care for patients, not the aim."
    }
   ]
  },
@@ -2665,9 +2669,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Stop using scenarios, because nobody can know what will happen",
+    "text": "Plan for the scenario in which cities ban scooters, because preparing for the worst is the safest course",
     "correct": false,
-    "why": "Uncertainty is the reason for using them."
+    "why": "Preparing for one bad future is as narrow as preparing for one good one."
    },
    {
     "id": "b",
@@ -2677,7 +2681,7 @@
    },
    {
     "id": "c",
-    "text": "Take an average of all three scenarios and base next year's budget on it",
+    "text": "Take an average of the three, and base next year's budget on it",
     "correct": false,
     "why": "An average may describe a future that cannot exist."
    },
@@ -2842,7 +2846,7 @@
    },
    {
     "id": "d",
-    "text": "It will certainly fail, because no company can design equipment in another country",
+    "text": "It will certainly fail, because no company can design equipment in a country other than its own",
     "correct": false,
     "why": "Many do. The claim is far too strong."
    }
@@ -3013,21 +3017,21 @@
    },
    {
     "id": "b",
-    "text": "Charge all members the same and advertise \"a gym for everyone\" across the whole city",
+    "text": "Cut the price for every member who comes between 10:00 and 15:00",
     "correct": false,
-    "why": "It ignores the differences that the analysis found."
+    "why": "This may fill some hours, but it gives a discount to people who already come then and ignores what each group needs."
    },
    {
     "id": "c",
-    "text": "Close from 10:00 to 15:00",
+    "text": "Buy more equipment for the evening, when students come",
     "correct": false,
-    "why": "It would drive away the two groups who come in or near those hours."
+    "why": "It spends money on the busy hours and leaves the idle ones as they are."
    },
    {
     "id": "d",
-    "text": "Focus on students, because young people are the most interested in fitness",
+    "text": "Send all three groups the same message about the benefits of fitness",
     "correct": false,
-    "why": "They come when the gym is already in use, and the claim is an assumption."
+    "why": "It ignores the differences that the analysis found."
    }
   ]
  },
@@ -3128,9 +3132,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Replace the wholesaler at once with the maker's own lorries across the whole country",
+    "text": "Move to another wholesaler that promises faster delivery to every shop",
     "correct": false,
-    "why": "Costly and slow, when the fault lies in sharing information."
+    "why": "The goods are not late. The feedback is, and that gap could remain."
    },
    {
     "id": "b",
@@ -3140,15 +3144,15 @@
    },
    {
     "id": "c",
-    "text": "Improve the cheese recipe, as quality is the basis of any food company's reputation",
+    "text": "Ask people who buy the cheese to email the maker about faults",
     "correct": false,
-    "why": "The recipe is not the problem."
+    "why": "Some would, but the shops see the faults first and would still have no way to report them."
    },
    {
     "id": "d",
-    "text": "Print larger labels",
+    "text": "Test each new label in a cold room before it is used",
     "correct": false,
-    "why": "Larger labels could fall off as well, and future faults would still take months to be heard."
+    "why": "This may fix the label. The next fault would still take four months to be heard."
    }
   ]
  },
@@ -3165,9 +3169,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Recipe development",
+    "text": "Choosing and tasting cocoa beans",
     "correct": false,
-    "why": "This knowledge is what makes the company different."
+    "why": "Bean quality shapes the recipes for which the maker is known."
    },
    {
     "id": "b",
@@ -3177,7 +3181,7 @@
    },
    {
     "id": "c",
-    "text": "Tasting and quality checks before release",
+    "text": "Quality checks before release",
     "correct": false,
     "why": "Control over quality protects the luxury name."
    },
@@ -3189,7 +3193,7 @@
    },
    {
     "id": "e",
-    "text": "Office cleaning",
+    "text": "Support for office computers",
     "correct": true,
     "why": "It does not affect why customers choose the chocolate."
    }
@@ -3281,9 +3285,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Recognise that knowledge is an important resource for organisations",
+    "text": "Offer her a bonus for each year that she stays past the age of 63",
     "correct": false,
-    "why": "A general truth with no action."
+    "why": "This buys time, but her knowledge would still leave with her."
    },
    {
     "id": "b",
@@ -3293,15 +3297,15 @@
    },
    {
     "id": "c",
-    "text": "Recruit a replacement when she retires",
+    "text": "Recruit an experienced glass artist from another studio when she gives notice",
     "correct": false,
-    "why": "Too late. Her rare knowledge would have gone, and the market may offer nobody."
+    "why": "An outsider would not know her colour recipes, and nothing would have been recorded."
    },
    {
     "id": "d",
-    "text": "Introduce a knowledge management system with a searchable database, discussion boards and artificial intelligence for all employees",
+    "text": "Ask her to write a full manual of her colour recipes before she retires",
     "correct": false,
-    "why": "Too large for a small studio, and it cannot capture skill of hand by itself."
+    "why": "This captures the recipes, but not the skill of hand and judgement learned on real jobs."
    }
   ]
  },
@@ -3356,7 +3360,7 @@
   "stem": "A tea company has 15% of the herbal tea market. Its largest rival has 25%. What is the tea company's relative market share? Give your answer to one decimal place.",
   "commonErrors": [
    {
-    "value": 1.7,
+    "value": 1.67,
     "why": "This divides the rival's share by the company's share. Turn it round."
    },
    {
@@ -3530,21 +3534,21 @@
    },
    {
     "id": "b",
-    "text": "Buy the paint company, because owning two different businesses always spreads risk",
+    "text": "Buy the paint company, because owning two businesses spreads risk",
     "correct": false,
     "why": "It would use scarce cash in a business that managers do not know. Risk may rise."
    },
    {
     "id": "c",
-    "text": "Do nothing, because growth has always brought problems",
+    "text": "Cut prices at home to win builders from rivals",
     "correct": false,
-    "why": "Standing still in a flat market is also a risk."
+    "why": "Growth at home has stopped, so this may start a price war and reduce margins."
    },
    {
     "id": "d",
-    "text": "Open showrooms in six countries so that the company has a global presence from the start",
+    "text": "Open its own showroom in one nearby country",
     "correct": false,
-    "why": "Large spending before any demand has been tested."
+    "why": "One country is a sensible limit, but a showroom needs cash and local experience that the company lacks."
    }
   ]
  },
@@ -3652,7 +3656,7 @@
    },
    {
     "id": "c",
-    "text": "The company would pay fees to the franchisees each month",
+    "text": "The company would pay fees to the franchisees each month for the right to use their buildings",
     "correct": false,
     "why": "This confuses the roles. Franchisees pay the franchisor."
    },
@@ -3742,9 +3746,9 @@
    },
    {
     "id": "b",
-    "text": "An informal promise to help each other",
+    "text": "A contract in which one hospital owns the scanner and sells time to the other",
     "correct": false,
-    "why": "Trust is useful, but priority and cost disputes are predictable."
+    "why": "This could work, but the buyer would have little say in cost or priority. They want to share both."
    },
    {
     "id": "c",
@@ -3754,7 +3758,7 @@
    },
    {
     "id": "d",
-    "text": "A merger of the two hospitals, so that all costs can be combined in the longer term",
+    "text": "A merger of the two hospitals, so that all costs can be combined",
     "correct": false,
     "why": "Far more than they need, and it ends their independence."
    }
@@ -3772,21 +3776,21 @@
   "options": [
    {
     "id": "a",
-    "text": "Lend to every museum that asks, because the board accepts risk",
+    "text": "Lend widely, and insure each work for its full market value",
     "correct": false,
-    "why": "It ignores the limit the board has set on damage."
+    "why": "Insurance pays money. It cannot bring back a unique work, which is the loss that the board will not accept."
    },
    {
     "id": "b",
-    "text": "Let each curator decide what level of risk feels right",
+    "text": "Let each curator decide, because curators know the works best",
     "correct": false,
     "why": "Decisions would be inconsistent and might exceed the board's appetite."
    },
    {
     "id": "c",
-    "text": "Stop lending, because any journey could damage a painting",
+    "text": "Lend only to museums in the same city, so that journeys are short",
     "correct": false,
-    "why": "This removes the chance to reach new audiences, which the board wants."
+    "why": "It lowers one risk but gives up most of the new audiences that the board wants."
    },
    {
     "id": "d",
@@ -3808,21 +3812,21 @@
   "options": [
    {
     "id": "a",
-    "text": "Only external auditors can manage risk",
+    "text": "The risk manager should take only operational risks, and leave strategic ones to department heads",
     "correct": false,
-    "why": "External auditors give an opinion on financial statements. They do not manage the company's risk."
+    "why": "This makes the same mistake. Department heads own the operational risks in their work too."
    },
    {
     "id": "b",
-    "text": "Nothing is wrong, as the post exists to take risk away from departments",
+    "text": "The company needs one risk manager in each department, not one for all",
     "correct": false,
-    "why": "One person cannot control risks that arise in everyone else's daily decisions."
+    "why": "More posts would repeat the error. Risk would still be seen as somebody else's job."
    },
    {
     "id": "c",
-    "text": "The risk manager should report to the head of sales",
+    "text": "The company should have set up a risk committee first",
     "correct": false,
-    "why": "This would weaken the role's ability to challenge."
+    "why": "A committee can help the board, but it does not settle who owns the risks each day."
    },
    {
     "id": "d",
@@ -3844,9 +3848,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Send the 90-page risk policy to all staff by email each January",
+    "text": "Have every worker sign each January that they have read the 90-page risk policy",
     "correct": false,
-    "why": "Few will read it, and it will not change what happens on site."
+    "why": "A signature proves little, and it will not change what happens on site."
    },
    {
     "id": "b",
@@ -3856,9 +3860,9 @@
    },
    {
     "id": "c",
-    "text": "Discipline any worker who reports a near miss",
+    "text": "Hold an inquiry at any site that reports more near misses than average",
     "correct": false,
-    "why": "People would stop reporting, and risks would be hidden."
+    "why": "Sites would report less, and risks would be hidden."
    },
    {
     "id": "d",
@@ -3868,9 +3872,9 @@
    },
    {
     "id": "e",
-    "text": "Discuss risk only at the annual board meeting",
+    "text": "Give the risk manager sole charge of site risk assessments",
     "correct": false,
-    "why": "Too rare and too far from the sites."
+    "why": "It takes the thinking away from the people who do the work."
    }
   ]
  },
@@ -3900,9 +3904,9 @@
    },
    {
     "id": "c",
-    "text": "\"The risk register was prepared when we started, and it has not needed changes since.\"",
+    "text": "\"Each year we check that the risks which we recorded at the start still apply.\"",
     "correct": true,
-    "why": "Risks change with size, structure and location. A register from the 20-person company cannot reflect them."
+    "why": "The check looks only at the old list. A company with 900 staff in three countries faces risks that a 20-person start-up never recorded."
    },
    {
     "id": "d",
@@ -4112,9 +4116,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Stop all deliveries",
+    "text": "Replace the two drivers with more experienced ones",
     "correct": false,
-    "why": "Without deliveries there may be no business. It is out of proportion when the risk can be reduced."
+    "why": "It blames people. New drivers on the same rota would also be tired."
    },
    {
     "id": "b",
@@ -4130,9 +4134,9 @@
    },
    {
     "id": "d",
-    "text": "Drivers should be reminded that they must take more care on the road and that safety is everybody's responsibility at all times",
+    "text": "Send every driver on a road-safety course each year",
     "correct": false,
-    "why": "Vague, and it leaves the cause (tiredness) untouched."
+    "why": "It may raise awareness, but it leaves the cause (tiredness) untouched."
    }
   ]
  },
@@ -4148,9 +4152,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Close the quarry, because the risk is not zero",
+    "text": "Buy it, but spread the cost over three years so that the quarry can afford it",
     "correct": false,
-    "why": "Almost no activity has zero risk."
+    "why": "Spreading the cost does not change the balance: $6m for no known health benefit."
    },
    {
     "id": "b",
@@ -4166,9 +4170,9 @@
    },
    {
     "id": "d",
-    "text": "Raise dust to the legal limit, because the company is allowed to",
+    "text": "Do not buy it, and stop monitoring, because dust is far below the limit",
     "correct": false,
-    "why": "The aim is as low as reasonably practicable, not as high as the law permits."
+    "why": "The first half is right. But the risk must be kept as low as reasonably practicable, so monitoring continues."
    }
   ]
  },
@@ -4184,9 +4188,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Rent more land for red roses to increase profit in good years",
+    "text": "Buy insurance against disease in the crop before the festival",
     "correct": false,
-    "why": "This raises exposure to the same risk."
+    "why": "This transfers part of one risk. All of the income still depends on one festival."
    },
    {
     "id": "b",
@@ -4268,15 +4272,15 @@
    },
    {
     "id": "b",
-    "text": "Remove the kitchen checks, since they are only the first line of defence",
+    "text": "Ask kitchen staff to check food safety twice as often",
     "correct": false,
-    "why": "First-line checks are essential. The need is for more layers behind them."
+    "why": "More checks by the same people do not give an independent view."
    },
    {
     "id": "c",
-    "text": "Add a fifth layer of review to refunds, because so many people already find it important",
+    "text": "Keep the refund reviews as they are, because customers notice refunds first",
     "correct": false,
-    "why": "This adds to the overlap."
+    "why": "This protects the overlap and leaves the more serious gap open."
    },
    {
     "id": "d",
@@ -4383,6 +4387,10 @@
    {
     "value": 175,
     "why": "This compares five years of cloud fees with the upfront cost alone. Owned servers also cost $40,000 a year to run."
+   },
+   {
+    "value": 25000,
+    "why": "Right amount, but the answer is asked for in $000."
    }
   ]
  },
@@ -4405,15 +4413,15 @@
    },
    {
     "id": "b",
-    "text": "Whether the cloud provider has a well-known name and many large customers in other industries",
+    "text": "Whether the provider has large customers in the hotel industry who recommend its service",
     "correct": false,
     "why": "This gives some comfort, but does not solve the local problem."
    },
    {
     "id": "c",
-    "text": "Whether cloud computing is modern enough for the hotel's image",
+    "text": "How many staff will need training on the new booking screens",
     "correct": false,
-    "why": "Image does not decide if guests can check in."
+    "why": "A normal part of any new system. It can be planned once the main risk is settled."
    },
    {
     "id": "d",
@@ -4435,9 +4443,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Customers will never be able to change supplier",
+    "text": "Farmers will pay less for each tonne of feed",
     "correct": false,
-    "why": "Sensors may discourage switching, but this overstates it and is not a benefit to farmers."
+    "why": "The supplier may save on transport, but nothing says that it will pass this on."
    },
    {
     "id": "b",
@@ -4447,9 +4455,9 @@
    },
    {
     "id": "c",
-    "text": "The feed will be of better quality",
+    "text": "The animals will need less feed",
     "correct": false,
-    "why": "Sensors measure level. They do not improve the feed."
+    "why": "Sensors measure what is left in the silo. They do not change how much is eaten."
    },
    {
     "id": "d",
@@ -4459,9 +4467,9 @@
    },
    {
     "id": "e",
-    "text": "There will be no need for a contract with farmers",
+    "text": "Farmers will find it easier to change supplier",
     "correct": false,
-    "why": "Automatic orders make clear terms more important."
+    "why": "Sensors that order automatically are more likely to tie farmers in."
    }
   ]
  },
@@ -4515,15 +4523,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Give up all use of data in lending",
+    "text": "Give up the model and return to manual decisions for good",
     "correct": false,
-    "why": "This is extreme. Human decisions can be biased too, and data can help to reveal it."
+    "why": "Human decisions trained this model, so they may hold the same bias. Data can help to reveal it."
    },
    {
     "id": "b",
-    "text": "Continue, because the model only reflects the bank's own history",
+    "text": "Set the approval rate for women's firms to match that for men's",
     "correct": false,
-    "why": "Repeating unfair decisions is not a defence, and it could be unlawful."
+    "why": "This changes the result without finding the cause. It could approve loans that some firms cannot repay."
    },
    {
     "id": "c",
@@ -4552,21 +4560,21 @@
   "options": [
    {
     "id": "a",
-    "text": "Counting how many terabytes of data are collected each month",
+    "text": "Adding up total sales of all products for each month",
     "correct": false,
-    "why": "Volume is not insight."
+    "why": "Totals describe the past. They do not guide a price or a product."
    },
    {
     "id": "b",
-    "text": "Storing the data for as long as possible in case it is useful",
+    "text": "Keeping every customer's records for ten years in case they become useful",
     "correct": false,
     "why": "It adds cost and privacy risk with no decision in mind."
    },
    {
     "id": "c",
-    "text": "Showing the chief executive that rivals also use big data",
+    "text": "Reporting the average spend of all loyalty-card holders",
     "correct": false,
-    "why": "It does not inform a price or a product."
+    "why": "One average hides the differences between customers and products."
    },
    {
     "id": "d",
@@ -4597,15 +4605,15 @@
   "options": [
    {
     "id": "a",
-    "text": "\"Robots put people out of work, so this proposal should not be considered by the company.\"",
+    "text": "\"Robots will cost jobs, so the company needs a staff plan before it discusses the saving.\"",
     "correct": false,
-    "why": "An ethical concern is valid, but this dismisses the plan without examining it."
+    "why": "A valid ethical concern, but it leaves the 40% claim untested."
    },
    {
     "id": "b",
-    "text": "\"Could we trial them on our own fragile items first? The demonstration may have used standard boxes, so 40% may not apply here.\"",
+    "text": "\"The demonstration may have used standard boxes, and our goods are fragile and odd-shaped, so 40% may not apply here. A trial on our own items should come first.\"",
     "correct": true,
-    "why": "It tests the key assumption against the company's own goods and offers a practical way to find out."
+    "why": "It states the doubt and the reason, then offers a practical way to find out. ACCA's examiners give no marks for a list of questions."
    },
    {
     "id": "c",
@@ -4615,9 +4623,9 @@
    },
    {
     "id": "d",
-    "text": "\"Are you sure about 40%? It seems very high to me.\"",
+    "text": "\"Are you sure about 40%? Did the site handle goods like ours? Who paid for the demonstration?\"",
     "correct": false,
-    "why": "It shows doubt, but gives no reason, no evidence and no way forward."
+    "why": "These are useful thoughts, but they are only questions. State why the figure may not hold."
    }
   ]
  },
@@ -4635,13 +4643,13 @@
     "id": "a",
     "text": "Reject the finding, because plants cannot affect sales",
     "correct": false,
-    "why": "This is an assumption too. A small trial could test it."
+    "why": "This is an assumption too. The link can be tested."
    },
    {
     "id": "b",
-    "text": "Collect ten more years of data before taking any decision at all",
+    "text": "Ask shops with few plants to explain their low sales",
     "correct": false,
-    "why": "This delays a cheap and simple test for no good reason."
+    "why": "This assumes that the plants are the cause, before anybody has checked."
    },
    {
     "id": "c",
@@ -4651,9 +4659,9 @@
    },
    {
     "id": "d",
-    "text": "Buy the plants, because the data comes from every shop and so must be reliable",
+    "text": "Buy the plants for every shop, because the data covers the whole chain and not only a sample of shops",
     "correct": false,
-    "why": "Good data can still be read wrongly."
+    "why": "Complete data can still be read wrongly."
    }
   ]
  },
@@ -4739,9 +4747,9 @@
    },
    {
     "id": "d",
-    "text": "Close the shop and sell only online, because rents are high",
+    "text": "Put the full range of wools online, with free delivery for orders above $50",
     "correct": false,
-    "why": "The case does not support this, and it would remove what customers love."
+    "why": "A sensible offer, but any shop could make it. The advice that customers love has disappeared."
    }
   ]
  },
@@ -4757,21 +4765,21 @@
   "options": [
    {
     "id": "a",
-    "text": "The brand matters less online, because customers mainly compare prices on the internet",
+    "text": "Online customers care most about price, so the photo will soon be forgotten",
     "correct": false,
     "why": "The damage came from the brand's promise being broken in public."
    },
    {
     "id": "b",
-    "text": "The company should ask websites to remove all photos that customers post",
+    "text": "The company should not reply until it knows which shop was at fault",
     "correct": false,
-    "why": "This is rarely possible, and it can make the story bigger."
+    "why": "Facts matter, but hours of silence let the story grow. It can acknowledge the problem first."
    },
    {
     "id": "c",
-    "text": "Traditional branding is no longer needed once a company has a website",
+    "text": "Traditional branding has more effect, so warm service in the shops will repair the damage",
     "correct": false,
-    "why": "Shops still shape the brand. The two should support each other."
+    "why": "Good service helps, but people who see only the photo will not visit a shop to find out."
    },
    {
     "id": "d",
@@ -4794,9 +4802,9 @@
   "options": [
    {
     "id": "a",
-    "text": "An auction each morning in which the 40 suppliers must cut prices to win",
+    "text": "A weekly online auction in which suppliers cut prices to win orders",
     "correct": false,
-    "why": "It might lower prices, but it does not fix the errors and could harm relations."
+    "why": "It might lower prices and create written orders, but it could harm relationships."
    },
    {
     "id": "b",
@@ -4806,15 +4814,15 @@
    },
    {
     "id": "c",
-    "text": "A new website that shows the menus to customers",
+    "text": "An automated phone line that records each order",
     "correct": false,
-    "why": "Useful for marketing, but it does not touch the ordering problem."
+    "why": "A recording helps to settle arguments. It does not stop an order from being misheard."
    },
    {
     "id": "d",
-    "text": "An email to all suppliers, which asks them to listen more carefully when an order is given",
+    "text": "A standard form sent by email, with each order then confirmed by phone",
     "correct": false,
-    "why": "It leaves the process unchanged and may offend them."
+    "why": "It removes some errors, but adds work and gives suppliers nothing in return."
    }
   ]
  },
@@ -4841,7 +4849,7 @@
    },
    {
     "id": "s3",
-    "text": "Tell those who need to know, such as leaders, regulators and customers at risk",
+    "text": "Once the facts are clear, tell those who need to know, such as leaders, regulators and customers at risk",
     "why": "Honest and timely messages protect people and trust."
    },
    {
@@ -4869,9 +4877,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Send a reminder that changing details without permission is misconduct",
+    "text": "Have payroll review a yearly list of all bank details",
     "correct": false,
-    "why": "It may deter some, but it neither prevents nor detects."
+    "why": "Up to a year of pay could be lost first, and nobody could tell who made a change."
    },
    {
     "id": "b",
@@ -4887,9 +4895,9 @@
    },
    {
     "id": "d",
-    "text": "Back up the payroll file every night",
+    "text": "Record every change in a log that all managers can read",
     "correct": false,
-    "why": "Backups help after data is lost. They would copy the false details."
+    "why": "A log helps to trace a theft, but any manager could still make the change."
    }
   ]
  },
@@ -4914,15 +4922,15 @@
    },
    {
     "id": "b",
-    "text": "A legal history of data protection in several countries",
+    "text": "A legal review of the group's liability for the stolen data",
     "correct": false,
-    "why": "Background that does not advise the board on what to do."
+    "why": "The group needs this, but it protects the company. It does not rebuild guests' trust."
    },
    {
     "id": "c",
-    "text": "A calculation of the hotel group's profit for the last three years",
+    "text": "A new advertising campaign about comfort and service",
     "correct": false,
-    "why": "It has no link to rebuilding trust."
+    "why": "It avoids the subject that worries guests, and may look evasive."
    },
    {
     "id": "d",
@@ -4945,9 +4953,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Buy a faster disk so that the backup finishes earlier each night",
+    "text": "Buy a faster disk so that the backup can run twice a day",
     "correct": false,
-    "why": "Speed is not the weakness."
+    "why": "The copy would be newer, but still in the same place and still untested."
    },
    {
     "id": "b",
@@ -4957,9 +4965,9 @@
    },
    {
     "id": "c",
-    "text": "Put a label on the disk that says \"Important\"",
+    "text": "Protect the backup disk with a password",
     "correct": false,
-    "why": "A label does not protect the data."
+    "why": "This stops somebody from reading it. It does not help after a fire or a failed restore."
    },
    {
     "id": "d",
@@ -4969,9 +4977,9 @@
    },
    {
     "id": "e",
-    "text": "Back up only the finished drawings",
+    "text": "Keep the last thirty backups on the same disk",
     "correct": false,
-    "why": "Work in progress would be lost, which increases the exposure."
+    "why": "Older copies can help, but all thirty would be lost together."
    }
   ]
  },
@@ -5045,15 +5053,15 @@
    },
    {
     "id": "b",
-    "text": "Keepers write amounts in a notebook, which is a weak control because notebooks are old-fashioned and could easily be replaced by something else",
+    "text": "The notebook could be lost or damaged, so give each keeper a bound book with numbered pages",
     "correct": false,
-    "why": "It names the wrong reason and offers no real control."
+    "why": "A better book, but the keeper would still take the cash and write the only record."
    },
    {
     "id": "c",
-    "text": "Keepers are clearly dishonest and should be watched on camera all day",
+    "text": "Keepers handle cash alone, so put a camera at each feeding area",
     "correct": false,
-    "why": "It blames staff without evidence and is excessive."
+    "why": "Costly, and a camera does not show whether the amount written down is right."
    },
    {
     "id": "d",
@@ -5075,15 +5083,15 @@
   "options": [
    {
     "id": "a",
-    "text": "A quarterly meeting at which all 70 pages are read aloud",
+    "text": "The same 70-page report every month, so that warnings arrive sooner",
     "correct": false,
-    "why": "It costs time and is still too late for urgent issues."
+    "why": "Sooner is better, but page 52 would be just as easy to miss."
    },
    {
     "id": "b",
-    "text": "No report, because managers should tell her if anything is wrong",
+    "text": "A short note from each depot manager on how well controls are working",
     "correct": false,
-    "why": "It removes a safeguard and relies on people to report their own problems."
+    "why": "It is short, but managers would be reporting on their own failures."
    },
    {
     "id": "c",
@@ -5093,7 +5101,7 @@
    },
    {
     "id": "d",
-    "text": "A longer report, so that each warning can be explained in depth",
+    "text": "The same report with an index and a full page on each warning",
     "correct": false,
     "why": "More pages made the problem in the first place."
    }
@@ -5118,9 +5126,9 @@
    },
    {
     "id": "b",
-    "text": "Close the shop to remove the risk",
+    "text": "Ask the volunteer who runs the shop to count the cash and sign for it each week",
     "correct": false,
-    "why": "The museum would lose income and a service to visitors."
+    "why": "The same person would take, count and record the money, so nobody else checks it."
    },
    {
     "id": "c",
@@ -5184,9 +5192,9 @@
   "options": [
    {
     "id": "a",
-    "text": "The whole internal audit team should be replaced",
+    "text": "She should report to the finance director",
     "correct": false,
-    "why": "Extreme. The structure is the problem, not proven failings of the team."
+    "why": "The person she reports to would still be a manager whose area she has to audit."
    },
    {
     "id": "b",
@@ -5196,15 +5204,15 @@
    },
    {
     "id": "c",
-    "text": "The external auditor should check the warehouse instead",
+    "text": "The external auditor should approve her report before the board sees it",
     "correct": false,
-    "why": "It has a different purpose, and the reporting line would stay wrong."
+    "why": "It has a different purpose, and her pay would still depend on the operations director."
    },
    {
     "id": "d",
-    "text": "She should write longer reports, so that nobody can shorten them without being noticed",
+    "text": "She should send a copy of each report to the board and to the director on the same day",
     "correct": false,
-    "why": "Length does not solve the pressure on her."
+    "why": "This helps the report to arrive, but he could still use her bonus to influence what it says."
    }
   ]
  },
@@ -5220,15 +5228,15 @@
   "options": [
    {
     "id": "a",
-    "text": "Ask internal audit to choose, install and operate a new alarm",
+    "text": "Ask internal audit to choose and run a cheaper alarm",
     "correct": false,
     "why": "It would then have to audit its own work."
    },
    {
     "id": "b",
-    "text": "Ignore the report and hope that the issue is forgotten",
+    "text": "Accept the recommendation, but delay it until next year's budget",
     "correct": false,
-    "why": "No reason is recorded, and nobody owns the risk."
+    "why": "$90,000 to protect $20,000 will be no better value next year, and the risk is left open until then."
    },
    {
     "id": "c",
@@ -5246,7 +5254,7 @@
  },
  {
   "id": "sbl-q140",
-  "card": "sbl-c35",
+  "card": "sbl-c44",
   "type": "decode",
   "level": 3,
   "codes": [
@@ -5272,9 +5280,9 @@
    },
    {
     "id": "c",
-    "text": "An argument that the finance director should be more positive about good governance",
+    "text": "The fines that companies in several countries have paid for poor reporting",
     "correct": false,
-    "why": "Criticising the reader is unlikely to persuade him."
+    "why": "This may alarm him, but it does not explain the benefit to this company's shareholders."
    },
    {
     "id": "d",
@@ -5360,9 +5368,9 @@
    },
    {
     "id": "b",
-    "text": "Occupancy of 82% is excellent, so the discounts have been a success",
+    "text": "Occupancy of 82% shows that the discounts worked, although loyalty needs some attention",
     "correct": false,
-    "why": "It ignores the target and the fall in returning guests."
+    "why": "It mentions both measures, but does not link them or say what will happen next."
    },
    {
     "id": "c",
@@ -5518,21 +5526,21 @@
   "options": [
    {
     "id": "a",
-    "text": "\"A positive figure is encouraging. Could we see the result if it takes a year to reach full capacity?\"",
+    "text": "\"A positive figure is encouraging. However, it assumes a full café from the first week, which is unlikely, so the result should be tested with a slower start before approval.\"",
     "correct": true,
-    "why": "It accepts what is positive and tests the assumption that drives the result."
+    "why": "It accepts what is positive, then states the doubt, the reason and the next step. ACCA's examiners give no marks for a list of questions."
    },
    {
     "id": "b",
-    "text": "\"Models are only guesses, so we should decide by instinct instead.\"",
+    "text": "\"Net present value ignores the timing of cash flows, so we should rely on payback instead.\"",
     "correct": false,
-    "why": "Instinct has weaker support than a tested model."
+    "why": "This is wrong. Net present value allows for timing. The doubt is about the café assumption."
    },
    {
     "id": "c",
-    "text": "\"Your model is unrealistic, and I am surprised that you sent it to the board.\"",
+    "text": "\"The café will clearly not be full in week one. It was careless of you to send the board a model like this.\"",
     "correct": false,
-    "why": "The doubt may be right, but the tone is rude and nothing useful is requested."
+    "why": "The doubt is right and the reason is there. The tone is what makes it wrong: it attacks a colleague."
    },
    {
     "id": "d",
@@ -5607,9 +5615,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Keep entering invoices by hand, because it protects jobs",
+    "text": "Automate the matching, and use the time saved to check each match by hand",
     "correct": false,
-    "why": "It leaves the need unmet and the cost high."
+    "why": "It repeats the work that the software has just done and leaves the pricing need unmet."
    },
    {
     "id": "b",
@@ -5625,9 +5633,9 @@
    },
    {
     "id": "d",
-    "text": "Dismiss the whole finance team, because software can now do everything that they did before",
+    "text": "Move all finance work, including pricing advice, to an outside provider with specialist staff",
     "correct": false,
-    "why": "Judgement, control and advice are still needed."
+    "why": "Routine work could go. Pricing needs people who know the business and work beside operations."
    }
   ]
  },
@@ -5652,9 +5660,9 @@
    },
    {
     "id": "b",
-    "text": "Congratulate the manager and ask other factories to use the same supplier",
+    "text": "Keep the supplier for a year, then compare the results of all factories",
     "correct": false,
-    "why": "The rise in returns needs to be explained first."
+    "why": "It waits for more returns before looking at the evidence that already exists."
    },
    {
     "id": "c",
@@ -5672,7 +5680,7 @@
  },
  {
   "id": "sbl-q153",
-  "card": "sbl-c39",
+  "card": "sbl-c42",
   "type": "match",
   "level": 2,
   "codes": [
@@ -5714,7 +5722,7 @@
  },
  {
   "id": "sbl-q154",
-  "card": "sbl-c39",
+  "card": "sbl-c43",
   "type": "decode",
   "level": 3,
   "codes": [
@@ -5727,9 +5735,9 @@
   "options": [
    {
     "id": "a",
-    "text": "A list of steps for the first 100 days",
+    "text": "The stages of the merger, from telling drivers the reasons to fixing the new rotas in place",
     "correct": false,
-    "why": "This is a plan. The task asks for the features that should shape a plan."
+    "why": "This is a plan for managing change. The task asks for the features that should shape a plan."
    },
    {
     "id": "b",
@@ -5745,15 +5753,15 @@
    },
    {
     "id": "d",
-    "text": "The history of the two companies since they were founded",
+    "text": "The leadership style that would suit drivers and office staff best",
     "correct": false,
-    "why": "Background. Only features that affect the change matter."
+    "why": "Style is a choice that follows from the context. It is not one of its features."
    }
   ]
  },
  {
   "id": "sbl-q155",
-  "card": "sbl-c39",
+  "card": "sbl-c43",
   "type": "order",
   "level": 2,
   "codes": [
@@ -5769,7 +5777,7 @@
    },
    {
     "id": "s2",
-    "text": "Listen to concerns and involve respected staff",
+    "text": "Listen to concerns about the evidence and involve respected staff",
     "why": "It reduces resistance before the change starts."
    },
    {
@@ -5803,9 +5811,9 @@
   "options": [
    {
     "id": "a",
-    "text": "Staff are lazy and should be told to use the software properly",
+    "text": "The launch was too fast, and a longer one would have solved the problem",
     "correct": false,
-    "why": "It blames people and ignores the missing training and the old process."
+    "why": "More time alone would not train staff or change how claims are handled."
    },
    {
     "id": "b",
@@ -5815,15 +5823,15 @@
    },
    {
     "id": "c",
-    "text": "The company should have bought the most expensive software",
+    "text": "The software does not suit insurance claims, so another product is needed",
     "correct": false,
     "why": "Nothing suggests that the software itself is at fault."
    },
    {
     "id": "d",
-    "text": "Technology never improves insurance companies",
+    "text": "Staff resist change, so managers should have enforced its use from the first day",
     "correct": false,
-    "why": "One poor project does not support this claim."
+    "why": "It blames people and ignores the missing training and the old process."
    }
   ]
  },
@@ -5833,6 +5841,7 @@
   "type": "single",
   "level": 2,
   "codes": [
+   "H6a",
    "H6b",
    "H6g"
   ],
@@ -5840,15 +5849,15 @@
   "options": [
    {
     "id": "a",
-    "text": "The cycle lane must be refused, because a project's scope can never change",
+    "text": "The scope has been agreed, so the cycle lane must be refused",
     "correct": false,
     "why": "Scope can change through an agreed process."
    },
    {
     "id": "b",
-    "text": "The festival must be moved to suit the project",
+    "text": "The lane can be paid for from the money set aside for bad weather",
     "correct": false,
-    "why": "That is not the project manager's decision, and it does not address the choice."
+    "why": "This removes the protection against a real risk without telling the council."
    },
    {
     "id": "c",
@@ -5955,21 +5964,754 @@
    },
    {
     "id": "b",
-    "text": "A review of how well the project team kept to its timetable, meetings and reports",
+    "text": "A review of how well the project team kept to its timetable, its budget and the agreed standard of building",
     "correct": false,
     "why": "It helps to run future projects, but does not show whether patients benefit."
    },
    {
     "id": "c",
-    "text": "A party to thank the builders",
+    "text": "A survey asking ward staff whether the project was well run",
     "correct": false,
-    "why": "Good for morale, but it provides no evidence."
+    "why": "Staff views are useful, but they do not measure waiting times."
    },
    {
     "id": "d",
-    "text": "A new project plan for building another ward",
+    "text": "A forecast of next winter based on the business case",
     "correct": false,
-    "why": "It assumes the answer before the evidence has been examined."
+    "why": "The business case holds the promise. It must be tested against results first."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q161",
+  "card": "sbl-c11",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B4c",
+   "B4b"
+  ],
+  "stem": "A rail group's integrated report has 180 pages. Staff turnover is on page 40, late trains on page 97 and lost profit on page 150. The report never says that one led to another. Which guiding principle would do most to show readers why profit fell?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Conciseness",
+    "correct": false,
+    "why": "The report is long, but a shorter one could still leave the three facts apart."
+   },
+   {
+    "id": "b",
+    "text": "Connectivity of information",
+    "correct": true,
+    "why": "It asks the report to show how staff, service and profit affect each other. That link explains the fall."
+   },
+   {
+    "id": "c",
+    "text": "Consistency and comparability",
+    "correct": false,
+    "why": "This helps readers to compare years or companies. It does not join the facts within one year."
+   },
+   {
+    "id": "d",
+    "text": "Reliability and completeness",
+    "correct": false,
+    "why": "All three facts are present, and nothing suggests that they are wrong. The link is what is missing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q162",
+  "card": "sbl-c39",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "H1a"
+  ],
+  "stem": "A lighting maker now sells to hospitals, hotels and schools, which need very different service. Each order passes through four departments, and nobody is responsible for a customer. Which change of structure fits this strategy best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A new layer of managers to coordinate the four departments",
+    "correct": false,
+    "why": "It adds cost and one more handover. Still nobody would own a customer."
+   },
+   {
+    "id": "b",
+    "text": "A separate company for each customer group, each with its own factory",
+    "correct": false,
+    "why": "It gives focus, but it repeats costly equipment that the groups could share."
+   },
+   {
+    "id": "c",
+    "text": "Control of all four departments for the sales director",
+    "correct": false,
+    "why": "One person decides, but the departments and handovers stay the same."
+   },
+   {
+    "id": "d",
+    "text": "A team for each customer group, using one shared factory",
+    "correct": true,
+    "why": "Each customer has an owner who knows its needs, and the costly part stays shared."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q163",
+  "card": "sbl-c39",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "H3a",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: an engineering firm plans to double its offshore wind work. Five of its 14 wind specialists left last year, and most said that they could see no career path. Which is the strongest point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Losing a third of its specialists puts the wind plan at risk, so a clear senior technical grade should come before new bids",
+    "correct": true,
+    "why": "It links talent to the strategy, sizes the problem and answers the reason that people gave."
+   },
+   {
+    "id": "b",
+    "text": "Talent management covers how an organisation attracts, develops, keeps and rewards the skilled people whom it needs",
+    "correct": false,
+    "why": "A sound definition, with no use of the case."
+   },
+   {
+    "id": "c",
+    "text": "The firm should pay all of its engineers more, because skilled people always leave for higher salaries",
+    "correct": false,
+    "why": "The leavers spoke of career paths, not pay. It is also costly to apply to everybody."
+   },
+   {
+    "id": "d",
+    "text": "Five of the 14 wind specialists left last year, although the firm plans to double its offshore wind work",
+    "correct": false,
+    "why": "Two useful facts side by side, but no reason, effect or action."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q164",
+  "card": "sbl-c39",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "H3b"
+  ],
+  "stem": "A hospital's new patient app is not being used well. Match each finding to the POPIT view that it concerns most.",
+  "targets": [
+   "Information technology",
+   "Organisation",
+   "People",
+   "Processes"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Nurses have not been shown how to answer messages",
+    "answer": "People",
+    "why": "Skills and confidence are missing."
+   },
+   {
+    "id": "i2",
+    "text": "Two departments each believe that the other is in charge of the app",
+    "answer": "Organisation",
+    "why": "Roles and responsibility are unclear."
+   },
+   {
+    "id": "i3",
+    "text": "Requests that arrive through the app are printed and typed in again",
+    "answer": "Processes",
+    "why": "The way of working has not changed."
+   },
+   {
+    "id": "i4",
+    "text": "The app cannot read the patient record system",
+    "answer": "Information technology",
+    "why": "The systems do not connect."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q165",
+  "card": "sbl-c41",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "H2a"
+  ],
+  "stem": "A money-transfer company charges 6% and pays out cash through 900 local agents. A fintech app now sends money between bank accounts in minutes for 1%. Many of the company's customers have no bank account. What is the best assessment of the threat?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Low, because the company's agents give it a network that no app could copy",
+    "correct": false,
+    "why": "Many customers do not need the network. They can leave as soon as they trust the app."
+   },
+   {
+    "id": "b",
+    "text": "High for all customers, so the company should close its agents now",
+    "correct": false,
+    "why": "Customers without bank accounts still need cash. Closing agents would give up the part that is hardest to replace."
+   },
+   {
+    "id": "c",
+    "text": "High for customers with bank accounts, lower for those who depend on cash",
+    "correct": true,
+    "why": "It judges who can switch and who cannot. The company can protect its cash service while it builds a cheaper digital one."
+   },
+   {
+    "id": "d",
+    "text": "Low for now, because new financial technology must first be approved by regulators",
+    "correct": false,
+    "why": "The app is already operating, so waiting for rules is not a defence."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q166",
+  "card": "sbl-c41",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "H2a",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a regional bank earns 30% of its profit from card fees paid by small shops. In one year, two payment apps have signed up one in eight of these shops. Which is the best-developed point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Fintech is a disruptive technology that is changing banking around the world, and all banks must respond quickly",
+    "correct": false,
+    "why": "True of any bank. It says nothing about what this one could lose."
+   },
+   {
+    "id": "b",
+    "text": "One in eight small shops have signed up with two payment apps, and card fees bring in 30% of the bank's profit",
+    "correct": false,
+    "why": "The right facts, but no meaning has been added."
+   },
+   {
+    "id": "c",
+    "text": "The bank should build its own payment app at once, so that it keeps all of the shops",
+    "correct": false,
+    "why": "An action with no reason, and a promise that the case does not support."
+   },
+   {
+    "id": "d",
+    "text": "If more shops follow, almost a third of profit is exposed, so the bank could offer a low-fee service tied to its loans",
+    "correct": true,
+    "why": "It links the trend to profit, explains the size and suggests a response that uses what a bank has and an app does not."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q167",
+  "card": "sbl-c41",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "H2b"
+  ],
+  "stem": "A furniture retailer's strategy is to sell more online and to reduce returns, which are 14% of orders. It is testing a tool that shows a sofa in a photograph of the customer's own room. Which TWO results would best show whether this innovation supports the strategy?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The return rate of customers who used the tool, compared with those who did not",
+    "correct": true,
+    "why": "It tests one aim directly, against a fair comparison."
+   },
+   {
+    "id": "b",
+    "text": "The number of people who tried the tool in its first month",
+    "correct": false,
+    "why": "Interest is not proof. People may enjoy it and buy nothing."
+   },
+   {
+    "id": "c",
+    "text": "The number of rivals that offer a similar tool",
+    "correct": false,
+    "why": "This shows what the market expects. It does not show whether the tool helps this strategy."
+   },
+   {
+    "id": "d",
+    "text": "The share of visitors who buy, with the tool and without it",
+    "correct": true,
+    "why": "It tests the other aim, which is to sell more online."
+   },
+   {
+    "id": "e",
+    "text": "The average time that visitors spend on the site",
+    "correct": false,
+    "why": "Longer visits may mean interest or difficulty. Neither aim is measured."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q168",
+  "card": "sbl-c41",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "H2a"
+  ],
+  "stem": "A travel agency keeps 3% of each booking and pays hotels in ordinary money 30 days later. It is considering whether to accept payment in a cryptocurrency and hold it until the hotels are paid. Which risk should worry it most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A fall in the currency's value before the hotels are paid",
+    "correct": true,
+    "why": "Its margin is only 3%, so a small fall within 30 days would wipe out the profit on a booking."
+   },
+   {
+    "id": "b",
+    "text": "Slower bookings, because customers will need time to learn how to pay",
+    "correct": false,
+    "why": "Customers who choose this method already know it, and others can pay as before."
+   },
+   {
+    "id": "c",
+    "text": "Loss of all other payment methods once the new one is accepted",
+    "correct": false,
+    "why": "Accepting one method does not end the others."
+   },
+   {
+    "id": "d",
+    "text": "Complaints from hotels, which would have to accept the cryptocurrency",
+    "correct": false,
+    "why": "The hotels are still paid in ordinary money."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q169",
+  "card": "sbl-c42",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "H4a"
+  ],
+  "stem": "A hotel group uses the Baldrige model to review itself. Match each finding to the area that it concerns most.",
+  "targets": [
+   "Customers",
+   "Leadership",
+   "Measurement and knowledge",
+   "Workforce"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Senior managers give staff different accounts of the group's values",
+    "answer": "Leadership",
+    "why": "Leaders set and share the purpose and values."
+   },
+   {
+    "id": "i2",
+    "text": "Nobody asks guests why they did not return",
+    "answer": "Customers",
+    "why": "The group is not listening to the people it serves."
+   },
+   {
+    "id": "i3",
+    "text": "Each hotel keeps its own records, so good ideas do not spread",
+    "answer": "Measurement and knowledge",
+    "why": "Facts and lessons are not collected or shared."
+   },
+   {
+    "id": "i4",
+    "text": "Trained staff leave because they are never asked for ideas",
+    "answer": "Workforce",
+    "why": "People are not involved or developed."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q170",
+  "card": "sbl-c42",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "H5a",
+   "H5d"
+  ],
+  "stem": "A lender takes 12 days to answer a loan request. The work itself takes three hours. The rest is waiting between four approvals, two of which have not refused anything in five years. Which redesign should it consider first?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Buy software that sends the file to each of the four approvers automatically",
+    "correct": false,
+    "why": "It would move the file faster, but it would automate two steps that add nothing."
+   },
+   {
+    "id": "b",
+    "text": "Drop the two approvals that add nothing, and run the other two at the same time",
+    "correct": true,
+    "why": "The delay is waiting, not work. This cuts the waiting and keeps the checks that matter."
+   },
+   {
+    "id": "c",
+    "text": "Recruit more staff, so that each request is worked on sooner",
+    "correct": false,
+    "why": "The three hours of work are not the cause of a 12-day wait."
+   },
+   {
+    "id": "d",
+    "text": "Pass the whole process to an outside provider, with a target of five days",
+    "correct": false,
+    "why": "Lending decisions are core to its business. The wasted steps should be removed before anyone else is asked to run them."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q171",
+  "card": "sbl-c42",
+  "type": "order",
+  "level": 2,
+  "codes": [
+   "H5e",
+   "H5a"
+  ],
+  "stem": "A builders' merchant wants a method for redesigning its order process. Put the steps into the most sensible order.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "Agree the aim and the limits of the review",
+    "why": "Without an aim, nobody can judge which process is better."
+   },
+   {
+    "id": "s2",
+    "text": "Map how orders are handled now, and measure the time and errors",
+    "why": "The team needs facts about the present process before it looks for causes."
+   },
+   {
+    "id": "s3",
+    "text": "Find the causes of delay and error",
+    "why": "Causes come from the evidence, not from opinion."
+   },
+   {
+    "id": "s4",
+    "text": "Compare possible designs, and choose one",
+    "why": "Options should answer the causes that were found."
+   },
+   {
+    "id": "s5",
+    "text": "Test the chosen design at one branch",
+    "why": "A small test shows problems while they are cheap to fix."
+   },
+   {
+    "id": "s6",
+    "text": "Extend it to all branches, and keep measuring",
+    "why": "Continued measurement shows whether the gain lasts."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q172",
+  "card": "sbl-c43",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "H5g"
+  ],
+  "stem": "A cosmetics maker must move production to a new site. Match each fact to the contextual feature of change that it describes.",
+  "targets": [
+   "Capability",
+   "Capacity",
+   "Preservation",
+   "Readiness",
+   "Time"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "The lease on the old site ends in five months",
+    "answer": "Time",
+    "why": "It limits how gradually the change can be made."
+   },
+   {
+    "id": "i2",
+    "text": "The hand-blending skills of 12 staff must not be lost",
+    "answer": "Preservation",
+    "why": "Some of the organisation has to survive the change."
+   },
+   {
+    "id": "i3",
+    "text": "Staff saw the last move fail, and expect the same again",
+    "answer": "Readiness",
+    "why": "People are not yet prepared to support it, so the reasons and the lessons must be explained first."
+   },
+   {
+    "id": "i4",
+    "text": "No manager there has ever led a move",
+    "answer": "Capability",
+    "why": "Skills in managing change are missing, so help or training is needed."
+   },
+   {
+    "id": "i5",
+    "text": "There is no spare cash, and everybody is already working overtime",
+    "answer": "Capacity",
+    "why": "Money, people and time are short, so other work may have to stop."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q173",
+  "card": "sbl-c43",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "H5b",
+   "H5g"
+  ],
+  "stem": "A printed newspaper has cash for ten months. It must become a digital subscription business, but most staff think of themselves as printers. Which description of the change, and of what follows from it, is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Limited and gradual: cut print costs a little each year and protect the culture",
+    "correct": false,
+    "why": "It keeps a model that runs out of cash in ten months."
+   },
+   {
+    "id": "b",
+    "text": "Fundamental and gradual: let teams find new ways of working over three years",
+    "correct": false,
+    "why": "The depth is right, and so is involving people. The time is not available."
+   },
+   {
+    "id": "c",
+    "text": "Fundamental and fast: direct it closely, and be open about why the old model cannot last",
+    "correct": true,
+    "why": "Beliefs as well as systems must change, and ten months leaves little time for consultation. Openness helps people to accept it."
+   },
+   {
+    "id": "d",
+    "text": "Limited and fast: buy a digital system this month and leave roles as they are",
+    "correct": false,
+    "why": "It is quick, but it changes the tool and not the work or the beliefs."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q174",
+  "card": "sbl-c44",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "F3a",
+   "F3b"
+  ],
+  "stem": "A listed retailer found serious weaknesses in its stock controls this year and has corrected most of them. What should its report on internal control tell shareholders?",
+  "options": [
+   {
+    "id": "a",
+    "text": "That the board is satisfied with internal control, because the main weaknesses have now been corrected",
+    "correct": false,
+    "why": "It is reassuring but leaves out what happened. Shareholders could later feel misled."
+   },
+   {
+    "id": "b",
+    "text": "What the main weaknesses were, what has been done, and what is still open",
+    "correct": true,
+    "why": "It is honest and useful. Shareholders can judge the board's response and the risk that remains."
+   },
+   {
+    "id": "c",
+    "text": "Each control test that internal audit carried out, with the names of the managers involved",
+    "correct": false,
+    "why": "Too much detail for this reader, and it blames individuals."
+   },
+   {
+    "id": "d",
+    "text": "Nothing until next year, when all of the corrections have been completed",
+    "correct": false,
+    "why": "Silence delays information that shareholders need in order to judge how risk is managed."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q175",
+  "card": "sbl-c44",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "F3c"
+  ],
+  "stem": "A dairy publishes its water use for each litre of milk. Site managers email their own figures, and a clerk types them into the report. Managers' bonuses depend on the result. Which control would do most to make the published figure reliable?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A second clerk who checks that the emails were typed correctly",
+    "correct": false,
+    "why": "It finds typing errors. It does not test whether managers sent true figures."
+   },
+   {
+    "id": "b",
+    "text": "A statement signed by each site manager that the figures are fair",
+    "correct": false,
+    "why": "Managers gain from a low figure, so their own word is weak evidence."
+   },
+   {
+    "id": "c",
+    "text": "A clear explanation in the report of how the figure is calculated",
+    "correct": false,
+    "why": "Useful to readers, but a clear method applied to wrong data still gives a wrong result."
+   },
+   {
+    "id": "d",
+    "text": "Automatic meter readings, with surprise checks by internal audit",
+    "correct": true,
+    "why": "It takes the figure from its source, away from those who gain, and has somebody independent test it."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q176",
+  "card": "sbl-c44",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "F3b"
+  ],
+  "stem": "A shipping company is preparing its first report on internal control for shareholders. Which TWO items belong in it?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The passwords policy, with the settings used on each system",
+    "correct": false,
+    "why": "Too technical for this reader, and it could help an attacker."
+   },
+   {
+    "id": "b",
+    "text": "How the board reviews the main risks and controls during the year",
+    "correct": true,
+    "why": "Shareholders want to know that oversight is real and regular."
+   },
+   {
+    "id": "c",
+    "text": "The bonus that each member of the audit team received",
+    "correct": false,
+    "why": "Pay for these staff does not show how risks are controlled."
+   },
+   {
+    "id": "d",
+    "text": "A promise that no fraud will take place next year",
+    "correct": false,
+    "why": "Controls reduce risk. They cannot support a promise like this."
+   },
+   {
+    "id": "e",
+    "text": "The work of internal audit, including its reviews of environmental data",
+    "correct": true,
+    "why": "It shows where independent assurance comes from, and it covers more than financial records."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q177",
+  "card": "sbl-c35",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "F2a"
+  ],
+  "stem": "A family bakery has grown from three shops to 45 in four years. Managers in the shops buy locally, three stock frauds were found last year, and the external audit covers only the financial statements. Its board asks if it needs internal audit. Which answer is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "No, because the external auditors already test the company's controls each year",
+    "correct": false,
+    "why": "They test what they need for an opinion on the financial statements. Buying and stock in 45 shops get little attention."
+   },
+   {
+    "id": "b",
+    "text": "Yes, because every company with more than 40 shops is required to have one",
+    "correct": false,
+    "why": "Rules differ, and there is no such general limit. The reason should come from the risks."
+   },
+   {
+    "id": "c",
+    "text": "Yes: size, spread and recent frauds have outgrown informal checks",
+    "correct": true,
+    "why": "These are the signs of need. A small team, or an outside firm, could visit shops in order of risk."
+   },
+   {
+    "id": "d",
+    "text": "Not yet: shop managers should first review their own controls for a year",
+    "correct": false,
+    "why": "Self-review helps, but the people who buy and hold stock would be checking themselves."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q178",
+  "card": "sbl-c37",
+  "type": "number",
+  "level": 1,
+  "codes": [
+   "G2a"
+  ],
+  "answer": 720,
+  "tolerance": 0,
+  "unit": "$000",
+  "explanation": "$640,000 + $90,000 + $30,000 − $40,000 = $720,000. The ovens are only part of the need. If the company raised $640,000, it could open the site and then run short of cash to buy flour and pay staff. A sensible plan also adds an allowance for delay.",
+  "stem": "A bakery chain plans a new site. It needs ovens costing $640,000, working capital of $90,000 and staff training of $30,000. It will sell old ovens for $40,000. How much finance does the plan need in total, in $000?",
+  "commonErrors": [
+   {
+    "value": 640,
+    "why": "This is the ovens alone. Stock, customers' credit and training must be financed too."
+   },
+   {
+    "value": 760,
+    "why": "This leaves out the $40,000 from the sale of the old ovens."
+   },
+   {
+    "value": 730,
+    "why": "This leaves out training and the sale of the old ovens."
+   },
+   {
+    "value": 720000,
+    "why": "Right amount, but the answer is asked for in $000."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q179",
+  "card": "sbl-c37",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "G2c",
+   "G2d"
+  ],
+  "stem": "An exhibit gives a project's cost and its yearly cash flows for six years. It gives no cost of capital. A candidate wants to use a net present value in the answer. What is the best approach?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Comment on the size, timing and certainty of the cash flows, and say that a discount rate is needed",
+    "correct": true,
+    "why": "It uses the evidence that exists and is open about what is missing. Marks come from the comment, not from an invented rate."
+   },
+   {
+    "id": "b",
+    "text": "Discount at 10%, because it is a common rate, and present the result as the project's value",
+    "correct": false,
+    "why": "The rate is a guess, so the result has no support. Another guess could reverse the decision."
+   },
+   {
+    "id": "c",
+    "text": "Add up the six cash flows, take away the cost, and call the result the net present value",
+    "correct": false,
+    "why": "That total ignores timing, so it is not a net present value."
+   },
+   {
+    "id": "d",
+    "text": "Leave the figures out, and discuss only how well the project fits the strategy",
+    "correct": false,
+    "why": "Strategic fit matters, but the cash flows are evidence that the board will want explained."
    }
   ]
  }

@@ -9,29 +9,124 @@
  "point": {
   "intro": "A ferry operator plans to close its ticket offices.",
   "rows": [
-   { "marks": "0", "text": "The ferry company will close its ticket offices in March.", "why": "Copied from the case." },
-   { "marks": "1", "text": "Closure may exclude older islanders, who are a quarter of residents and often have poor mobile coverage.", "why": "Relevant and applied." },
-   { "marks": "2", "text": "Closure may exclude older islanders, who are a quarter of residents. The council subsidy depends on access for residents, so complaints could threaten income far larger than the saving.", "why": "Adds the consequence for this organisation." }
+   {
+    "marks": "0",
+    "text": "The ferry company will close its ticket offices in March.",
+    "why": "Copied from the case."
+   },
+   {
+    "marks": "1",
+    "text": "Closure may exclude older islanders, who are a quarter of residents and often have poor mobile coverage.",
+    "why": "Relevant and applied."
+   },
+   {
+    "marks": "2",
+    "text": "Closure may exclude older islanders, who are a quarter of residents. The council subsidy depends on access for residents, so complaints could threaten income far larger than the saving.",
+    "why": "Adds the consequence for this organisation."
+   }
   ]
  },
  "verbs": [
-  { "verb": "Evaluate", "do": "Weigh both sides with evidence, then reach a judgement.", "trap": "Two lists and no weighing." },
-  { "verb": "Discuss", "do": "Consider arguments for and against, using the case.", "trap": "Criticism only." },
-  { "verb": "Recommend", "do": "Give specific actions that the reader can take, with reasons.", "trap": "\"Improve training.\"" },
-  { "verb": "Assess", "do": "Judge value, importance or likelihood in this context.", "trap": "Describing without judging." },
-  { "verb": "Analyse", "do": "Break it down, link causes and show what follows.", "trap": "Repeating the figures." },
-  { "verb": "Explain", "do": "Make a reason or mechanism clear.", "trap": "Naming without explaining." },
-  { "verb": "Advise", "do": "Give reasoned guidance for this reader's decision.", "trap": "A textbook answer." }
+  {
+   "verb": "Evaluate",
+   "do": "Weigh both sides with evidence, then reach a judgement.",
+   "trap": "Two lists and no weighing."
+  },
+  {
+   "verb": "Discuss",
+   "do": "Consider arguments for and against, using the case.",
+   "trap": "Criticism only."
+  },
+  {
+   "verb": "Recommend",
+   "do": "Give specific actions that the reader can take, with reasons.",
+   "trap": "\"Improve training.\""
+  },
+  {
+   "verb": "Assess",
+   "do": "Judge value, importance or likelihood in this context.",
+   "trap": "Describing without judging."
+  },
+  {
+   "verb": "Analyse",
+   "do": "Break it down, link causes and show what follows.",
+   "trap": "Repeating the figures."
+  },
+  {
+   "verb": "Explain",
+   "do": "Make a reason or mechanism clear.",
+   "trap": "Naming without explaining."
+  },
+  {
+   "verb": "Advise",
+   "do": "Give reasoned guidance for this reader's decision.",
+   "trap": "A textbook answer."
+  }
  ],
  "skills": [
-  { "skill": "communication", "codes": ["I1a","I1b","I1c"], "means": "Say it clearly and persuasively, in a form that suits the reader.", "weak": "Notes that repeat the slide in full sentences.", "strong": "\"You fear slower decisions. Only leases above $200,000 would come to the board, which was four last year.\"" },
-  { "skill": "commercial", "codes": ["I2a","I2b","I2c"], "means": "Offer realistic solutions that fit the organisation's money, people and timing.", "weak": "\"Buy a new system for all sites at once.\"", "strong": "\"Cash is short, so scan blazers first. They cost the most and are lost most often.\"" },
-  { "skill": "analysis", "codes": ["I3a","I3b","I3c"], "means": "Investigate the information, connect it and explain what it shows.", "weak": "\"Revenue rose 15% and costs rose 20%.\"", "strong": "\"Costs outgrew revenue because discounts brought in one-off guests, so margin will fall again unless they return.\"" },
-  { "skill": "scepticism", "codes": ["I4a","I4b","I4c"], "means": "Probe claims and challenge them courteously, with evidence.", "weak": "\"Have you considered whether this is right?\"", "strong": "\"The 96% figure is encouraging. It comes from patients under 60, though, and ours average 71, so it may not hold.\"" },
-  { "skill": "evaluation", "codes": ["I5a","I5b","I5c"], "means": "Weigh costs, benefits and risks fairly, then commit to a judgement.", "weak": "\"There are pros and cons to both options.\"", "strong": "\"The loan is faster, but it breaks a loan condition. Speed cannot make up for that.\"" }
+  {
+   "skill": "communication",
+   "codes": [
+    "I1a",
+    "I1b",
+    "I1c"
+   ],
+   "means": "Say it clearly and persuasively, in a form that suits the reader.",
+   "weak": "Notes that repeat the slide in full sentences.",
+   "strong": "\"You fear slower decisions. Only leases above $200,000 would come to the board, which was four last year.\""
+  },
+  {
+   "skill": "commercial",
+   "codes": [
+    "I2a",
+    "I2b",
+    "I2c"
+   ],
+   "means": "Offer realistic solutions that fit the organisation's money, people and timing.",
+   "weak": "\"Buy a new system for all sites at once.\"",
+   "strong": "\"Cash is short, so scan blazers first. They cost the most and are lost most often.\""
+  },
+  {
+   "skill": "analysis",
+   "codes": [
+    "I3a",
+    "I3b",
+    "I3c"
+   ],
+   "means": "Investigate the information, connect it and explain what it shows.",
+   "weak": "\"Revenue rose 15% and costs rose 20%.\"",
+   "strong": "\"Costs outgrew revenue because discounts brought in one-off guests, so margin will fall again unless they return.\""
+  },
+  {
+   "skill": "scepticism",
+   "codes": [
+    "I4a",
+    "I4b",
+    "I4c"
+   ],
+   "means": "Probe claims and challenge them courteously, with evidence. Make statements, not questions: examiners give no marks for a list of questions.",
+   "weak": "\"Have you considered whether this is right? Is the sample large enough?\"",
+   "strong": "\"The 96% figure is encouraging. It comes from patients under 60, though, and ours average 71, so it may not hold.\""
+  },
+  {
+   "skill": "evaluation",
+   "codes": [
+    "I5a",
+    "I5b",
+    "I5c"
+   ],
+   "means": "Weigh costs, benefits and risks fairly, then commit to a judgement.",
+   "weak": "\"There are pros and cons to both options.\"",
+   "strong": "\"The loan is faster, but it breaks a loan condition. Speed cannot make up for that.\""
+  }
  ],
  "digital": {
-  "codes": ["J1","J2","J3","J4"],
+  "codes": [
+   "J1",
+   "J2",
+   "J3",
+   "J4"
+  ],
   "items": [
    "Exhibits stay on screen. Move between them and your answer; do not copy them out.",
    "Use headings, short paragraphs and simple tables so that a marker can find each point.",
@@ -47,9 +142,21 @@
   "A clean copy is on screen in the exam. You cannot take in your own notes."
  ],
  "emailFrame": [
-  { "step": "Claim", "text": "State fairly what was said." },
-  { "step": "Doubt", "text": "Say what is uncertain about it." },
-  { "step": "Evidence", "text": "Point to the fact or gap in the case." },
-  { "step": "Consequence", "text": "Explain why it matters to the decision." }
+  {
+   "step": "Claim",
+   "text": "State fairly what was said."
+  },
+  {
+   "step": "Doubt",
+   "text": "State what is uncertain about it. Write a statement, not a question."
+  },
+  {
+   "step": "Evidence",
+   "text": "Point to the fact or gap in the case."
+  },
+  {
+   "step": "Consequence",
+   "text": "Explain why it matters to the decision."
+  }
  ]
 }

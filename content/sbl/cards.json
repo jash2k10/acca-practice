@@ -73,7 +73,7 @@
   "idea": "An ethical threat is a pressure that could bend someone's judgement. The five usual types are self-interest (you gain), self-review (you check your own work), advocacy (you promote someone's position), familiarity (you are too close) and intimidation (you are pressured). A safeguard removes the threat or reduces it to an acceptable level.",
   "why": "Spotting the awkward fact is only the start. Marks follow from naming the threat, explaining what could go wrong, and suggesting a safeguard that fits its size.",
   "example": "A procurement manager's brother owns a firm bidding for a cleaning contract. This is a self-interest and familiarity threat: the best bid may lose, and other suppliers may stop bidding. The manager should declare the interest and take no part in scoring. A colleague outside her team should make the award.",
-  "trap": "\"Her brother owns the bidder\" is a fact, not an analysis. Equally, jumping to dismissal is rarely proportionate when nothing improper has been shown."
+  "trap": "\"Her brother owns the bidder\" is a fact, not an analysis. For an internal auditor, low standing with managers is a threat as well. Equally, jumping to dismissal is rarely proportionate when nothing improper has been shown."
  },
  {
   "id": "sbl-c06",
@@ -165,10 +165,10 @@
   "priority": "high",
   "label": "both",
   "labelNote": "Integrated reporting carries into S2, but the six capitals are not named in its study guide.",
-  "idea": "An integrated report explains how an organisation creates value over time. It looks at six capitals: financial, manufactured, intellectual, human, social and relationship, and natural. Outside assurance on the report can make readers more confident that it is relevant and reliable.",
-  "why": "Requirements usually ask how the approach would help this organisation or its stakeholders. Show what a capital reveals that the financial statements hide.",
-  "example": "A bus company reports record profit. Its integrated report also shows driver turnover rising from 11% to 24% (human capital) and an ageing fleet (manufactured capital). Investors can now see that today's profit may be borrowed from tomorrow's service.",
-  "trap": "Manufactured capital, such as buildings, vehicles and equipment, is the one learners most often forget. Also, if you are asked to explain the value of integrated reporting, do not write the report itself."
+  "idea": "An integrated report explains how an organisation creates value over time. It uses six capitals: financial, manufactured, intellectual, human, social and relationship, and natural. Seven **guiding principles** shape it: strategic focus and future orientation; connectivity of information; stakeholder relationships; materiality; conciseness; reliability and completeness; consistency and comparability. Eight **content elements** go in it: organisation and external environment; governance; business model; risks and opportunities; strategy and resource allocation; performance; outlook; basis of preparation and presentation. Outside assurance can make the report more believable.",
+  "why": "Requirements usually ask how the approach would help this organisation or its stakeholders. Show what a capital or a principle reveals that the financial statements hide.",
+  "example": "A bus company reports record profit. Its integrated report also shows driver turnover rising from 11% to 24% (human capital) and an ageing fleet (manufactured capital). Connecting these to profit warns investors that today's result may be borrowed from tomorrow's service. That is connectivity at work.",
+  "trap": "Learners most often forget manufactured capital, such as buildings and vehicles. Do not recite the lists: choose the one or two items that matter in the case. If you are asked to explain the value of integrated reporting, do not write the report itself."
  },
  {
   "id": "sbl-c12",
@@ -180,7 +180,7 @@
   "priority": "low",
   "label": "current",
   "labelNote": "EMAS and ISO 14000 are not named in the redesigned S2 study guide.",
-  "idea": "An environmental management system is the internal machinery for controlling environmental impact: set a policy, identify impacts, set targets, act, check and improve. ISO 14000 is a family of international standards for this. EMAS is a European Union scheme that goes further in one respect: organisations publish an environmental statement that is independently verified.",
+  "idea": "An environmental management system is the internal machinery for controlling environmental impact: set a policy, identify the impacts that it must address, set targets, act, check and improve. ISO 14000 is a family of international standards for this. EMAS is a European Union scheme that goes further in one respect: organisations publish an environmental statement that is independently verified.",
   "why": "This is a lighter topic. You need to describe what such a system does and say what an organisation would gain from having one.",
   "example": "A paint manufacturer has a pledge to cut waste but no data by production line. A management system would make it record waste at each line, give a manager responsibility, and check progress. That turns a promise into something it can control and show to customers.",
   "trap": "A management system is not an external report, and a certificate does not prove that emissions are low. It shows that impacts are being managed in an organised way."
@@ -310,7 +310,7 @@
   "idea": "Porter's five forces explain how much profit an industry lets its members keep: rivalry, new entrants, substitutes, and the bargaining power of buyers and of suppliers. Segmentation splits a market into groups with different needs, so that an organisation can choose which to serve.",
   "why": "Say how strong a force is, why, and what it does to prices, costs or profit. Then suggest a response.",
   "example": "A commercial laundry earns 45% of its revenue from one hotel group whose contract ends this year. Rival laundries offer a similar service, so buyer power is strong and a price cut is likely. Growing the care-home segment, where hygiene records matter more than price, would reduce that dependence.",
-  "trap": "Naming the force is not enough, and \"high competition\" explains nothing. Remember that a substitute meets the same need in a different way. A rival laundry is a competitor; the hotel buying its own washing machines is a substitute."
+  "trap": "Naming the force is not enough, and \"high competition\" explains nothing. Remember that a substitute meets the same need in a different way. A rival laundry is a competitor; easy-care linen that needs no commercial laundry is a substitute. A hotel that could wash its own linen has more buyer power."
  },
  {
   "id": "sbl-c21",
@@ -353,10 +353,10 @@
   ],
   "priority": "high",
   "label": "both",
-  "labelNote": "The study guide also names a public sector portfolio matrix. We could not verify its exact axes and labels, so this card teaches the reasoning without them.",
-  "idea": "The BCG matrix sorts products by market growth and relative market share. Relative share is your share divided by your largest rival's share. Stars have high share in fast growth; cash cows have high share in slow growth; question marks have low share in fast growth; dogs are low on both. For public services, market share means little. Ask instead how much a service is needed and supported, and how well the body can deliver it.",
+  "labelNote": "We checked the four public sector labels against two ACCA tuition sources, but we found no ACCA page that sets out the axes. Confirm the axis wording in your textbook.",
+  "idea": "The BCG matrix sorts products by market growth and relative market share. Relative share is your share divided by your largest rival's share. Stars have high share in fast growth; cash cows have high share in slow growth; question marks have low share in fast growth; dogs are low on both. For public services, market share means little. The **public sector matrix** compares public need, support and funding with the body's ability to serve effectively. High on both is a public sector star. High need but low ability is a political hot box. Low need but high ability is a golden fleece. Low on both is a back drawer issue.",
   "why": "The matrix helps allocate money and attention across a portfolio. Your comments on what to do next carry the marks.",
-  "example": "A pet-food company has 18% of the cat-treat market; its largest rival has 12%. Relative share is 1.5, so it leads. The market grows at 2%. This looks like a cash cow: protect it, spend carefully, and use the cash for newer lines.",
+  "example": "A pet-food company has 18% of the cat-treat market; its largest rival has 12%. Relative share is 1.5, so it leads. The market grows at 2%. This looks like a cash cow: protect it, spend carefully, and use the cash for newer lines. In a council, home care that is badly needed but short of staff is a political hot box: build the ability or find a partner.",
   "trap": "Do not use absolute share: 18% sounds small, yet here it is the leader. Do not sell every dog automatically. It may complete a range or support other sales."
  },
  {
@@ -370,7 +370,7 @@
   ],
   "priority": "high",
   "label": "both",
-  "idea": "Ansoff's matrix gives four directions: sell more of the same to existing markets (penetration), take existing products to new markets, develop new products for existing customers, or do both at once (diversification). Risk usually rises as you move away from what you know. Advantage can be sustained through the marketing mix, pricing, real differences, and lock-in that makes switching costly.",
+  "idea": "Ansoff's matrix gives four directions: sell more of the same to existing markets (penetration), take existing products to new markets, develop new products for existing customers, or do both at once (diversification). Risk usually rises as you move away from what you know. Advantage can be sustained through the marketing mix (product, price, place, promotion, people, process, physical evidence), pricing, real differences, and lock-in that makes switching costly.",
   "why": "You are asked which direction suits this organisation and what could go wrong, not which box it sits in.",
   "example": "A bicycle repair chain considers selling electric cargo bikes to its existing business customers. This is product development. It already has their trust and workshops, but battery repair needs new skills and stock ties up cash. A two-city pilot with a manufacturer's training would limit the risk.",
   "trap": "Naming the box and stopping earns very little. Watch the word \"new\": new to the organisation is what matters, even if rivals already sell the product or serve the market."
@@ -454,7 +454,7 @@
   ],
   "priority": "medium",
   "label": "both",
-  "idea": "Assurance comes from several layers. As ACCA teaches it, the first line is operational staff, who work with controls every day. The second is management and specialist oversight, such as compliance teams. The third is internal audit, which gives independent assurance inside the organisation. The fourth is external audit. An assurance map sets key risks against these lines to show gaps and wasteful overlaps.",
+  "idea": "Assurance comes from several layers. As ACCA teaches it, the first line is operational staff and their day-to-day supervisors. The second is oversight by people separate from daily operations, such as risk and compliance teams. The third is internal audit, which gives independent assurance inside the organisation. The fourth is external audit. An assurance map sets key risks against these lines to show gaps and wasteful overlaps.",
   "why": "You need to place roles correctly and spot risks that everyone assumes somebody else is checking.",
   "example": "A food wholesaler maps the risk of incorrect allergy labels. Packers check labels, but no manager reviews results, and internal audit has not looked for three years. External audit focuses on the financial statements. The map shows one thin line guarding a risk that could kill someone.",
   "trap": "Internal audit is the third line, not the second. If it designs or runs controls, it can no longer check them independently. Many sources outside ACCA describe three lines; for this exam, use four."
@@ -549,23 +549,37 @@
  {
   "id": "sbl-c35",
   "area": "F",
-  "title": "Internal audit, independence and control reporting",
+  "title": "Internal audit and its independence",
   "codes": [
    "F2a",
    "F2b",
    "F2c",
-   "F2d",
+   "F2d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "Internal audit independence is not named in the redesigned S2 study guide.",
+  "idea": "Internal audit gives independent assurance on controls, risk and value for money. The need for it grows with size, spread, complexity, past failures and regulation. It should report to the audit committee, not to the managers it reviews. The committee should approve its plan and follow up its findings. External audit has another purpose: an opinion on the financial statements.",
+  "why": "You may assess the need for internal audit, threats to its independence, or how managers should respond to its recommendations.",
+  "example": "A logistics group's head of internal audit reports to the finance director and spent last year designing the new payroll system. Auditing payroll now would be a self-review threat. An outside firm could review it this year, and the head should report to the audit committee.",
+  "trap": "Do not mix up internal and external audit. Managers who refuse to co-operate weaken its authority, which is also a threat. Avoid extreme remedies, such as replacing the whole team. Managers may decide not to act on a recommendation, but they should give a reason and own the risk."
+ },
+ {
+  "id": "sbl-c44",
+  "area": "F",
+  "title": "Reporting on internal control",
+  "codes": [
    "F3a",
    "F3b",
    "F3c"
   ],
-  "priority": "high",
-  "label": "both",
-  "labelNote": "Internal audit independence and control reports to shareholders are not named in the redesigned S2 study guide.",
-  "idea": "Internal audit gives independent assurance on controls, risk and value for money. It should report to the audit committee, not to the managers it reviews. External audit gives an opinion on the financial statements. Reporting on internal control tells shareholders how risks are managed and supports reliable financial and sustainability information.",
-  "why": "You may assess the need for internal audit, threats to its independence, or how managers should respond to its recommendations.",
-  "example": "A logistics group's head of internal audit reports to the finance director and spent last year designing the new payroll system. Auditing payroll now would be a self-review threat. An outside firm could review it this year, and the head should report to the audit committee.",
-  "trap": "Do not mix up internal and external audit. Avoid extreme remedies, such as replacing the whole team. Managers may decide not to act on a recommendation, but they should give a reason and own the risk."
+  "priority": "medium",
+  "label": "current",
+  "labelNote": "Control reports to shareholders are not named in the redesigned S2 study guide.",
+  "idea": "Shareholders do not see inside the organisation, so the board reports to them on internal control. A useful report says that the board is responsible, how it reviews risks and controls, what internal audit covers (including environmental and sustainability audits), which serious weaknesses were found, and what is being done. Good controls also stand behind the figures themselves, both financial and sustainability ones.",
+  "why": "You may be asked to justify the report to a doubtful director, suggest what goes in it, or explain why control over data matters.",
+  "example": "A fishing company says that 95% of its catch comes from protected stocks. The figure is typed in from captains' emails, and nobody checks it. If it proved wrong, supermarkets could end their contracts. Electronic catch records, tested by internal audit, would support the claim. The board's report can then explain that check, which gives investors a reason to trust the number.",
+  "trap": "If you are asked why a report is needed, do not write the report. Do not promise that controls prevent every loss: they give reasonable assurance, not certainty. Leaving out a weakness that has been fixed can damage trust more than the weakness did."
  },
  {
   "id": "sbl-c36",
@@ -596,10 +610,10 @@
   "priority": "high",
   "label": "both",
   "labelNote": "Determining overall investment needs (G2a) is not named in the redesigned S2 study guide.",
-  "idea": "Match finance to need. Debt is usually cheaper but must be serviced and raises gearing. A rights issue offers new shares to existing shareholders and lowers gearing. Sale and leaseback releases cash from an asset, but adds lease payments and gives up ownership. Investment appraisal compares cash flows over time, and its assumptions deserve a challenge.",
+  "idea": "First work out the whole need: the asset, working capital, training and an allowance for delay. Then match finance to it. Debt is usually cheaper but must be serviced and raises gearing. A rights issue offers new shares to existing shareholders and lowers gearing. Sale and leaseback releases cash from an asset, but adds lease payments and gives up ownership. Investment appraisal compares cash flows over time, and its assumptions deserve a challenge.",
   "why": "You usually have to recommend a source or an investment, using both numbers and strategy.",
   "example": "A brewery has debt of $30m and equity of $50m. Gearing is 30 ÷ 80 = 37.5%. Raising $20m of debt takes it to 50 ÷ 100 = 50%. A $20m rights issue gives 30 ÷ 100 = 30%. If a loan condition caps gearing at 45%, new debt alone will not work.",
-  "trap": "Do not say a rights issue leaves gearing unchanged. Remember the tax and reporting effects of a choice, and check what the model leaves out."
+  "trap": "Do not say a rights issue leaves gearing unchanged. Remember the tax and reporting effects of a choice, and check what the model leaves out. If the case gives no cost of capital, do not invent one to calculate a net present value. Comment on the cash flows instead."
  },
  {
   "id": "sbl-c38",
@@ -622,28 +636,67 @@
  {
   "id": "sbl-c39",
   "area": "H",
-  "title": "Organising people, processes and change",
+  "title": "Structure, talent and POPIT",
   "codes": [
    "H1a",
-   "H2a",
-   "H2b",
    "H3a",
-   "H3b",
+   "H3b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Structure decides who works together, who decides and who is responsible. A functional structure groups people by skill. A divisional one groups them by product, customer or region. A matrix or project team mixes both. Talent management plans how to attract, develop and keep the people whom the strategy needs. **POPIT** looks for improvement from four views at once: people, organisation, processes and information technology.",
+  "why": "A strategy often fails because the organisation behind it did not change. Link the structure or the skills gap to what the strategy now demands, then recommend a practical step.",
+  "example": "A coach company wins contracts to run school transport in four towns. Its planners, drivers and sales staff sit in separate departments, so parents' problems pass from desk to desk. One manager for each town would own the whole service (organisation). Planners would need training to deal with schools (people), and complaints would need one shared list (process and technology).",
+  "trap": "No structure is best everywhere: each one solves a problem and creates another, such as repeated costs. Do not blame new software before you have looked at the other three views. Paying everybody more is rarely a talent plan."
+ },
+ {
+  "id": "sbl-c41",
+  "area": "H",
+  "title": "Disruptive technology and innovation",
+  "codes": [
+   "H2a",
+   "H2b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "A disruptive technology changes how a need is met, so that strong firms can lose their advantage quickly. **Fintech** is the usual example: payment apps, online lenders and cryptocurrencies do work that once needed a bank. Newcomers often start with customers whom others serve badly, then improve. Innovation also happens inside an organisation, through new products, services and processes. It is worth doing when it supports the strategy.",
+  "why": "Do not only describe the technology. Judge who could switch, how soon, and how much income is exposed. Then suggest how this organisation can defend itself, join in or lead.",
+  "example": "A small lender takes a week to approve loans to market traders. A fintech rival approves in ten minutes, using card sales data. Traders who need cash quickly will leave first, and they pay the highest rates, so profit falls faster than customer numbers. The lender knows its traders personally. It could buy in the rival's type of software for small loans, and keep its people for larger ones where advice matters.",
+  "trap": "Avoid two extremes: \"it will never affect us\" and \"we must copy it now\". Check that a new idea moves one of the organisation's aims. Downloads and publicity are not proof. With cryptocurrencies, think about sudden changes in value, regulation, security and who will accept them."
+ },
+ {
+  "id": "sbl-c42",
+  "area": "H",
+  "title": "Excellence and process redesign",
+  "codes": [
    "H4a",
    "H5a",
-   "H5b",
    "H5c",
    "H5d",
-   "H5e",
+   "H5e"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "The **Baldrige** model reviews the whole organisation in seven areas: leadership, strategy, customers, measurement and knowledge, workforce, operations, and results. **Harmon's matrix** compares a process's strategic importance with its complexity. Important and complex: improve it with your own skilled people. Important but simple: automate. Not important but complex: buy it from a specialist. Neither: do it at the lowest cost, or stop. A redesign follows a clear method: set the aim, map and measure, find causes, compare designs, test, then extend.",
+  "why": "You need to show which process matters most to the strategy, what is wrong with it, and which redesign fixes the cause.",
+  "example": "A passport office takes 20 days. Mapping shows that four days are work and 16 are waiting for a second check of every form. Options are to remove the check, to check only high-risk forms, or to automate it. Checking by risk keeps security and removes most of the waiting. The office tests it in one region for a month before it extends the change.",
+  "trap": "Do not automate a bad process: you only get the wrong result faster. Do not outsource work that is at the heart of the strategy. Good scores in six Baldrige areas do not excuse poor results in the seventh."
+ },
+ {
+  "id": "sbl-c43",
+  "area": "H",
+  "title": "Managing strategic change",
+  "codes": [
+   "H5b",
    "H5f",
    "H5g"
   ],
   "priority": "high",
   "label": "both",
-  "idea": "This topic has four strands. Structure and talent: does the organisation have the right shape, people and skills? POPIT checks people, organisation, processes and information technology together. Innovation: could new technology disrupt the business? Excellence and process: Baldrige reviews performance across the whole organisation, and Harmon's matrix compares a process's strategic importance with its complexity to help decide whether to improve, automate or outsource it. Managing change: Lewin's stages are unfreeze, change and refreeze. Balogun and Hope Hailey add context: time, scope, preservation, diversity, capability, capacity, readiness and power.",
-  "why": "Requirements are precise. Some ask about the context for change, others how to manage it.",
-  "example": "A council merges two call centres. Time is short, readiness is low, and one team's local knowledge must be preserved. So it explains the reasons first, keeps local specialists, moves in two phases, and then updates targets so that old habits do not return.",
-  "trap": "Lewin headings without actions earn little. Describing the change is not the same as describing its context."
+  "idea": "Change can be limited or fundamental, and gradual or fast. **Lewin** gives three stages: unfreeze, change, refreeze. **Balogun and Hope Hailey** list eight features of the context that shape the plan:\n- **Time:** how fast must it happen?\n- **Scope:** how deep is the change?\n- **Preservation:** what must be kept?\n- **Diversity:** how different are the groups of staff?\n- **Capability:** do people have the skills to change?\n- **Capacity:** is there money, time and staff?\n- **Readiness:** do people accept the need?\n- **Power:** who can push it or block it?",
+  "why": "Requirements are precise. Some ask about the context for change, others how to manage it. For each feature, say what it means for the plan.",
+  "example": "A council merges two call centres in three months. Time is short, so leaders set the date themselves. Readiness is low, so they explain the reasons first. One team's local knowledge must be preserved, so its specialists stay together. Capacity is thin, so the move has two phases. Targets are then updated, so that old habits do not return.",
+  "trap": "Lewin's headings without actions earn little. Describing the change is not the same as describing its context. Do not cover all eight features if four matter in the case."
  },
  {
   "id": "sbl-c40",

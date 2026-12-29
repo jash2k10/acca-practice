@@ -7,7 +7,7 @@
    "a": "This is a management activity. It may be done well, but it does not say what she is like as a leader.",
    "b": "This names a style of leading, which is a different requirement.",
    "c": "Accountability is a personal attribute that makes people willing to follow her.",
-   "d": "Setting targets is a management task."
+   "d": "Setting and checking targets is a management task."
   }
  },
  "sbl-q002": {
@@ -49,10 +49,10 @@
    "b"
   ],
   "why": {
-   "a": "Education alone is too slow, and voluntary adoption risks closure or an accident.",
+   "a": "Explanation helps, but crews could choose a date after the regulator's deadline.",
    "b": "Time is short and safety is not negotiable, so direction fits. Staff knowledge is still used where it helps.",
-   "c": "Force may silence the very staff who could point out a safety problem. It goes further than the situation needs.",
-   "d": "Collaboration builds commitment, but ten days is too short and the rules are already required."
+   "c": "The speed is right, but discipline without a briefing ignores staff who know the plant. They may hide problems or misapply the rules.",
+   "d": "Collaboration builds commitment, but the rules are already required and ten days is too short."
   }
  },
  "sbl-q006": {
@@ -110,9 +110,9 @@
   ],
   "why": {
    "a": "It changes what is measured and rewarded, which currently pushes staff towards quick sales.",
-   "b": "Slogans without a change in rewards invite cynicism.",
-   "c": "Knowledge of the term does not change what pays.",
-   "d": "This changes workload, not the values that guide behaviour."
+   "b": "A code states the value, but the bonus still rewards quick sales.",
+   "c": "Agents may know what to do and still be paid to do something else.",
+   "d": "These are real cultural clues, but pay would still depend only on the number of sales."
   }
  },
  "sbl-q011": {
@@ -131,10 +131,10 @@
    "b"
   ],
   "why": {
-   "a": "Staff will notice. Events like this become the stories that define a culture.",
+   "a": "Staff judge a policy by what happens to people who use it.",
    "b": "Leaders shape culture mainly by what they do and allow. The unexplained move teaches people to stay silent.",
    "c": "Repetition cannot outweigh a visible contradiction. It may increase cynicism.",
-   "d": "They have seen that a concern was followed by what looks like a penalty."
+   "d": "A safety report was the one that seemed to be punished. Serious concerns carry the greatest personal risk."
   }
  },
  "sbl-q013": {
@@ -157,9 +157,9 @@
   ],
   "why": {
    "a": "The legal minimum ignores a serious and foreseeable harm.",
-   "b": "This protects the company's image, not the patients.",
+   "b": "This is better than the minimum, but it leaves patients to solve a problem that the company can foresee.",
    "c": "It looks beyond legal compliance and acts for those who could be harmed most.",
-   "d": "This avoids today's problem but leaves an ageing pipe that could fail without warning."
+   "d": "This helps most homes, but the cut lasts a day and the centre would still have no water."
   }
  },
  "sbl-q015": {
@@ -205,10 +205,10 @@
    "b"
   ],
   "why": {
-   "a": "This punishes the developer for a problem that the council can manage internally.",
+   "a": "This makes the developer pay for a problem that the council can manage internally.",
    "b": "The conflict is removed before it can affect the outcome, and nobody is accused of wrongdoing.",
    "c": "Late disclosure leaves the decision open to challenge, even if it was fair.",
-   "d": "She has just discovered it and has done nothing improper. This is out of proportion."
+   "d": "Telling someone is right, but her judgement would still shape the result. She has not started her recommendation, so a full handover is easy and cleaner."
   }
  },
  "sbl-q019": {
@@ -240,10 +240,10 @@
    "c"
   ],
   "why": {
-   "a": "Size does not change the nature of the payment, and one payment invites the next.",
-   "b": "This adds a false record to a possible bribe.",
+   "a": "An honest record does not change what the payment is, and one payment invites the next.",
+   "b": "Paying through someone else does not remove the company's responsibility. It also hides the payment.",
    "c": "An unreceipted cash payment to an official's process could be a bribe. Planning for delay makes refusal practical.",
-   "d": "This is extreme before the facts are known and before other routes have been tried."
+   "d": "Local custom, or one official's word, does not make an unreceipted cash payment proper."
   }
  },
  "sbl-q022": {
@@ -254,8 +254,8 @@
   "why": {
    "a": "Competition and shared decisions make favouritism harder.",
    "b": "A person committing fraud would sign it. It is weak alone.",
-   "c": "Speed reduces the time available for checks.",
-   "d": "Visibility of the room does not provide control over the transactions.",
+   "c": "The same manager would still choose, agree prices and approve.",
+   "d": "This catches billing errors. But the manager also writes the order, so a false purchase would match.",
    "e": "No one person could then arrange and hide an improper purchase."
   }
  },
@@ -264,10 +264,10 @@
    "b"
   ],
   "why": {
-   "a": "It makes an allegation without evidence and attacks a colleague.",
-   "b": "It is courteous, focuses on the unexplained fact, and asks for evidence tied to a decision.",
-   "c": "Vague questions do not explain the concern or say what evidence is needed.",
-   "d": "It accepts the claim and ignores the warning sign."
+   "a": "It makes an allegation without evidence and acts on it.",
+   "b": "It gives credit, states the doubt and the reason, and ties it to a decision. ACCA's examiners give no marks for a list of questions.",
+   "c": "The doubts are fair, but they are left as questions. State the concern and the reason for it instead.",
+   "d": "It treats the rate only as a cost. The warning sign is that nobody can explain it."
   }
  },
  "sbl-q024": {
@@ -306,7 +306,7 @@
   ],
   "why": {
    "a": "Delegating to managers is normal. The issue is how they are held to account.",
-   "b": "A policy might help, but it is a detail beside the conflict of interest.",
+   "b": "This is a fair strategic doubt, but it is not what makes this a governance problem.",
    "c": "This judges the investment, not the governance problem.",
    "d": "This is the gap between ownership and control: private benefit plus poor information."
   }
@@ -317,9 +317,9 @@
   ],
   "why": {
    "a": "Engagement uses the fund's influence while giving the board a chance to respond.",
-   "b": "Investors may engage during the year, provided that they are not given unfair private information.",
-   "c": "Shareholders do not manage the company day to day.",
-   "d": "Selling is an option, but it gives up influence and tells the board nothing."
+   "b": "Months would be lost. Investors may talk to a chair during the year, provided that no private information is shared unfairly.",
+   "c": "This is a proper step if talks fail. It is not the constructive place to begin.",
+   "d": "Selling is an option, but it gives up influence before the board has had a chance to respond."
   }
  },
  "sbl-q028": {
@@ -342,7 +342,7 @@
   },
   "why": {
    "i1": "Funding gives it high power, and its own strategy gives it high interest.",
-   "i2": "It has power through the loan terms, but little interest while payments are safe.",
+   "i2": "It could block the plan, so its power is high. It has little interest while payments are safe.",
    "i3": "They care a great deal, but have limited power unless they organise.",
    "i4": "It has little influence and will barely notice the change."
   }
@@ -363,9 +363,9 @@
    "b"
   ],
   "why": {
-   "a": "Shipping lines and others still matter. The aim is to resolve a conflict, not to replace one view with another.",
+   "a": "That was their old position. It misses what has just changed.",
    "b": "They have gained a route to someone who can affect the licence. Early involvement is wise and fair.",
-   "c": "Enlisting a politician shows stronger interest, not weaker.",
+   "c": "The residents still hold the concern. Going around them could harden their opposition.",
    "d": "This ignores the influence they gain through an ally."
   }
  },
@@ -385,10 +385,10 @@
    "c"
   ],
   "why": {
-   "a": "Pleasant, but unrelated to its largest impact.",
-   "b": "A statement without action may be seen as an empty claim.",
+   "a": "A real benefit, but an environmental one. It does not touch farmers' income.",
+   "b": "It asks others to act, with no money and no check that anything changes.",
    "c": "It targets the most important impact and gives evidence that the money arrives.",
-   "d": "Kind, but very small beside the issue in its supply chain."
+   "d": "Worthwhile, but it leaves the largest impact unchanged."
   }
  },
  "sbl-q034": {
@@ -411,7 +411,7 @@
   "why": {
    "a": "Nobody could disagree, and nobody would know what to do on Monday.",
    "b": "The direction is right, but it does not say what, who or how.",
-   "c": "It avoids the airline's own proven problem, and it is costly for a budget airline.",
+   "c": "The theme is right, but it leaves the airline's own proven failing in place.",
    "d": "It is specific, tackles a proven problem, and shows how progress will be watched."
   }
  },
@@ -466,9 +466,9 @@
    "e"
   ],
   "why": {
-   "a": "This adds to the concentration of power that investors would worry about.",
+   "a": "There would be two people, but neither is independent, so power stays where it was.",
    "b": "Clear separation between leading the board and running the company is a core principle.",
-   "c": "Publicity does not add independence or oversight.",
+   "c": "This mixes ownership with management. It does not create oversight by a board.",
    "d": "Principles should be applied in proportion to size. This would be costly and slow.",
    "e": "Oversight of risk is a board responsibility, and nothing reaches it now."
   }
@@ -495,9 +495,9 @@
   ],
   "why": {
    "a": "It does not replace them.",
-   "b": "More is not better. The aim is concise, connected information.",
+   "b": "A list is not connected to strategy or results.",
    "c": "It explains the extra insight: how value is created over time and what may threaten it.",
-   "d": "A report can support trust, but it cannot prove this."
+   "d": "Clarity helps, but the gain is a wider view of value, not simpler wording."
   }
  },
  "sbl-q043": {
@@ -527,10 +527,10 @@
    "b"
   ],
   "why": {
-   "a": "Organisations of many kinds can use such systems.",
+   "a": "A system covers all of the organisation's significant impacts, including emissions.",
    "b": "The system sets targets and checks progress. The starting level could still be high.",
-   "c": "Certification looks at the system, not at a fixed level of emissions.",
-   "d": "The system covers environmental impacts, not only money."
+   "c": "Renewal checks the system again. It still does not set a level of emissions.",
+   "d": "Knowing the law is part of it, but the system also covers aims, action and review."
   }
  },
  "sbl-q046": {
@@ -568,11 +568,11 @@
    "d"
   ],
   "why": {
-   "a": "It needs continuing leadership and review.",
+   "a": "The system manages the processor's own impacts. It makes no promise about rivals.",
    "b": "The system produces records which support tenders and enquiries.",
-   "c": "No voluntary system replaces the law.",
+   "c": "No voluntary system replaces the law or its inspectors.",
    "d": "Measuring use line by line reveals losses as well as impacts.",
-   "e": "Good management lowers the chance, but it cannot remove it."
+   "e": "It covers the processor's own activities. Suppliers can be encouraged, but they are not certified by it."
   }
  },
  "sbl-q049": {
@@ -618,7 +618,7 @@
    "a": "The board sets the tone from the top. A small breach by a leader has a wide effect.",
    "b": "The cost is small, so this is unlikely.",
    "c": "Nothing here supports this. The facts need to be checked first.",
-   "d": "Boards do not control daily details like this."
+   "d": "Boards do not control daily details like this. The issue is the example set."
   }
  },
  "sbl-q053": {
@@ -626,8 +626,8 @@
    "d"
   ],
   "why": {
-   "a": "Gender balance matters, but as worded this is tokenism and does not address the gap.",
-   "b": "This is a wish, not an action.",
+   "a": "Balance matters, but as worded this is tokenism and does not address the gap.",
+   "b": "Useful support, but a short course does not replace experience, and the group would still think alike.",
    "c": "Bigger does not mean more diverse. Four more engineers would add little.",
    "d": "It matches a specific gap to the coming decision and explains what the person will add."
   }
@@ -637,10 +637,10 @@
    "b"
   ],
   "why": {
-   "a": "Fresh eyes help only when she understands enough to ask good questions.",
+   "a": "Papers give background, but she would not see how ships and ports work or who runs them.",
    "b": "It builds knowledge of operations, people and risk, so that she can challenge usefully.",
-   "c": "Too much reading with no guidance or human contact.",
-   "d": "Pleasant, but it gives one person's view and little knowledge."
+   "c": "Too narrow and too technical for a non-executive who first needs the whole picture.",
+   "d": "Relationships help, but she would hear only the board's own view."
   }
  },
  "sbl-q055": {
@@ -651,7 +651,7 @@
    "a": "It is still one person judging a process that he leads.",
    "b": "Counting activity does not show effectiveness.",
    "c": "It gathers different evidence, covers the chair as well, and leads to change.",
-   "d": "Less frequent review of the same kind adds nothing."
+   "d": "This adds evidence, but the chair still leads the process and nobody reviews the chair."
   }
  },
  "sbl-q056": {
@@ -659,9 +659,9 @@
    "a"
   ],
   "why": {
-   "a": "It gives fair credit, then shows with evidence what the claim leaves out and why it matters.",
-   "b": "It hints at a problem but gives no evidence or consequence.",
-   "c": "Rude, and out of proportion.",
+   "a": "It gives fair credit, then states what the claim leaves out and why it matters. ACCA's examiners give no marks for a list of questions.",
+   "b": "It hints at the problem, but only through questions. It gives no evidence and no consequence.",
+   "c": "It challenges the figure, but stays with gender and misses the gap in experience.",
    "d": "It accepts the claim without testing it."
   }
  },
@@ -719,9 +719,9 @@
    "d"
   ],
   "why": {
-   "a": "A charity has no shares to offer.",
+   "a": "Reserves are not the mission. This could reward holding money back from services.",
    "b": "It rewards presence, not better services.",
-   "c": "It could encourage aggressive fundraising, and donors would object.",
+   "c": "It rewards fundraising, and could encourage pressure on donors. Services might not improve.",
    "d": "It links to the mission, is affordable and has independent approval."
   }
  },
@@ -745,6 +745,10 @@
    {
     "value": 20,
     "why": "This is the bonus for one percentage point only."
+   },
+   {
+    "value": 140000,
+    "why": "Right amount, but the answer is asked for in $000."
    }
   ]
  },
@@ -764,9 +768,9 @@
    "a"
   ],
   "why": {
-   "a": "It identifies the weakness in the evidence, stays courteous and asks for something useful.",
+   "a": "It states the weakness in the evidence, stays courteous and says what is needed. ACCA's examiners give no marks for a list of questions.",
    "b": "It accepts an unsuitable average as proof.",
-   "c": "This is a fair worry, but it does not challenge the evidence behind the claim.",
+   "c": "A fair worry, but it does not challenge the evidence behind the claim.",
    "d": "It attacks motive without testing the evidence."
   }
  },
@@ -789,8 +793,8 @@
   "why": {
    "a": "This ignores democratic control.",
    "b": "Elected members set priorities. Officials should give advice and then put policy into action.",
-   "c": "Expertise should inform the decision. It does not replace the mandate.",
-   "d": "Acting without a budget could harm other services and break spending rules."
+   "c": "Advice should set out facts and options. It should not argue against a mandate.",
+   "d": "Acting before councillors have agreed a budget could harm other services and break spending rules."
   }
  },
  "sbl-q067": {
@@ -813,10 +817,10 @@
    "c"
   ],
   "why": {
-   "a": "That is a matter for the company, apart from its ability to pay.",
-   "b": "This may be interesting, but does not settle what is right for these patients.",
+   "a": "This matters only after the trustees have decided that the idea helps patients.",
+   "b": "A fair point to consider, but it does not settle what is right for patients.",
    "c": "The mission is the test. Income is a means to it, so the two effects on patients should be compared.",
-   "d": "Charities do not distribute profit to trustees."
+   "d": "It would. But a surplus is a means to care for patients, not the aim."
   }
  },
  "sbl-q069": {
@@ -851,7 +855,7 @@
    "d"
   ],
   "why": {
-   "a": "Uncertainty is the reason for using them.",
+   "a": "Preparing for one bad future is as narrow as preparing for one good one.",
    "b": "That is forecasting. It leaves the company exposed if the forecast is wrong.",
    "c": "An average may describe a future that cannot exist.",
    "d": "Scenarios test how robust a plan is. They also help managers to notice change early."
@@ -967,9 +971,9 @@
   ],
   "why": {
    "a": "It matches groups whose needs fit the idle hours, so extra income needs little extra cost.",
-   "b": "It ignores the differences that the analysis found.",
-   "c": "It would drive away the two groups who come in or near those hours.",
-   "d": "They come when the gym is already in use, and the claim is an assumption."
+   "b": "This may fill some hours, but it gives a discount to people who already come then and ignores what each group needs.",
+   "c": "It spends money on the busy hours and leaves the idle ones as they are.",
+   "d": "It ignores the differences that the analysis found."
   }
  },
  "sbl-q081": {
@@ -1004,10 +1008,10 @@
    "b"
   ],
   "why": {
-   "a": "Costly and slow, when the fault lies in sharing information.",
+   "a": "The goods are not late. The feedback is, and that gap could remain.",
    "b": "It mends the flow of information across partners so that problems are solved sooner.",
-   "c": "The recipe is not the problem.",
-   "d": "Larger labels could fall off as well, and future faults would still take months to be heard."
+   "c": "Some would, but the shops see the faults first and would still have no way to report them.",
+   "d": "This may fix the label. The next fault would still take four months to be heard."
   }
  },
  "sbl-q084": {
@@ -1016,7 +1020,7 @@
    "e"
   ],
   "why": {
-   "a": "This knowledge is what makes the company different.",
+   "a": "Bean quality shapes the recipes for which the maker is known.",
    "b": "It is routine, and specialists can do it accurately and cheaply.",
    "c": "Control over quality protects the luxury name.",
    "d": "This is a source of its advantage. Handing it over risks quality and lets rivals copy.",
@@ -1051,10 +1055,10 @@
    "b"
   ],
   "why": {
-   "a": "A general truth with no action.",
+   "a": "This buys time, but her knowledge would still leave with her.",
    "b": "It passes on both know-how and written knowledge, in a way that suits a small studio.",
-   "c": "Too late. Her rare knowledge would have gone, and the market may offer nobody.",
-   "d": "Too large for a small studio, and it cannot capture skill of hand by itself."
+   "c": "An outsider would not know her colour recipes, and nothing would have been recorded.",
+   "d": "This captures the recipes, but not the skill of hand and judgement learned on real jobs."
   }
  },
  "sbl-q088": {
@@ -1074,7 +1078,7 @@
   "explanation": "15% ÷ 25% = 0.6. Below 1 means that it is not the market leader. If the market is growing fast, this is a question mark: the company must decide whether to invest to catch up or to leave.",
   "commonErrors": [
    {
-    "value": 1.7,
+    "value": 1.67,
     "why": "This divides the rival's share by the company's share. Turn it round."
    },
    {
@@ -1149,8 +1153,8 @@
   "why": {
    "a": "It uses products that the company knows, needs little cash and borrows local knowledge.",
    "b": "It would use scarce cash in a business that managers do not know. Risk may rise.",
-   "c": "Standing still in a flat market is also a risk.",
-   "d": "Large spending before any demand has been tested."
+   "c": "Growth at home has stopped, so this may start a price war and reduce margins.",
+   "d": "One country is a sensible limit, but a showroom needs cash and local experience that the company lacks."
   }
  },
  "sbl-q095": {
@@ -1220,7 +1224,7 @@
   ],
   "why": {
    "a": "Neither wants to use the other's brand or system.",
-   "b": "Trust is useful, but priority and cost disputes are predictable.",
+   "b": "This could work, but the buyer would have little say in cost or priority. They want to share both.",
    "c": "It shares cost and control in one defined area, while the hospitals stay independent.",
    "d": "Far more than they need, and it ends their independence."
   }
@@ -1230,9 +1234,9 @@
    "d"
   ],
   "why": {
-   "a": "It ignores the limit the board has set on damage.",
+   "a": "Insurance pays money. It cannot bring back a unique work, which is the loss that the board will not accept.",
    "b": "Decisions would be inconsistent and might exceed the board's appetite.",
-   "c": "This removes the chance to reach new audiences, which the board wants.",
+   "c": "It lowers one risk but gives up most of the new audiences that the board wants.",
    "d": "It accepts some risk for the aim, with firm limits where loss cannot be repaired."
   }
  },
@@ -1241,9 +1245,9 @@
    "d"
   ],
   "why": {
-   "a": "External auditors give an opinion on financial statements. They do not manage the company's risk.",
-   "b": "One person cannot control risks that arise in everyone else's daily decisions.",
-   "c": "This would weaken the role's ability to challenge.",
+   "a": "This makes the same mistake. Department heads own the operational risks in their work too.",
+   "b": "More posts would repeat the error. Risk would still be seen as somebody else's job.",
+   "c": "A committee can help the board, but it does not settle who owns the risks each day.",
    "d": "Those who take decisions must manage the risks. The risk manager sets the framework, advises and reports."
   }
  },
@@ -1253,11 +1257,11 @@
    "d"
   ],
   "why": {
-   "a": "Few will read it, and it will not change what happens on site.",
+   "a": "A signature proves little, and it will not change what happens on site.",
    "b": "Rewards tell people what truly matters.",
-   "c": "People would stop reporting, and risks would be hidden.",
+   "c": "Sites would report less, and risks would be hidden.",
    "d": "It makes openness a routine and keeps risk close to the work.",
-   "e": "Too rare and too far from the sites."
+   "e": "It takes the thinking away from the people who do the work."
   }
  },
  "sbl-q104": {
@@ -1267,7 +1271,7 @@
   "why": {
    "a": "Reasonable: it links appetite to a limit.",
    "b": "Reasonable: it gives a view across the whole group.",
-   "c": "Risks change with size, structure and location. A register from the 20-person company cannot reflect them.",
+   "c": "The check looks only at the old list. A company with 900 staff in three countries faces risks that a 20-person start-up never recorded.",
    "d": "Reasonable: it is a conscious acceptance of a modest risk."
   }
  },
@@ -1345,10 +1349,10 @@
    "c"
   ],
   "why": {
-   "a": "Without deliveries there may be no business. It is out of proportion when the risk can be reduced.",
+   "a": "It blames people. New drivers on the same rota would also be tired.",
    "b": "This describes the risk. Mitigation was asked for.",
    "c": "It addresses the cause, gives a measurable limit and names who will check.",
-   "d": "Vague, and it leaves the cause (tiredness) untouched."
+   "d": "It may raise awareness, but it leaves the cause (tiredness) untouched."
   }
  },
  "sbl-q111": {
@@ -1356,10 +1360,10 @@
    "c"
   ],
   "why": {
-   "a": "Almost no activity has zero risk.",
+   "a": "Spreading the cost does not change the balance: $6m for no known health benefit.",
    "b": "ALARP asks what is reasonably practicable. It compares cost with benefit.",
    "c": "The cost is far out of proportion to the benefit, and the position should stay under review.",
-   "d": "The aim is as low as reasonably practicable, not as high as the law permits."
+   "d": "The first half is right. But the risk must be kept as low as reasonably practicable, so monitoring continues."
   }
  },
  "sbl-q112": {
@@ -1367,7 +1371,7 @@
    "b"
   ],
   "why": {
-   "a": "This raises exposure to the same risk.",
+   "a": "This transfers part of one risk. All of the income still depends on one festival.",
    "b": "Weak demand or disease in one is less likely to affect the others at the same time.",
    "c": "It spreads customer risk, but one bad festival or one disease would still affect all sales.",
    "d": "Variety, but all depend on the same event and the same diseases."
@@ -1393,8 +1397,8 @@
   ],
   "why": {
    "a": "The map shows overlap on a smaller risk and a gap on a more serious one.",
-   "b": "First-line checks are essential. The need is for more layers behind them.",
-   "c": "This adds to the overlap.",
+   "b": "More checks by the same people do not give an independent view.",
+   "c": "This protects the overlap and leaves the more serious gap open.",
    "d": "One check by the people doing the work is thin for a serious risk."
   }
  },
@@ -1436,6 +1440,10 @@
    {
     "value": 175,
     "why": "This compares five years of cloud fees with the upfront cost alone. Owned servers also cost $40,000 a year to run."
+   },
+   {
+    "value": 25000,
+    "why": "Right amount, but the answer is asked for in $000."
    }
   ]
  },
@@ -1446,7 +1454,7 @@
   "why": {
    "a": "The service depends on the internet, and this hotel's connection is weak. It is the risk most specific to the case.",
    "b": "This gives some comfort, but does not solve the local problem.",
-   "c": "Image does not decide if guests can check in.",
+   "c": "A normal part of any new system. It can be planned once the main risk is settled.",
    "d": "A fair concern for anyone, but no more likely here. The connection is a known and frequent failure."
   }
  },
@@ -1456,11 +1464,11 @@
    "d"
   ],
   "why": {
-   "a": "Sensors may discourage switching, but this overstates it and is not a benefit to farmers.",
+   "a": "The supplier may save on transport, but nothing says that it will pass this on.",
    "b": "Data on many silos lets the supplier combine deliveries.",
-   "c": "Sensors measure level. They do not improve the feed.",
+   "c": "Sensors measure what is left in the silo. They do not change how much is eaten.",
    "d": "The sensors spot low stock before the farmer notices.",
-   "e": "Automatic orders make clear terms more important."
+   "e": "Sensors that order automatically are more likely to tie farmers in."
   }
  },
  "sbl-q120": {
@@ -1479,8 +1487,8 @@
    "d"
   ],
   "why": {
-   "a": "This is extreme. Human decisions can be biased too, and data can help to reveal it.",
-   "b": "Repeating unfair decisions is not a defence, and it could be unlawful.",
+   "a": "Human decisions trained this model, so they may hold the same bias. Data can help to reveal it.",
+   "b": "This changes the result without finding the cause. It could approve loans that some firms cannot repay.",
    "c": "Other data may act as a stand-in for gender. The effect must be tested, not assumed.",
    "d": "It limits harm now and starts to find and correct the bias."
   }
@@ -1491,9 +1499,9 @@
    "e"
   ],
   "why": {
-   "a": "Volume is not insight.",
+   "a": "Totals describe the past. They do not guide a price or a product.",
    "b": "It adds cost and privacy risk with no decision in mind.",
-   "c": "It does not inform a price or a product.",
+   "c": "One average hides the differences between customers and products.",
    "d": "It guides stock and price decisions for a clear event.",
    "e": "It shows how sensitive different groups are to price."
   }
@@ -1503,10 +1511,10 @@
    "b"
   ],
   "why": {
-   "a": "An ethical concern is valid, but this dismisses the plan without examining it.",
-   "b": "It tests the key assumption against the company's own goods and offers a practical way to find out.",
+   "a": "A valid ethical concern, but it leaves the 40% claim untested.",
+   "b": "It states the doubt and the reason, then offers a practical way to find out. ACCA's examiners give no marks for a list of questions.",
    "c": "It accepts a sales figure as fact and could commit the company too soon.",
-   "d": "It shows doubt, but gives no reason, no evidence and no way forward."
+   "d": "These are useful thoughts, but they are only questions. State why the figure may not hold."
   }
  },
  "sbl-q124": {
@@ -1514,10 +1522,10 @@
    "c"
   ],
   "why": {
-   "a": "This is an assumption too. A small trial could test it.",
-   "b": "This delays a cheap and simple test for no good reason.",
+   "a": "This is an assumption too. The link can be tested.",
+   "b": "This assumes that the plants are the cause, before anybody has checked.",
    "c": "Two things that move together may share a cause. Testing avoids paying for something that has no effect.",
-   "d": "Good data can still be read wrongly."
+   "d": "Complete data can still be read wrongly."
   }
  },
  "sbl-q125": {
@@ -1544,7 +1552,7 @@
    "a": "It carries the shop's real advantage into the online service and explains the effect.",
    "b": "A list of channels with no link to these customers.",
    "c": "The concept is right, but there is no detail on how or why here.",
-   "d": "The case does not support this, and it would remove what customers love."
+   "d": "A sensible offer, but any shop could make it. The advice that customers love has disappeared."
   }
  },
  "sbl-q127": {
@@ -1553,8 +1561,8 @@
   ],
   "why": {
    "a": "The damage came from the brand's promise being broken in public.",
-   "b": "This is rarely possible, and it can make the story bigger.",
-   "c": "Shops still shape the brand. The two should support each other.",
+   "b": "Facts matter, but hours of silence let the story grow. It can acknowledge the problem first.",
+   "c": "Good service helps, but people who see only the photo will not visit a shop to find out.",
    "d": "The company no longer controls the message alone, and speed is far greater."
   }
  },
@@ -1563,10 +1571,10 @@
    "b"
   ],
   "why": {
-   "a": "It might lower prices, but it does not fix the errors and could harm relations.",
+   "a": "It might lower prices and create written orders, but it could harm relationships.",
    "b": "It removes the source of mistakes and gives suppliers something useful in return.",
-   "c": "Useful for marketing, but it does not touch the ordering problem.",
-   "d": "It leaves the process unchanged and may offend them."
+   "c": "A recording helps to settle arguments. It does not stop an order from being misheard.",
+   "d": "It removes some errors, but adds work and gives suppliers nothing in return."
   }
  },
  "sbl-q129": {
@@ -1590,10 +1598,10 @@
    "b"
   ],
   "why": {
-   "a": "It may deter some, but it neither prevents nor detects.",
+   "a": "Up to a year of pay could be lost first, and nobody could tell who made a change.",
    "b": "It prevents most improper changes, and it detects the rest.",
    "c": "The managers already have access. Stronger passwords do not limit what they may do.",
-   "d": "Backups help after data is lost. They would copy the false details."
+   "d": "A log helps to trace a theft, but any manager could still make the change."
   }
  },
  "sbl-q131": {
@@ -1602,8 +1610,8 @@
   ],
   "why": {
    "a": "Operational detail. The board asked for a strategic response.",
-   "b": "Background that does not advise the board on what to do.",
-   "c": "It has no link to rebuilding trust.",
+   "b": "The group needs this, but it protects the company. It does not rebuild guests' trust.",
+   "c": "It avoids the subject that worries guests, and may look evasive.",
    "d": "These address trust and direction, which is what the board must lead."
   }
  },
@@ -1613,11 +1621,11 @@
    "d"
   ],
   "why": {
-   "a": "Speed is not the weakness.",
+   "a": "The copy would be newer, but still in the same place and still untested.",
    "b": "A backup has value only if it works when needed.",
-   "c": "A label does not protect the data.",
+   "c": "This stops somebody from reading it. It does not help after a fire or a failed restore.",
    "d": "Fire, theft or harmful software could destroy both copies today.",
-   "e": "Work in progress would be lost, which increases the exposure."
+   "e": "Older copies can help, but all thirty would be lost together."
   }
  },
  "sbl-q133": {
@@ -1642,8 +1650,8 @@
   ],
   "why": {
    "a": "It gives the implication and a specific control that can be checked.",
-   "b": "It names the wrong reason and offers no real control.",
-   "c": "It blames staff without evidence and is excessive.",
+   "b": "A better book, but the keeper would still take the cash and write the only record.",
+   "c": "Costly, and a camera does not show whether the amount written down is right.",
    "d": "True, but too vague to act on."
   }
  },
@@ -1652,8 +1660,8 @@
    "c"
   ],
   "why": {
-   "a": "It costs time and is still too late for urgent issues.",
-   "b": "It removes a safeguard and relies on people to report their own problems.",
+   "a": "Sooner is better, but page 52 would be just as easy to miss.",
+   "b": "It is short, but managers would be reporting on their own failures.",
    "c": "It is timely, short and draws attention to what needs action.",
    "d": "More pages made the problem in the first place."
   }
@@ -1664,7 +1672,7 @@
   ],
   "why": {
    "a": "$25,000 is far more than a year's takings of about $15,600. The cost is out of proportion.",
-   "b": "The museum would lose income and a service to visitors.",
+   "b": "The same person would take, count and record the money, so nobody else checks it.",
    "c": "Even small sums need basic care, which also protects honest volunteers.",
    "d": "The controls fit the size of the risk and address the main weakness at low cost."
   }
@@ -1686,10 +1694,10 @@
    "b"
   ],
   "why": {
-   "a": "Extreme. The structure is the problem, not proven failings of the team.",
+   "a": "The person she reports to would still be a manager whose area she has to audit.",
    "b": "It removes the power of the person being audited over the auditor.",
-   "c": "It has a different purpose, and the reporting line would stay wrong.",
-   "d": "Length does not solve the pressure on her."
+   "c": "It has a different purpose, and her pay would still depend on the operations director.",
+   "d": "This helps the report to arrive, but he could still use her bonus to influence what it says."
   }
  },
  "sbl-q139": {
@@ -1698,7 +1706,7 @@
   ],
   "why": {
    "a": "It would then have to audit its own work.",
-   "b": "No reason is recorded, and nobody owns the risk.",
+   "b": "$90,000 to protect $20,000 will be no better value next year, and the risk is left open until then.",
    "c": "Managers may reject a recommendation if they give a sound reason and take ownership of the risk.",
    "d": "They are advice. Management decides, and explains its decision."
   }
@@ -1710,7 +1718,7 @@
   "why": {
    "a": "It explains the reasons to this reader and deals with his likely objection.",
    "b": "The task was to explain why, not to write the report.",
-   "c": "Criticising the reader is unlikely to persuade him.",
+   "c": "This may alarm him, but it does not explain the benefit to this company's shareholders.",
    "d": "This is an audit programme."
   }
  },
@@ -1758,7 +1766,7 @@
   ],
   "why": {
    "a": "Correct arithmetic with no reason and no implication.",
-   "b": "It ignores the target and the fall in returning guests.",
+   "b": "It mentions both measures, but does not link them or say what will happen next.",
    "c": "No evidence, no reason and no specific action.",
    "d": "It links two measures, gives a likely reason and explains the effect on the objective."
   }
@@ -1825,9 +1833,9 @@
    "a"
   ],
   "why": {
-   "a": "It accepts what is positive and tests the assumption that drives the result.",
-   "b": "Instinct has weaker support than a tested model.",
-   "c": "The doubt may be right, but the tone is rude and nothing useful is requested.",
+   "a": "It accepts what is positive, then states the doubt, the reason and the next step. ACCA's examiners give no marks for a list of questions.",
+   "b": "This is wrong. Net present value allows for timing. The doubt is about the café assumption.",
+   "c": "The doubt is right and the reason is there. The tone is what makes it wrong: it attacks a colleague.",
    "d": "It accepts the output without testing the inputs."
   }
  },
@@ -1870,10 +1878,10 @@
    "b"
   ],
   "why": {
-   "a": "It leaves the need unmet and the cost high.",
+   "a": "It repeats the work that the software has just done and leaves the pricing need unmet.",
    "b": "It moves people from routine work to advice that the business needs, and it develops their skills.",
    "c": "Time would be freed with no plan for how to use it.",
-   "d": "Judgement, control and advice are still needed."
+   "d": "Routine work could go. Pricing needs people who know the business and work beside operations."
   }
  },
  "sbl-q152": {
@@ -1882,7 +1890,7 @@
   ],
   "why": {
    "a": "It uses separate evidence to test the claim and looks at the whole effect.",
-   "b": "The rise in returns needs to be explained first.",
+   "b": "It waits for more returns before looking at the evidence that already exists.",
    "c": "It is still useful, provided that it is read with other information.",
    "d": "The timing is suggestive, but it is not proof."
   }
@@ -1906,10 +1914,10 @@
    "c"
   ],
   "why": {
-   "a": "This is a plan. The task asks for the features that should shape a plan.",
+   "a": "This is a plan for managing change. The task asks for the features that should shape a plan.",
    "b": "These are benefits of the change, not its context.",
    "c": "These describe the setting for the change, and each affects how to manage it.",
-   "d": "Background. Only features that affect the change matter."
+   "d": "Style is a choice that follows from the context. It is not one of its features."
   }
  },
  "sbl-q155": {
@@ -1933,10 +1941,10 @@
    "b"
   ],
   "why": {
-   "a": "It blames people and ignores the missing training and the old process.",
+   "a": "More time alone would not train staff or change how claims are handled.",
    "b": "Results depend on all four working together. Changing only one leads to disappointment.",
    "c": "Nothing suggests that the software itself is at fault.",
-   "d": "One poor project does not support this claim."
+   "d": "It blames people and ignores the missing training and the old process."
   }
  },
  "sbl-q157": {
@@ -1945,7 +1953,7 @@
   ],
   "why": {
    "a": "Scope can change through an agreed process.",
-   "b": "That is not the project manager's decision, and it does not address the choice.",
+   "b": "This removes the protection against a real risk without telling the council.",
    "c": "It hides a real conflict and stores up a failure.",
    "d": "Scope, time and cost are linked. The council should make the choice knowingly."
   }
@@ -1990,12 +1998,255 @@
   "why": {
    "a": "It tests if the promised benefits have arrived and gives a reasoned basis for the forecast.",
    "b": "It helps to run future projects, but does not show whether patients benefit.",
-   "c": "Good for morale, but it provides no evidence.",
-   "d": "It assumes the answer before the evidence has been examined."
+   "c": "Staff views are useful, but they do not measure waiting times.",
+   "d": "The business case holds the promise. It must be tested against results first."
+  }
+ },
+ "sbl-q161": {
+  "correct": [
+   "b"
+  ],
+  "why": {
+   "a": "The report is long, but a shorter one could still leave the three facts apart.",
+   "b": "It asks the report to show how staff, service and profit affect each other. That link explains the fall.",
+   "c": "This helps readers to compare years or companies. It does not join the facts within one year.",
+   "d": "All three facts are present, and nothing suggests that they are wrong. The link is what is missing."
+  }
+ },
+ "sbl-q162": {
+  "correct": [
+   "d"
+  ],
+  "why": {
+   "a": "It adds cost and one more handover. Still nobody would own a customer.",
+   "b": "It gives focus, but it repeats costly equipment that the groups could share.",
+   "c": "One person decides, but the departments and handovers stay the same.",
+   "d": "Each customer has an owner who knows its needs, and the costly part stays shared."
+  }
+ },
+ "sbl-q163": {
+  "correct": [
+   "a"
+  ],
+  "why": {
+   "a": "It links talent to the strategy, sizes the problem and answers the reason that people gave.",
+   "b": "A sound definition, with no use of the case.",
+   "c": "The leavers spoke of career paths, not pay. It is also costly to apply to everybody.",
+   "d": "Two useful facts side by side, but no reason, effect or action."
+  }
+ },
+ "sbl-q164": {
+  "matches": {
+   "i1": "People",
+   "i2": "Organisation",
+   "i3": "Processes",
+   "i4": "Information technology"
+  },
+  "why": {
+   "i1": "Skills and confidence are missing.",
+   "i2": "Roles and responsibility are unclear.",
+   "i3": "The way of working has not changed.",
+   "i4": "The systems do not connect."
+  }
+ },
+ "sbl-q165": {
+  "correct": [
+   "c"
+  ],
+  "why": {
+   "a": "Many customers do not need the network. They can leave as soon as they trust the app.",
+   "b": "Customers without bank accounts still need cash. Closing agents would give up the part that is hardest to replace.",
+   "c": "It judges who can switch and who cannot. The company can protect its cash service while it builds a cheaper digital one.",
+   "d": "The app is already operating, so waiting for rules is not a defence."
+  }
+ },
+ "sbl-q166": {
+  "correct": [
+   "d"
+  ],
+  "why": {
+   "a": "True of any bank. It says nothing about what this one could lose.",
+   "b": "The right facts, but no meaning has been added.",
+   "c": "An action with no reason, and a promise that the case does not support.",
+   "d": "It links the trend to profit, explains the size and suggests a response that uses what a bank has and an app does not."
+  }
+ },
+ "sbl-q167": {
+  "correct": [
+   "a",
+   "d"
+  ],
+  "why": {
+   "a": "It tests one aim directly, against a fair comparison.",
+   "b": "Interest is not proof. People may enjoy it and buy nothing.",
+   "c": "This shows what the market expects. It does not show whether the tool helps this strategy.",
+   "d": "It tests the other aim, which is to sell more online.",
+   "e": "Longer visits may mean interest or difficulty. Neither aim is measured."
+  }
+ },
+ "sbl-q168": {
+  "correct": [
+   "a"
+  ],
+  "why": {
+   "a": "Its margin is only 3%, so a small fall within 30 days would wipe out the profit on a booking.",
+   "b": "Customers who choose this method already know it, and others can pay as before.",
+   "c": "Accepting one method does not end the others.",
+   "d": "The hotels are still paid in ordinary money."
+  }
+ },
+ "sbl-q169": {
+  "matches": {
+   "i1": "Leadership",
+   "i2": "Customers",
+   "i3": "Measurement and knowledge",
+   "i4": "Workforce"
+  },
+  "why": {
+   "i1": "Leaders set and share the purpose and values.",
+   "i2": "The group is not listening to the people it serves.",
+   "i3": "Facts and lessons are not collected or shared.",
+   "i4": "People are not involved or developed."
+  }
+ },
+ "sbl-q170": {
+  "correct": [
+   "b"
+  ],
+  "why": {
+   "a": "It would move the file faster, but it would automate two steps that add nothing.",
+   "b": "The delay is waiting, not work. This cuts the waiting and keeps the checks that matter.",
+   "c": "The three hours of work are not the cause of a 12-day wait.",
+   "d": "Lending decisions are core to its business. The wasted steps should be removed before anyone else is asked to run them."
+  }
+ },
+ "sbl-q171": {
+  "order": [
+   "s",
+   "r",
+   "u",
+   "t",
+   "q",
+   "p"
+  ],
+  "why": {
+   "p": "Continued measurement shows whether the gain lasts.",
+   "q": "A small test shows problems while they are cheap to fix.",
+   "r": "The team needs facts about the present process before it looks for causes.",
+   "s": "Without an aim, nobody can judge which process is better.",
+   "t": "Options should answer the causes that were found.",
+   "u": "Causes come from the evidence, not from opinion."
+  }
+ },
+ "sbl-q172": {
+  "matches": {
+   "i1": "Time",
+   "i2": "Preservation",
+   "i3": "Readiness",
+   "i4": "Capability",
+   "i5": "Capacity"
+  },
+  "why": {
+   "i1": "It limits how gradually the change can be made.",
+   "i2": "Some of the organisation has to survive the change.",
+   "i3": "People are not yet prepared to support it, so the reasons and the lessons must be explained first.",
+   "i4": "Skills in managing change are missing, so help or training is needed.",
+   "i5": "Money, people and time are short, so other work may have to stop."
+  }
+ },
+ "sbl-q173": {
+  "correct": [
+   "c"
+  ],
+  "why": {
+   "a": "It keeps a model that runs out of cash in ten months.",
+   "b": "The depth is right, and so is involving people. The time is not available.",
+   "c": "Beliefs as well as systems must change, and ten months leaves little time for consultation. Openness helps people to accept it.",
+   "d": "It is quick, but it changes the tool and not the work or the beliefs."
+  }
+ },
+ "sbl-q174": {
+  "correct": [
+   "b"
+  ],
+  "why": {
+   "a": "It is reassuring but leaves out what happened. Shareholders could later feel misled.",
+   "b": "It is honest and useful. Shareholders can judge the board's response and the risk that remains.",
+   "c": "Too much detail for this reader, and it blames individuals.",
+   "d": "Silence delays information that shareholders need in order to judge how risk is managed."
+  }
+ },
+ "sbl-q175": {
+  "correct": [
+   "d"
+  ],
+  "why": {
+   "a": "It finds typing errors. It does not test whether managers sent true figures.",
+   "b": "Managers gain from a low figure, so their own word is weak evidence.",
+   "c": "Useful to readers, but a clear method applied to wrong data still gives a wrong result.",
+   "d": "It takes the figure from its source, away from those who gain, and has somebody independent test it."
+  }
+ },
+ "sbl-q176": {
+  "correct": [
+   "b",
+   "e"
+  ],
+  "why": {
+   "a": "Too technical for this reader, and it could help an attacker.",
+   "b": "Shareholders want to know that oversight is real and regular.",
+   "c": "Pay for these staff does not show how risks are controlled.",
+   "d": "Controls reduce risk. They cannot support a promise like this.",
+   "e": "It shows where independent assurance comes from, and it covers more than financial records."
+  }
+ },
+ "sbl-q177": {
+  "correct": [
+   "c"
+  ],
+  "why": {
+   "a": "They test what they need for an opinion on the financial statements. Buying and stock in 45 shops get little attention.",
+   "b": "Rules differ, and there is no such general limit. The reason should come from the risks.",
+   "c": "These are the signs of need. A small team, or an outside firm, could visit shops in order of risk.",
+   "d": "Self-review helps, but the people who buy and hold stock would be checking themselves."
+  }
+ },
+ "sbl-q178": {
+  "answer": 720,
+  "tolerance": 0,
+  "explanation": "$640,000 + $90,000 + $30,000 − $40,000 = $720,000. The ovens are only part of the need. If the company raised $640,000, it could open the site and then run short of cash to buy flour and pay staff. A sensible plan also adds an allowance for delay.",
+  "commonErrors": [
+   {
+    "value": 640,
+    "why": "This is the ovens alone. Stock, customers' credit and training must be financed too."
+   },
+   {
+    "value": 760,
+    "why": "This leaves out the $40,000 from the sale of the old ovens."
+   },
+   {
+    "value": 730,
+    "why": "This leaves out training and the sale of the old ovens."
+   },
+   {
+    "value": 720000,
+    "why": "Right amount, but the answer is asked for in $000."
+   }
+  ]
+ },
+ "sbl-q179": {
+  "correct": [
+   "a"
+  ],
+  "why": {
+   "a": "It uses the evidence that exists and is open about what is missing. Marks come from the comment, not from an invented rate.",
+   "b": "The rate is a guess, so the result has no support. Another guess could reverse the decision.",
+   "c": "That total ignores timing, so it is not a net present value.",
+   "d": "Strategic fit matters, but the cash flows are evidence that the board will want explained."
   }
  },
  "sbl-t01": {
-  "model": "**Report to the board: Harvik and Selness route performance, 20X6**\n\n**1. Harvik: busier, but less rewarding**\n\nPassengers rose 5% to 588,000 and fares rose 5% to $14.7m, so growth came from volume rather than price. However, direct costs rose by 11.8%, from $13.6m to $15.2m. Contribution therefore fell from $2.4m to $1.5m, and from 15.0% to 9.0% of the route's income. Harvik is the larger source of contribution, so this directly weakens our ability to fund new vessels.\n\nThe cause appears to be capacity. The number of sailings did not change, so each carried 210 passengers on average instead of 200. The averages hide a sharper summer peak. Slow boarding led to overtime, and *Skua's* two breakdowns meant hiring replacement boats. These are costs of coping, not of growing, and they may return each summer.\n\nService suffered too. Punctuality fell from 93% to 85%, well below the 95% target, and residents' satisfaction dropped by nine points to 69%. Residents are only 35% of passengers, but they include people with hospital appointments, and they have complained to the council. The council decides on the subsidy, so a service problem could become a funding problem.\n\n**2. Selness: reliable, but financially fragile**\n\nFares fell 10% to $5.4m, although prices rose by about 7%, because passengers fell 16% to 126,000. The closure of the fish plant removed daily travellers. The fare rise may have discouraged others, although we cannot separate the two effects without further data.\n\nCosts barely move with passenger numbers, because the subsidy agreement fixes 1,500 sailings. Average passengers for each sailing fell from 100 to 84. As a result, a contribution of $0.8m became a loss of $0.2m. The plant's closure looks permanent, so this is unlikely to correct itself.\n\nService was strong: 96% of sailings were on time and 86% of residents were satisfied. This matters because residents are now 90% of passengers and have few alternatives. Yet subsidy for each passenger has risen from about $33 to $40. The council may ask if this is good value before the agreement ends in December 20X7.\n\n**3. What this means for our objectives**\n\n- **Connection:** met on both routes, but Harvik's delays weaken the promise of a *dependable* crossing.\n- **5% margin:** together the routes contributed $1.3m, down from $3.2m. That fall of $1.9m is larger than the $1.24m fall in company operating profit, so these two routes are central to our margin problem.\n- **Carbon:** we have no emissions data by route. Emptier Selness boats and an ageing *Skua* suggest that progress is at risk, and we should measure this.\n\n**Conclusion.** Harvik has a problem of peak capacity, and Selness has a problem of lost demand. They need different responses, and an average for the company would hide both.",
+  "model": "**Report to the board: Harvik and Selness route performance, 20X6**\n\n**1. Harvik: busier, but less rewarding**\n\nPassengers rose 5% to 588,000 and fares rose 5% to $14.7m, so growth came from volume rather than price. However, direct costs rose by 11.8%, from $13.6m to $15.2m. Contribution therefore fell from $2.4m to $1.5m, and from 15.0% to 9.0% of the route's income. Harvik is the larger source of contribution, so this directly weakens our ability to fund new vessels.\n\nThe cause appears to be capacity. The number of sailings did not change, so each carried 210 passengers on average instead of 200. The averages hide a sharper summer peak. Slow boarding led to overtime, and *Skua's* two breakdowns meant hiring replacement boats. These are costs of coping, not of growing, and they may return each summer.\n\nService suffered too. Punctuality fell from 93% to 85%, well below the 95% target, and residents' satisfaction dropped by nine points to 69%. Residents are only 35% of passengers, but they include people with hospital appointments, and they have complained to the council. The council decides on the subsidy, so a service problem could become a funding problem.\n\n**2. Selness: reliable, but financially fragile**\n\nFares fell 10% to $5.4m, although prices rose by about 7%, because passengers fell 16% to 126,000. The closure of the fish plant removed daily travellers. Trips by residents fell by only 5.5%, from 120,000 to 113,400, while other trips fell by 58%, from 30,000 to 12,600. So about 17,400 of the 24,000 lost trips were not made by residents, which points mainly to the plant. The fare rise may explain part of the rest, although we cannot fully separate the two effects.\n\nCosts barely move with passenger numbers, because the subsidy agreement fixes 1,500 sailings. Average passengers for each sailing fell from 100 to 84. As a result, a contribution of $0.8m became a loss of $0.2m. The plant's closure looks permanent, so this is unlikely to correct itself.\n\nService was strong: 96% of sailings were on time and 86% of residents were satisfied. This matters because residents are now 90% of passengers and have few alternatives. Yet subsidy for each passenger has risen from about $33 to $40. The council may ask if this is good value before the agreement ends in December 20X7.\n\n**3. What this means for our objectives**\n\n- **Connection:** met on both routes, but Harvik's delays weaken the promise of a *dependable* crossing.\n- **5% margin:** together the routes contributed $1.3m, down from $3.2m. That fall of $1.9m is larger than the $1.24m fall in company operating profit, so these two routes are central to our margin problem.\n- **Carbon:** we have no emissions data by route. Emptier Selness boats and an ageing *Skua* suggest that progress is at risk, and we should measure this.\n\n**Conclusion.** Harvik has a problem of peak capacity, and Selness has a problem of lost demand. They need different responses, and an average for the company would hide both.",
   "checklist": [
    {
     "id": "sbl-t01-k1",
@@ -2025,7 +2276,7 @@
     "id": "sbl-t01-k5",
     "marks": 2,
     "text": "Selness: fares fell 10% despite higher prices, because of the plant closure and possibly the fare rise",
-    "accept": "Comment that the two causes cannot be separated"
+    "accept": "About 17,400 of the 24,000 lost trips were not by residents; comment that the two causes cannot be fully separated"
    },
    {
     "id": "sbl-t01-k6",
@@ -2089,7 +2340,7 @@
   ]
  },
  "sbl-t03": {
-  "model": "**Report to the board: financing the low-carbon vessel**\n\n**1. Option A: bank loan of $24m**\n\n*For.* It is quick and simple. Money could arrive within six weeks, ownership does not change and no council vote is needed. That matters because *Skua* is already causing breakdowns and hire costs.\n\n*Against.* Gearing would rise from 30% to 50% (42 ÷ 84), which breaks the 45% condition on our existing loans. Lenders could demand early repayment or tougher terms, so Option A is not available as it stands unless they agree to a change.\n\nInterest would treble to $2.16m. Operating profit was only $0.86m last year. Even if the vessel delivers the full $1.5m, profit would be $2.36m, leaving just $0.20m after interest and before any loan repayments. A single poor summer, or a delay to shore charging, would leave a loss. The bank must be paid in either case.\n\n**2. Option B: rights issue of $14m and loan of $10m**\n\n*For.* Gearing would be 33.3% (28 ÷ 84), comfortably inside the condition. This keeps some capacity to borrow for the next ageing vessel. Interest would be $1.32m. With the expected benefit, $1.04m would remain, which gives far more protection if fares or savings disappoint.\n\nIt would also show commitment from both owners, which may help if we later apply for grants.\n\n*Against.* It depends on two shareholders with different priorities. The council must vote to invest about $7.1m, and the May election could delay or reverse this. Brannick wants a plan for a 5% margin before it invests. If it does not take up its rights, its holding will fall, and disputes over the price could take up months. During a delay, *Skua* continues to burn fuel and break down.\n\n**3. Points that affect both options**\n\nThe $1.5m estimate comes from the architect and relies on charging points that we do not control. We should test the result if only half is achieved: operating profit of $1.61m would cover Option B's interest, but not Option A's.\n\nNeither option includes a grant. Any grant would reduce the amount needed, so enquiries should start now. Interest is normally deductible for tax, but with such low profits this benefit would be small.\n\n**4. Recommendation**\n\nI recommend **Option B**. Skarnholm's profit is too thin, and its income too seasonal, for a debt-only solution, and Option A breaks an existing condition.\n\nTo limit the risk of delay, the board should:\n\n- give Brannick a margin recovery plan and an independent share valuation by the end of April\n- brief all council groups before the election, so that support does not rest on one party\n- ask the bank for a commitment on the $10m that stays open until the council votes\n- confirm the dates for shore charging before ordering the vessel.",
+  "model": "**Report to the board: financing the low-carbon vessel**\n\n**1. Option A: bank loan of $24m**\n\n*For.* It is quick and simple. Money could arrive within six weeks, ownership does not change and no council vote is needed. That matters because *Skua* is already causing breakdowns and hire costs.\n\n*Against.* Gearing would rise from 30% to 50% (42 ÷ 84), which breaks the 45% condition on our existing loans. Lenders could demand early repayment or tougher terms, so Option A is not available as it stands unless they agree to a change.\n\nInterest would treble to $2.16m. Operating profit was only $0.86m last year. Even if the vessel delivers the full $1.5m, profit would be $2.36m, leaving just $0.20m after interest. Repaying $24m over 15 years needs about $1.6m a year in cash as well. Depreciation is not a cash cost, so profit understates the cash available, but the gap is wide enough to need a full cash forecast. A single poor summer, or a delay to shore charging, would leave a loss. The bank must be paid in either case.\n\n**2. Option B: rights issue of $14m and loan of $10m**\n\n*For.* Gearing would be 33.3% (28 ÷ 84), comfortably inside the condition. This keeps some capacity to borrow for the next ageing vessel. Interest would be $1.32m. With the expected benefit, $1.04m would remain. Repayments of about $0.67m a year on $10m fit within this, which gives far more protection if fares or savings disappoint.\n\nIt would also show commitment from both owners, which may help if we later apply for grants.\n\n*Against.* It depends on two shareholders with different priorities. The council must vote to invest about $7.1m, and the May election could delay or reverse this. Brannick wants a plan for a 5% margin before it invests. If it does not take up its rights, its holding will fall, and disputes over the price could take up months. During a delay, *Skua* continues to burn fuel and break down.\n\n**3. Points that affect both options**\n\nThe $1.5m estimate comes from the architect and relies on charging points that we do not control. We should test the result if only half is achieved: operating profit of $1.61m would cover Option B's interest, but not Option A's.\n\nNeither option includes a grant. Any grant would reduce the amount needed, so enquiries should start now. Interest is normally deductible for tax, but with such low profits this benefit would be small.\n\n**4. Recommendation**\n\nI recommend **Option B**. Skarnholm's profit is too thin, and its income too seasonal, for a debt-only solution, and Option A breaks an existing condition.\n\nTo limit the risk of delay, the board should:\n\n- give Brannick a margin recovery plan and an independent share valuation by the end of April\n- brief all council groups before the election, so that support does not rest on one party\n- ask the bank for a commitment on the $10m that stays open until the council votes\n- confirm the dates for shore charging before ordering the vessel.",
   "checklist": [
    {
     "id": "sbl-t03-k1",
@@ -2107,7 +2358,7 @@
     "id": "sbl-t03-k3",
     "marks": 2,
     "text": "Interest compared with profit: Option A leaves little or no protection ($2.36m against $2.16m)",
-    "accept": "Fixed payments against seasonal income"
+    "accept": "Repayments of about $1.6m a year for Option A against $0.67m for Option B; fixed payments against seasonal income"
    },
    {
     "id": "sbl-t03-k4",
@@ -2142,7 +2393,7 @@
   ]
  },
  "sbl-t04": {
-  "model": "**Briefing notes: shore charging project**\n**For:** Ingrid Solheim, chief executive\n\n**Why it matters now**\n\nThe chargers are forecast for 15 April, more than six weeks after the vessel arrives on 1 March. Without them the vessel cannot sail. Hiring a boat for about six and a half weeks at $45,000 a week would cost close to $0.3m, on top of the $0.7m overspend.\n\n**Recommended actions**\n\n**1. Appoint a sponsor this week.** The previous sponsor left in April and nobody has replaced her. As a result, reports go unanswered and decisions drift. The finance director or new operations director would suit, as either has the authority to secure funds and settle disputes. You should confirm the name in writing to the whole team.\n\n**2. Take the third charging point out of this phase.** It serves visiting yachts, not our vessel. It adds five weeks and $0.4m, and the yacht club has offered nothing. Removing it should bring completion back to about 11 March and remove more than half of the overspend. We could offer it as a later project if the club or harbour pays. The harbour master should hear this from you, with thanks for his support on the main scheme.\n\n**3. Set up change control.** The project manager agreed to the extra point because it \"seemed helpful\". From now on, each request should show its effect on scope, time and cost. The project manager may approve small changes within an agreed limit, and the sponsor decides on the rest.\n\n**4. Deal directly with the electricity company.** The cable is now likely to be the longest task. You or the sponsor should meet its senior manager within two weeks to agree a firm date, and ask whether weekend work or a temporary supply is possible. This is what could close the remaining gap to 1 March.\n\n**5. Write a short project initiation document.** The team is working without one, so people are \"asked for things by different people\". Four pages would be enough: objective, two chargers, milestones, budget, roles and reporting. The sponsor should approve it by the end of June.\n\n**6. Bring the risk log up to date and review it every fortnight.** The cable delay was known in January but never recorded, which cost five months in which we could have acted. The project manager owns the log, and each risk needs a named person and a response.\n\n**7. Prepare a fallback.** Even with these steps, the date is tight. We should ask the shipyard if delivery can move by two weeks, and get a quotation for a hired boat now, before the season begins.\n\n**Order of priority**\n\nActions 1, 2 and 4 protect the date and should start this week. The others stop the same problems from coming back. The project team is working hard: the fault lies in unclear roles, not effort.",
+  "model": "**Briefing notes: shore charging project**\n**For:** Ingrid Solheim, chief executive\n\n**Why it matters now**\n\nThe chargers are forecast for 15 April, more than six weeks after the vessel arrives on 1 March. Without them the vessel cannot sail. Hiring a boat for about six and a half weeks at $45,000 a week would cost close to $0.3m, on top of the $0.7m overspend.\n\n**Recommended actions**\n\n**1. Appoint a sponsor this week.** The previous sponsor left in April and nobody has replaced her. As a result, reports go unanswered and decisions drift. The finance director or new operations director would suit, as either has the authority to secure funds and settle disputes. You should confirm the name in writing to the whole team.\n\n**2. Take the third charging point out of this phase.** It serves visiting yachts, not our vessel. It adds five weeks and $0.4m, and the yacht club has offered nothing. Removing it should bring completion back to about 11 March and remove more than half of the overspend. We could offer it as a later project if the club or harbour pays. The harbour master should hear this from you, with thanks for his support on the main scheme.\n\n**3. Set up change control.** The project manager agreed to the extra point because it \"seemed helpful\". From now on, each request should show its effect on scope, time and cost. The project manager may approve small changes within an agreed limit, and the sponsor decides on the rest.\n\n**4. Deal directly with the electricity company.** The cable is now likely to be the longest task. You or the sponsor should meet its senior manager within two weeks to agree a firm date, and ask whether weekend work or a temporary supply is possible. This is what could close the remaining gap to 1 March.\n\n**5. Write a short project initiation document.** The team is working without one, so people are \"asked for things by different people\". Four pages would be enough: objective, two chargers, milestones, budget, roles and reporting. The sponsor should approve it by the end of June.\n\n**6. Bring the risk log up to date and review it every fortnight.** The cable delay was known in January but never recorded, which cost five months in which we could have acted. The project manager owns the log, and each risk needs a named person and a response.\n\n**7. Prepare a fallback.** Even with these steps, the date is tight. We should ask the shipyard if delivery can move by two weeks, and get a quotation for a hired boat now.\n\n**Order of priority**\n\nActions 1, 2 and 4 protect the date and should start this week. The others stop the same problems from coming back. The project team is working hard: the fault lies in unclear roles, not effort.",
   "checklist": [
    {
     "id": "sbl-t04-k1",
@@ -2283,7 +2534,7 @@
   ]
  },
  "sbl-t07": {
-  "model": "**To:** Dr Miriam Oduya\n**Subject:** EarScan: questions before we commit\n\nDear Miriam\n\nSamuel is right to look at this technology. We have 11 vacancies and patients wait 19 days, so a tool that saves audiologists time could be valuable. However, several claims do not yet support a launch in all 38 clinics.\n\n**\"96% accurate.\"** The test covered people aged 18 to 60. Our average patient is 71, and older patients may have more complex hearing loss. The figure may not hold for them. It also shows only that the tool agreed with an audiologist's reading, not that patients heard better. With returns already at 11%, the second question is the one that matters.\n\n**\"We can halve the number of audiologists and save $3.5m.\"** The arithmetic is roughly right: 63 posts at $56,000 is about $3.5m. The assumption behind it is not. The Hearing Council requires a registered audiologist to be responsible for each recommendation. A clinic that uses the tool saves about ten minutes for each patient, which is useful but far from half a job. We are also short of staff already. The figure leaves out the $600,000 yearly fee and any redundancy cost.\n\n**\"200 clinics love it.\"** Most use it as a second opinion, not to replace staff. Of the two that our clinical manager contacted, one has stopped because of faults. Two is a small sample, so we should speak to more.\n\n**\"It learns which models earn us the most.\"** This concerns me greatly. A tool that steers patients towards profitable models conflicts with our promise of honest advice. After nine upheld complaints last year, it could also threaten our licence. This feature should be switched off, and we should be able to prove it.\n\n**\"We do not need to tell patients.\"** The rules say that we must. Most of our patients come through personal recommendation, so discovering this later could do lasting damage. The claim that patients trust a computer more than a person has no evidence behind it.\n\n**The Friday deadline.** A 15% discount is worth $90,000 a year. That is small beside the cost of a poor decision, and deadlines like this are a common sales method.\n\n**A way forward.** I suggest a three-month trial in three clinics, with the tool as a second opinion only. We would tell patients, ask for their consent, and compare recommendations, returns and time saved. Before it starts, we need an answer on where data is stored and who can see it. The results would give you a sound basis for a wider decision.\n\nKind regards\nAdviser",
+  "model": "**To:** Dr Miriam Oduya\n**Subject:** EarScan: why we should test it before we commit\n\nDear Miriam\n\nSamuel is right to look at this technology. We have 11 vacancies and patients wait 19 days, so a tool that saves audiologists time could be valuable. However, several claims do not yet support a launch in all 38 clinics.\n\n**\"96% accurate.\"** The test covered people aged 18 to 60. Our average patient is 71, and older patients may have more complex hearing loss. The figure may not hold for them. It also shows only that the tool agreed with an audiologist's reading, not that patients heard better. With returns already at 11%, the second question is the one that matters.\n\n**\"We can halve the number of audiologists and save $3.5m.\"** The arithmetic is roughly right: 63 posts at $56,000 is about $3.5m. The assumption behind it is not. The Hearing Council requires a registered audiologist to be responsible for each recommendation. A clinic that uses the tool saves about ten minutes for each patient, which is useful but far from half a job. We are also short of staff already. The figure leaves out the $600,000 yearly fee and any redundancy cost.\n\n**\"200 clinics love it.\"** Most use it as a second opinion, not to replace staff. Of the two that our clinical manager contacted, one has stopped because of faults. Two is a small sample, so we should speak to more.\n\n**\"It learns which models earn us the most.\"** This concerns me greatly. A tool that steers patients towards profitable models conflicts with our promise of honest advice. After nine upheld complaints last year, it could also threaten our licence. This feature should be switched off, and we should be able to prove it.\n\n**\"We do not need to tell patients.\"** The rules say that we must. Most of our patients come through personal recommendation, so discovering this later could do lasting damage. The claim that patients trust a computer more than a person has no evidence behind it.\n\n**The Friday deadline.** A 15% discount is worth $90,000 a year. That is small beside the cost of a poor decision, and deadlines like this are a common sales method.\n\n**A way forward.** I suggest a three-month trial in three clinics, with the tool as a second opinion only. We would tell patients, ask for their consent, and compare recommendations, returns and time saved. Before it starts, we need an answer on where data is stored and who can see it. The results would give you a sound basis for a wider decision.\n\nKind regards\nAdviser",
   "checklist": [
    {
     "id": "sbl-t07-k1",
@@ -2383,7 +2634,7 @@
   ]
  },
  "sbl-t09": {
-  "model": "**Report to the audit committee: internal control at Marsh Lane**\n\nI have placed the weaknesses in order of importance. The first three could each allow another false certificate, which could close a laboratory that earns $11m a year.\n\n**1. One person tests, records and certifies (critical)**\n\nAn analyst can type any result and send the certificate without another person's involvement. This is how the March 20X6 case happened, and it could happen again tomorrow. *Recommendation:* a second qualified person should approve each certificate before release. The system should not allow the same user to do both.\n\n**2. The supervisor's signature means nothing (critical)**\n\nSignatures are added automatically, and the supervisor has not seen most certificates. Customers and the Regulator are told that a check took place when it did not. That is misleading, as well as weak. *Recommendation:* switch off automatic signatures now. With 22 analysts for each supervisor, checking everything is unrealistic. Approve in person all failed, unusual and high-risk results, and release other results only after the second check above. Reduce each supervisor's team to about 12.\n\n**3. Machine readings are not compared with typed results (critical)**\n\nThe machine holds the evidence that would reveal an invented or mistyped result, but nobody uses it. *Recommendation:* transfer readings directly to the certificate system. Until then, compare a random sample of 5% each day, with differences reported to the laboratory manager.\n\n**4. Samples can be mixed up (high)**\n\nIn one week 23 of 900 labels, about 2.6%, could not be read, and staff guessed. A clean result might be sent to the owner of unsafe water. *Recommendation:* print barcode labels before collection and scan them at each stage. Reject any sample that cannot be identified, and collect it again.\n\n**5. Samples wait, unprotected and untimed (high)**\n\nSome tests are valid only within 24 hours, but no arrival time is recorded, so late tests cannot be found. Bottles in an open corridor could also be damaged or changed. *Recommendation:* scan the arrival time, store bottles in a locked and cooled room, and show the remaining time on the analysts' work list.\n\n**6. Failed results depend on a phone call (high)**\n\nThere is no list of failures, so a missed call would leave people drinking unsafe water and Tarnbeck unable to prove what it did. *Recommendation:* the system should alert the customer and supervisor at once and record the customer's reply. The manager should review open failures daily.\n\n**7. Targets reward speed, and people stay silent (high)**\n\nThe target rose by about 40%, from 32 to 45 samples a day, and staff admit to short cuts that they \"learn not to mention\". This control environment undermines every other control. *Recommendation:* set targets with analysts on the basis of tested timings, measure accuracy as well as volume, and open a confidential channel for concerns, overseen by this committee.\n\n**8. Managers receive the wrong information (medium)**\n\nHead office sees volume and cost, but not errors. Eleven complaints in a quarter were settled one by one, so nobody looked for a common cause. *Recommendation:* add repeat tests, late samples, unreadable labels and complaints to the weekly report, and send this committee a quarterly summary.\n\n**Timing.** Recommendations 1 and 2 need little money and should start this month. The rest should be in place, with evidence that they work, before the inspection in May.",
+  "model": "**Report to the audit committee: internal control at Marsh Lane**\n\nI have placed the weaknesses in order of importance. The first three could each allow another false certificate, which could close a laboratory that earns $11m a year.\n\n**1. One person tests, records and certifies (critical)**\n\nAn analyst can type any result and send the certificate without another person's involvement. This is how the March 20X6 case happened, and it could happen again tomorrow. *Recommendation:* a second qualified person should approve each certificate before release. The system should not allow the same user to do both.\n\n**2. The supervisor's signature means nothing (critical)**\n\nSignatures are added automatically, and the supervisor has not seen most certificates. Customers and the Regulator are told that a check took place when it did not. That is misleading, as well as weak. *Recommendation:* switch off automatic signatures now. With 22 analysts for each supervisor, checking everything is unrealistic. Approve in person all failed, unusual and high-risk results, and release other results only after the second check above. Reduce each supervisor's team to about 12.\n\n**3. Machine readings are not compared with typed results (critical)**\n\nThe machine holds the evidence that would reveal an invented or mistyped result, but nobody uses it. *Recommendation:* transfer readings directly to the certificate system. Until then, compare a random sample of 5% each day, with differences reported to the laboratory manager.\n\n**4. Samples can be mixed up (high)**\n\nIn one week 23 of 900 labels, about 2.6%, could not be read, and staff guessed. A clean result might be sent to the owner of unsafe water. *Recommendation:* print barcode labels before collection and scan them at each stage. Reject any sample that cannot be identified, and collect it again.\n\n**5. Samples wait, unprotected and untimed (high)**\n\nSome tests are valid only within 24 hours, but no arrival time is recorded, so late tests cannot be found. Bottles in an open corridor could also be damaged or changed. *Recommendation:* scan the arrival time, store bottles in a locked and cooled room, and show the remaining time on the analysts' work list.\n\n**6. Failed results depend on a phone call (high)**\n\nThere is no list of failures, so a missed call would leave people drinking unsafe water and Tarnbeck unable to prove what it did. *Recommendation:* the system should alert the customer and supervisor at once and record the customer's reply. The manager should review open failures daily.\n\n**7. Targets reward speed, and people stay silent (high)**\n\nThe target rose by about 40%, from 32 to 45 samples a day, and staff admit to short cuts that they \"learn not to mention\". This control environment undermines every other control. *Recommendation:* set targets with analysts on the basis of tested timings, measure accuracy as well as volume, and open a confidential channel for concerns, overseen by this committee.\n\n**8. Managers receive the wrong information (medium)**\n\nHead office sees volume and cost, but not errors. Eleven complaints in a quarter were settled one by one, so nobody looked for a common cause. *Recommendation:* add repeat tests, late samples, unreadable labels and complaints to the weekly report, and send this committee a quarterly summary.\n\n**Timing.** Switching off the automatic signature costs nothing and should happen now. The second check and smaller teams need more qualified staff at a time when analysts are leaving, so a costed plan should come to this committee next month. The rest should be in place, with evidence that they work, before the inspection in May.",
   "checklist": [
    {
     "id": "sbl-t09-k1",
@@ -2660,7 +2911,7 @@
   ]
  },
  "sbl-m1-1b": {
-  "model": "**To:** Helena Voss\n**Subject:** Growth director's proposal on marketing\n\nDear Helena\n\nJonas's team did attract a record number of families, and he is right that Tuckley's interest is a real threat. However, I do not think that the evidence supports doubling the budget.\n\n**\"We added 40,000 new subscribers.\"** This is true but incomplete. 23,000 families left, so the net gain was 17,000. The board should judge growth on families who stay.\n\n**\"At this rate we will pass 150,000 by December.\"** At last year's net rate we would reach about 109,000. To reach 150,000 we would need 58,000 net additions, over three times as many as in 20X7.\n\n**\"Every extra dollar brings families in.\"** Marketing rose by 75%, but new subscribers rose by 43%. Each new family cost about $53 to win, against $43 before. Returns are falling, so another $2.1m is likely to bring fewer families for each dollar.\n\n**\"Do not look at the loss.\"** Some digital firms can lose money for years because they have large cash reserves and low costs for each new customer. We have neither. Every new family needs clothes, cleaning and delivery. We ended the year with $0.2m in cash. The extra $2.1m is more than our cash and unused overdraft together, at $1.2m.\n\n**\"There is nothing that we can do about people leaving\", and lateness \"makes no difference\".** No evidence is given for either claim. The number leaving rose in the same year that on-time exchanges fell from 91% to 78%. This does not prove a cause, but it deserves investigation before we dismiss it.\n\n**\"Four parents would sign up tomorrow.\"** Four parents at one school cannot represent 1.4 million children's families, and it costs nothing to say yes to a free offer. A three-month free period would also give away $45 for each child, and could increase the number of clothes that never come back, which cost us $0.6m last year.\n\n**Suggested way forward.** I recommend that the board does not approve the increase at this meeting. Instead it could ask Jonas to:\n\n- survey families who left, and compare the leaving rate of those who took the free month with others\n- test a small offer that rewards staying, such as a free sixth month, in 20 schools\n- return in April with results and a cash forecast agreed with Priya.\n\nThis keeps his energy focused on growth that lasts.\n\nKind regards\nSenior business analyst",
+  "model": "**To:** Helena Voss\n**Subject:** Growth director's proposal on marketing\n\nDear Helena\n\nJonas's team did attract a record number of families, and he is right that Tuckley's interest is a real threat. However, I do not think that the evidence supports doubling the budget.\n\n**\"We added 40,000 new subscribers.\"** This is true but incomplete. 23,000 families left, so the net gain was 17,000. The board should judge growth on families who stay.\n\n**\"At this rate we will pass 150,000 by December.\"** At last year's net rate we would reach about 109,000. To reach 150,000 we would need 58,000 net additions, over three times as many as in 20X7.\n\n**\"Every extra dollar brings families in.\"** Marketing rose by 75%, but new subscribers rose by 43%. Each new family cost about $53 to win, against $43 before. Returns are falling, so another $2.1m is likely to bring fewer families for each dollar.\n\n**\"Do not look at the loss.\"** Some digital firms can lose money for years because they have large cash reserves and low costs for each new customer. We have neither. Every new family needs clothes, cleaning and delivery. We ended the year with $0.2m in cash. The extra $2.1m is more than our cash and unused overdraft together, at $1.2m.\n\n**\"There is nothing that we can do about people leaving\", and lateness \"makes no difference\".** No evidence is given for either claim. The number leaving rose in the same year that on-time exchanges fell from 91% to 78%. This does not prove a cause, but it deserves investigation before we dismiss it.\n\n**\"Four parents would sign up tomorrow.\"** Four parents at one school cannot represent 1.4 million children's families, and it costs nothing to say yes to a free offer. A three-month free period would also give away $45 for each child, and could increase the number of clothes that never come back, which cost us $0.6m last year.\n\n**Suggested way forward.** I recommend that the board does not approve the increase at this meeting. Instead it could ask Jonas to:\n\n- survey families who left, and compare the leaving rate of those who took the free month with others\n- test a small offer that rewards staying, such as a free third month, in 20 schools\n- return in June with results and a cash forecast agreed with Priya.\n\nThis keeps his energy focused on growth that lasts.\n\nKind regards\nSenior business analyst",
   "checklist": [
    {
     "id": "sbl-m1-1b-k1",
@@ -2701,7 +2952,7 @@
   ]
  },
  "sbl-m1-2a": {
-  "model": "**Report to the board: ReWear Threads and Tuckley**\n\n**1. Buying ReWear Threads**\n\n*Benefits*\n\n**Scale and reach.** We would add 38,000 subscribers at once, giving 130,000 in total against the aim of 150,000. ReWear is strong in the north, where we are weak, and a rival would disappear.\n\n**Laundry capacity.** Our laundry is 94% full and late exchanges are a serious problem. ReWear's modern laundry is only 55% used, so it could remove this limit without the cost of a new building.\n\n*Problems*\n\n**We may be buying customers who are leaving.** 41% of its subscribers left last year, compared with about 31% of ours. If that continued, about 15,600 would go within a year.\n\n**The price depends on unproved savings.** ReWear earns $0.3m, so at $4.5m the price is 15 years of present profit. With the $0.7m of savings it would be 4.5 years, but the estimate comes from the seller, who wants a sale. It also leaves out the extra cost of moving clothes 280 km, redundancy payments and new systems. That distance could make exchanges slower, not faster.\n\n**It damages what makes us different.** Most of the savings come from closing the laundry and mending room and removing 70 jobs. The menders are part of our identity with schools. Callum opposes this, and employees own 15% of the company.\n\n**Control.** Greenlea's share would rise to about 45%, and the founders' combined share would fall from 60% to about 44%. They would lose their majority. Edmund has properly declared this interest, and he should not vote on the proposal.\n\n**Integration.** The two stock systems cannot exchange data, and ReWear's founder would leave at once with his knowledge. We are already struggling to run one warehouse well.\n\n**2. Joint venture with Tuckley**\n\n*Benefits*\n\n**Convenience for families.** Collection and return in 600 stores could reduce late exchanges and unreturned clothes, two of our largest problems. Rosa says that schools would welcome this.\n\n**Lower cost and shared risk.** We would invest $1.0m, less than a quarter of ReWear's price, and our ownership would not change. However, borrowing would raise debt from $3.6m to $4.6m when we are making a loss.\n\n**It turns a threat into a partner.** Tuckley is interested in rental and could enter alone. Working together may delay this and give us access to far more families.\n\n*Problems*\n\n**Tuckley could learn from us, then take over.** It would hold the customer data and could buy our half at a price not yet agreed. After four years we might have trained our strongest competitor.\n\n**The estimate is uncertain.** 40,000 subscribers is based on sales of new uniforms, but renting is a different habit. Tuckley will also still sell cheap uniforms on the next shelf.\n\n**Capacity.** With the laundry 94% full, we could not clean clothes for 40,000 more children. Service to present families would fall further. The fee must pay for new capacity.\n\n**Reputation.** Schools will ask about the factory report. Tuckley has changed its supplier, but our name would appear beside its own, and our purpose is \"dignity\".\n\n**3. Recommendation**\n\nI recommend the **joint venture with Tuckley, but only on revised terms**. It addresses the convenience and return problems, costs less and can be reversed. ReWear offers laundry capacity, but at the price of control, identity and a difficult merger that we are not ready to manage.\n\nBefore signing, the board should require:\n\n- joint ownership of customer data\n- removal of Tuckley's right to buy, or a price set by an independent valuer\n- a pilot in 30 stores for one school year before any wider launch\n- a laundry fee that covers extra capacity, perhaps rented from ReWear\n- yearly independent checks on factories that supply the venture.\n\nIf Tuckley refuses the first two, we should not proceed.",
+  "model": "**Report to the board: ReWear Threads and Tuckley**\n\n**1. Buying ReWear Threads**\n\n*Benefits*\n\n**Scale and reach.** We would add 38,000 subscribers at once, giving 130,000 in total against the aim of 150,000. ReWear is strong in the north, where we are weak, and a rival would disappear.\n\n**Laundry capacity.** Our laundry is 94% full and late exchanges are a serious problem. ReWear's modern laundry is only 28% used, so it could remove this limit without the cost of a new building. Serving both companies' subscribers would fill about 96% of it, though, which leaves little room for later growth.\n\n*Problems*\n\n**We may be buying customers who are leaving.** 41% of its subscribers left last year, compared with about 31% of ours. If that continued, about 15,600 would go within a year.\n\n**The price depends on unproved savings.** ReWear earns $0.3m, so at $4.5m the price is 15 years of present profit. With the $0.7m of savings it would be 4.5 years, but the estimate comes from the seller, who wants a sale. It also leaves out the extra cost of moving clothes 280 km, redundancy payments and new systems. That distance could make exchanges slower, not faster.\n\n**It damages what makes us different.** Most of the savings come from closing the laundry and mending room and removing 70 jobs. The menders are part of our identity with schools. Callum opposes this, and employees own 15% of the company.\n\n**Control.** Greenlea's share would rise to about 45%, and the founders' combined share would fall from 60% to about 44%. They would lose their majority. Edmund has properly declared this interest, and he should not vote on the proposal.\n\n**Integration.** The two stock systems cannot exchange data, and ReWear's founder would leave at once with his knowledge. We are already struggling to run one warehouse well.\n\n**2. Joint venture with Tuckley**\n\n*Benefits*\n\n**Convenience for families.** Collection and return in 600 stores could reduce late exchanges and unreturned clothes, two of our largest problems. Rosa says that schools would welcome this.\n\n**Lower cost and shared risk.** We would invest $1.0m, less than a quarter of ReWear's price, and our ownership would not change. However, borrowing would raise debt from $3.6m to $4.6m when we are making a loss.\n\n**It turns a threat into a partner.** Tuckley is interested in rental and could enter alone. Working together may delay this and give us access to far more families.\n\n*Problems*\n\n**Tuckley could learn from us, then take over.** It would hold the customer data and could buy our half at a price not yet agreed. After four years we might have trained our strongest competitor.\n\n**The estimate is uncertain.** 40,000 subscribers is based on sales of new uniforms, but renting is a different habit. Tuckley will also still sell cheap uniforms on the next shelf.\n\n**Capacity.** With the laundry 94% full, we could not clean clothes for 40,000 more children. Service to present families would fall further. The fee must pay for new capacity.\n\n**Reputation.** Schools will ask about the factory report. Tuckley has changed its supplier, but our name would appear beside its own, and our purpose is \"dignity\".\n\n**3. Recommendation**\n\nI recommend the **joint venture with Tuckley, but only on revised terms**. It addresses the convenience and return problems, costs less and can be reversed. ReWear offers laundry capacity, but at the price of control, identity and a difficult merger that we are not ready to manage.\n\nBefore signing, the board should require:\n\n- joint ownership of customer data\n- removal of Tuckley's right to buy, or a price set by an independent valuer\n- a pilot in 30 stores for one school year before any wider launch\n- a laundry fee that covers extra capacity, perhaps rented from ReWear\n- yearly independent checks on factories that supply the venture.\n\nIf Tuckley refuses the first two, we should not proceed.",
   "checklist": [
    {
     "id": "sbl-m1-2a-k1",
@@ -2713,7 +2964,7 @@
     "id": "sbl-m1-2a-k2",
     "marks": 2,
     "text": "ReWear: laundry capacity could help with late exchanges, but distance matters",
-    "accept": "55% used; 280 km"
+    "accept": "28% used, or about 96% with both companies; 280 km"
    },
    {
     "id": "sbl-m1-2a-k3",
@@ -2819,7 +3070,7 @@
   ]
  },
  "sbl-m1-3b": {
-  "model": "**SLIDE 1: Your four questions, answered**\n\n- **Factories:** two suppliers checked; one passed, one has work to do\n- **Data:** used for uniform rental and nothing else\n- **Dignity:** no one can see who receives a free uniform\n- **Proof:** we will share our figures with you every year\n\n**Notes to slide 1**\n\n*Opening.* Thank you for writing so directly. You represent 85 schools that have helped to build this service, and you have a right to clear answers.\n\n*Factories.* The newspaper report was about a factory that Tuckley stopped using in 20X6. An independent body visited its two present suppliers in February. One passed. The other must correct its records of overtime by September. I am not going to tell you that everything is perfect. I will send you the result in September. If the supplier fails, we will ask Tuckley to replace it for our clothes.\n\n*Data.* The agreement allows children's details to be used only for renting uniforms. The grocery business cannot see them. We are also strengthening our own systems this summer and removing old records. We will send each school a one-page summary that you can share with parents.\n\n*Dignity.* This matters to me more than anything. I started Pellimor because children missed school without a clean uniform. Free uniforms come to your office in the same bag as every other order. In a store, each family shows the same kind of code, and staff cannot see who pays. If you hear of any family who felt embarrassed, please call me.\n\n**SLIDE 2: What renting does for children and the planet**\n\n| One blazer, four children | Carbon dioxide |\n|---|---|\n| Buying four new blazers | 36 kg |\n| Renting one blazer four times | 17 kg |\n\n- 4,600 free uniforms last year\n- Next goal: six children for each garment\n\n**Notes to slide 2**\n\n*The figures.* Making a new blazer uses about 9 kg of carbon dioxide, so four use 36 kg. One rented blazer uses 9 kg to make, plus about 2 kg each time for cleaning and delivery: 17 kg in total. That is roughly half. These are estimates, and they assume that each family would otherwise buy new. A second-hand blazer from a friend may be better still, and we support your second-hand sales.\n\n*Where we fall short.* On average, each garment was rented 3.6 times last year, not four or more. Our aim is six. More places to return clothes should help, which is one reason for the Tuckley pilot. In its first six weeks, 91% of store exchanges were on time. For the company as a whole it was 78% last year, which was not good enough.\n\n*For families.* We provided 4,600 free uniforms last year, one for every 20 paying families. Families who rent can also change size without a new bill each time. Our menders in Orrin have skilled local jobs because clothes are repaired and not thrown away.\n\n*What we ask.* Please continue with us through the pilot. We invite two head teachers to join a small group that will see the factory results, data checks and carbon figures before anybody else. If we do not keep these promises, you will be the first to know.",
+  "model": "**SLIDE 1: Your four questions, answered**\n\n- **Factories:** two suppliers checked; one passed, one has work to do\n- **Data:** used for uniform rental and nothing else\n- **Dignity:** store staff cannot tell who receives a free uniform\n- **Proof:** we will share our figures with you every year\n\n**Notes to slide 1**\n\n*Opening.* Thank you for writing so directly. You represent 85 schools that have helped to build this service, and you have a right to clear answers.\n\n*Factories.* The newspaper report was about a factory that Tuckley stopped using in 20X6. An independent body visited its two present suppliers in February. One passed. The other must correct its records of overtime by September. I am not going to tell you that everything is perfect. I will send you the result in September. If the supplier fails, we will ask Tuckley to replace it for our clothes.\n\n*Data.* The agreement allows children's details to be used only for renting uniforms. The grocery business cannot see them. We are also strengthening our own systems this summer and removing old records. We will send each school a one-page summary that you can share with parents.\n\n*Dignity.* This matters to me more than anything. I started Pellimor because children missed school without a clean uniform. Free uniforms come to your office in the same bag as every other order. In a store, each family shows the same kind of code, and staff cannot see who pays. If you hear of any family who felt embarrassed, please call me.\n\n**SLIDE 2: What renting does for children and the planet**\n\n| One blazer, four children | Carbon dioxide |\n|---|---|\n| Buying four new blazers | 36 kg |\n| Renting one blazer four times | 17 kg |\n\n- 4,600 free uniforms last year\n- Next goal: six children for each garment\n\n**Notes to slide 2**\n\n*The figures.* Making a new blazer uses about 9 kg of carbon dioxide, so four use 36 kg. One rented blazer uses 9 kg to make, plus about 2 kg each time for cleaning and delivery: 17 kg in total. That is roughly half. These are estimates, and they assume that each family would otherwise buy new. A second-hand blazer from a friend may be better still, and we support your second-hand sales.\n\n*Where we fall short.* On average, each garment was rented 3.6 times last year, not four or more. Our aim is six. More places to return clothes should help, which is one reason for the Tuckley pilot. In its first six weeks, 91% of store exchanges were on time. For the company as a whole it was 78% last year, which was not good enough.\n\n*For families.* We provided 4,600 free uniforms last year, one for every 20 paying families. Families who rent can also change size without a new bill each time. Our menders in Orrin have skilled local jobs because clothes are repaired and not thrown away.\n\n*What we ask.* Please continue with us through the pilot. We invite two head teachers to join a small group that will see the factory results, data checks and carbon figures before anybody else. If we do not keep these promises, you will be the first to know.",
   "checklist": [
    {
     "id": "sbl-m1-3b-k1",

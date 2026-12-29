@@ -4,7 +4,7 @@
 const DAY = 864e5, $app = document.getElementById('app');
 function h(sel, props, ...kids) {
   const [tag, ...cls] = sel.split('.'); const el = document.createElement(tag || 'div'); if (cls.length) el.className = cls.join(' ');
-  if (props && (typeof props !== 'object' || props instanceof Node || Array.isArray(props))) { kids.unshift(props); props = null; }
+  if (props != null && (typeof props !== 'object' || props instanceof Node || Array.isArray(props))) { kids.unshift(props); props = null; }
   for (const k in props || {}) { const v = props[k]; if (v == null || v === false) continue; if (k.startsWith('on')) el.addEventListener(k.slice(2), v); else if (k === 'value' || k === 'checked' || k === 'disabled') el[k] = v; else el.setAttribute(k, v === true ? '' : v); }
   const add = c => { if (Array.isArray(c)) c.forEach(add); else if (c != null && c !== false) el.append(c); }; kids.forEach(add); return el;
 }
@@ -21,7 +21,7 @@ function shuffled(a, seed) { const r = rng(seed); a = a.slice(); for (let i = a.
 const curl = s => s.replace(/(^|[\s(\[*—–-])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[“])'/g, '$1‘').replace(/'/g, '’');
 function inline(s) { s = curl(s); const out = []; const re = /\*\*(.+?)\*\*|\*(.+?)\*/g; let i = 0, m; while ((m = re.exec(s))) { if (m.index > i) out.push(s.slice(i, m.index)); out.push(m[1] ? h('strong', ...inline(m[1])) : h('em', m[2])); i = re.lastIndex; } if (i < s.length) out.push(s.slice(i)); return out; }
 const isNum = s => /^[(−–\-$]*\d[\d,.]*\s?(%|m|kg)?\)?$/.test(s.replace(/\*/g, ''));
-function md(text, label) {
+function md(text, label, head3 = 'h3') {
   const root = h('div.md'); const L = text.split('\n'); let i = 0;
   while (i < L.length) {
     const l = L[i];
@@ -32,7 +32,7 @@ function md(text, label) {
       root.append(h('div.tw', { tabindex: 0, role: 'region', 'aria-label': label ? 'Table: ' + label : 'Table' }, h('table',
         h('thead', h('tr', head.map((c, k) => c ? h('th' + (right[k] ? '.r' : ''), { scope: 'col' }, inline(c)) : h('td')))),
         h('tbody', bodyRows.map(r => h('tr', r.map((c, k) => k ? h('td' + (right[k] ? '.r' : ''), inline(c)) : h('th', { scope: 'row' }, inline(c)))))))));
-    } else if (l.startsWith('### ')) { root.append(h('h3', inline(l.slice(4)))); i++; }
+    } else if (l.startsWith('### ')) { root.append(h(head3, inline(l.slice(4)))); i++; }
     else if (/^- /.test(l)) { const ul = h('ul'); while (i < L.length && /^- /.test(L[i])) ul.append(h('li', inline(L[i++].slice(2)))); root.append(ul); }
     else if (/^\d+\. /.test(l)) { const ol = h('ol', { start: parseInt(l, 10) }); while (i < L.length && /^\d+\. /.test(L[i])) ol.append(h('li', inline(L[i++].replace(/^\d+\. /, '')))); root.append(ol); }
     else { const p = h('p'); let first = true; while (i < L.length && L[i].trim() && !/^(\||### |- |\d+\. )/.test(L[i])) { if (!first) p.append(h('br')); p.append(...inline(L[i++])); first = false; } root.append(p); }
@@ -45,7 +45,7 @@ const KEY = 'acca-practice:v1', VERSION = 1; let blocked = false;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {}, arr = x => Array.isArray(x) ? x : [], nn = (x, d = 0) => Number.isFinite(x) ? Math.max(0, x) : d, st = (x, max = 60000) => typeof x === 'string' ? x.slice(0, max) : '';
 const REASONS = { knowledge: 'Did not know it', misread: 'Misread the requirement', application: 'Did not apply it to the case', calculation: 'Calculation slip', time: 'Ran out of time' };
 function clean(raw) {
-  raw = obj(raw); const s = obj(raw.settings), out = { v: VERSION, settings: { theme: ['light', 'dark'].includes(s.theme) ? s.theme : 'auto', exam: EXAMS[s.exam] ? s.exam : Object.keys(EXAMS)[0], sitting: st(s.sitting, 20), date: /^\d{4}-\d\d-\d\d$/.test(s.date) ? s.date : '' }, exams: {} };
+  raw = obj(raw); const s = obj(raw.settings), out = { v: VERSION, epoch: nn(raw.epoch), settings: { theme: ['light', 'dark'].includes(s.theme) ? s.theme : 'auto', exam: EXAMS[s.exam] ? s.exam : Object.keys(EXAMS)[0], sitting: st(s.sitting, 20), date: /^\d{4}-\d\d-\d\d$/.test(s.date) ? s.date : '' }, exams: {} };
   for (const e in EXAMS) {
     const X = EXAMS[e], r = obj(obj(raw.exams)[e]), o = out.exams[e] = { cards: {}, q: {}, log: [], session: null, daily: null, tasks: {}, mocks: {} };
     const cid = new Set(X.cards.map(c => c.id)), qid = new Set(X.questions.map(q => q.id));
@@ -54,7 +54,7 @@ function clean(raw) {
     o.log = arr(r.log).filter(x => qid.has(obj(x).q)).slice(-500).map(x => ({ q: x.q, t: nn(x.t), why: REASONS[x.why] ? x.why : '' }));
     const ses = obj(r.session), ids = arr(ses.ids).filter(x => qid.has(x)); if (ids.length) { o.session = { kind: st(ses.kind, 20), title: st(ses.title, 120), ids, i: Math.min(nn(ses.i), ids.length), res: {} }; for (const k of ids) if (typeof obj(ses.res)[k] === 'boolean') o.session.res[k] = ses.res[k]; }
     const d = obj(r.daily); if (typeof d.date === 'string') o.daily = { date: st(d.date, 10), done: !!d.done };
-    const work = (v, K) => { v = obj(v); const w = { text: st(v.text), secs: nn(v.secs), hints: nn(v.hints), open: !!v.open, checks: {}, band: Number.isFinite(v.band) ? v.band : null, saved: !!v.saved, history: arr(v.history).slice(-30).map(x => ({ t: nn(obj(x).t), tech: nn(obj(x).tech), skill: nn(obj(x).skill), secs: nn(obj(x).secs) })) }; for (const k of K.checklist) if (Number.isFinite(obj(v.checks)[k.id])) w.checks[k.id] = Math.min(k.marks, nn(v.checks[k.id])); return w; };
+    const work = (v, K) => { v = obj(v); const w = { text: st(v.text), ...(st(v.other) ? { other: st(v.other) } : {}), ...(Object.keys(obj(v.vc)).length ? { vc: Object.fromEntries(Object.entries(v.vc).filter(([, n]) => Number.isFinite(n)).slice(-8)) } : {}), secs: nn(v.secs), hints: nn(v.hints), open: !!v.open, checks: {}, band: Number.isFinite(v.band) ? v.band : null, saved: !!v.saved, history: arr(v.history).slice(-30).map(x => ({ t: nn(obj(x).t), tech: nn(obj(x).tech), skill: nn(obj(x).skill), secs: nn(obj(x).secs) })) }; for (const k of K.checklist) if (Number.isFinite(obj(v.checks)[k.id])) w.checks[k.id] = Math.min(k.marks, nn(v.checks[k.id])); return w; };
     for (const t of X.tasks) if (obj(r.tasks)[t.id]) o.tasks[t.id] = work(r.tasks[t.id], t);
     for (const m of X.mocks) if (obj(r.mocks)[m.id]) { const v = obj(r.mocks[m.id]); const mo = o.mocks[m.id] = { status: ['new', 'running', 'marking', 'done'].includes(v.status) ? v.status : 'new', secs: nn(v.secs), task: Math.min(3, nn(v.task, 1)) || 1, parts: {}, history: arr(v.history).slice(-20).map(x => ({ t: nn(obj(x).t), total: nn(obj(x).total), secs: nn(obj(x).secs) })) }; for (const p of m.parts) mo.parts[p.id] = work(obj(v.parts)[p.id], p); }
   }
@@ -62,15 +62,73 @@ function clean(raw) {
 }
 const EXAMS = window.EXAMS;
 function load() { try { const t = localStorage.getItem(KEY); return clean(t ? JSON.parse(t) : {}); } catch (e) { if (!(e instanceof SyntaxError)) blocked = true; return clean({}); } }
-let S = load();
+let S = load(); let base = JSON.stringify(S); // what this tab last read or wrote
 try { localStorage.setItem(KEY + ':test', '1'); localStorage.removeItem(KEY + ':test'); } catch (e) { blocked = true; }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { if (!blocked) { blocked = true; banner(); } } }
-addEventListener('storage', e => { if (e.key === KEY && !ticker) S = load(); });
+/* Several tabs may be open. Before each write, read the store again and merge it three ways: base (what this tab
+ * last saw), mine (S) and theirs (the store), so that tabs do not erase each other.
+ * S is changed in place, because open pages hold references into it. */
+const same = (a, b) => { if (a === b) return true; if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false; const k = Object.keys(a); return k.length === Object.keys(b).length && k.every(x => x in b && same(a[x], b[x])); };
+const copy = x => x === undefined ? undefined : JSON.parse(JSON.stringify(x)), plain = x => !!x && typeof x === 'object' && !Array.isArray(x);
+const EVENTS = { log: x => x.q + '|' + x.t, history: x => String(x.t) }, RECORDS = ['q', 'cards', 'tasks', 'mocks', 'parts'];
+/* Typed text carries a count of the edits made by each tab, so a tab can see whether another version was
+ * written with knowledge of its own words. If not, both versions are kept: one as text, one as other. */
+const TAB = Math.random().toString(36).slice(2, 8), edited = w => { const n = (w.vc || {})[TAB] || 0, e = Object.entries(w.vc || {}).filter(([k]) => k !== TAB).slice(-7); w.vc = Object.fromEntries([...e, [TAB, n + 1]]); };
+function mergeText(m, t) {
+  if (m.text === t.text && m.other === t.other) return;
+  const mv = m.vc || {}, tv = t.vc || {}, use = x => { m.text = x.text; if (x.other) m.other = x.other; else delete m.other; if (x.vc) m.vc = copy(x.vc); };
+  if ((tv[TAB] || 0) >= (mv[TAB] || 0)) return use(t);                       // written after seeing all of this tab's words
+  if (Object.keys(tv).every(k => (mv[k] || 0) >= tv[k])) return;             // this tab has seen all of theirs
+  const vc = { ...mv }; for (const k in tv) vc[k] = Math.max(tv[k], vc[k] || 0);
+  const [win, lose] = m.text.length > t.text.length || (m.text.length === t.text.length && m.text > t.text) ? [m, t] : [t, m]; // the same choice in every tab
+  const extra = [lose.text, win.other, lose.other].filter((x, i, a) => x && x.trim() && !win.text.includes(x) && a.indexOf(x) === i).join('\n\n');
+  use({ text: win.text, other: extra, vc });
+}
+function merge(b, m, t, path) {
+  b = plain(b) ? b : {}; const typed = 'text' in m && 'text' in t; if (typed) mergeText(m, t);
+  for (const k of new Set([...Object.keys(m), ...Object.keys(t)])) {
+    if (typed && ['text', 'other', 'vc'].includes(k)) continue;
+    const B = b[k], M = m[k], T = t[k];
+    if (same(M, T)) continue;
+    if (EVENTS[k] && Array.isArray(M) && Array.isArray(T)) {                 // event lists: keep the entries of both tabs
+      const key = EVENTS[k], had = new Map(arr(B).map(x => [key(x), x])), mine = new Map(M.map(x => [key(x), x])); // entries stay the same objects
+      for (const y of T) { const x = mine.get(key(y)); if (!x) M.push(copy(y)); else if (same(x, had.get(key(y)))) Object.assign(x, copy(y)); }
+      M.sort((x, y) => x.t - y.t); if (k === 'log') M.splice(0, Math.max(0, M.length - 500)); continue;
+    }
+    if (RECORDS.includes(path) && T === undefined) continue;                 // records are removed only by a reset, which has a new epoch
+    if (RECORDS.includes(path) && M === undefined) { m[k] = copy(T); continue; }
+    if (path === 'q') { if (T.last > M.last) Object.assign(M, copy(T)); continue; } // same question in both tabs: latest answer
+    if (plain(M) && plain(T) && k !== 'session' && k !== 'daily') { merge(B, M, T, k); continue; }
+    if (same(M, B)) { if (T === undefined) delete m[k]; else m[k] = copy(T); } // only they changed it
+    else if (k === 'secs' && !same(T, B)) m[k] = Math.max(M, T);
+    // otherwise only this tab changed it, or both did and this is the latest edit: keep this tab's value
+  }
+}
+let onSync = null; // set by a page that holds typed text
+/* Bring in what other tabs have saved. Returns true if this tab holds something that the store does not. */
+function pull() {
+  const raw = localStorage.getItem(KEY); let theirs; try { theirs = clean(raw ? JSON.parse(raw) : {}); } catch (e) { return true; }
+  const T = JSON.stringify(theirs); if (T !== base) {
+    if (theirs.epoch > S.epoch) { for (const k in S) delete S[k]; Object.assign(S, copy(theirs)); } // reset or import in another tab
+    else if (theirs.epoch === S.epoch) merge(JSON.parse(base), S, theirs, '');
+    base = T;
+  }
+  return !same(S, theirs);
+}
+function save() { try { pull(); const t = JSON.stringify(S); localStorage.setItem(KEY, t); base = t; } catch (e) { if (!blocked) { blocked = true; banner(); } } }
+function sync() {
+  if (blocked) return; const ex = S.settings.exam; if (onSync) onSync.before();
+  try { if (pull()) save(); } catch (e) { return; }
+  theme(); if (S.settings.exam !== ex) return render();
+  if (onSync) onSync.after(); else if (document.hidden && ['', 'topics', 'tasks', 'log'].includes((location.hash || '#/').split('/')[1])) { focusNext = false; render(); }
+}
+addEventListener('storage', e => { if (e.key === KEY || e.key === null) sync(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
 const X = () => EXAMS[S.settings.exam], P = () => S.exams[S.settings.exam];
 const card = id => X().cards.find(c => c.id === id), question = id => X().questions.find(q => q.id === id);
+const NUM = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight'], qCount = id => { const n = X().questions.filter(q => q.card === id).length; return NUM[n] || String(n); };
 const areaOf = q => card(q.card).area, areaName = a => X().meta.areas.find(x => x.id === a).name, skillName = s => X().meta.skills[s];
 const TYPE = { single: 'Choose one', multi: 'Choose two', match: 'Match', order: 'Put in order', number: 'Enter a number', flaw: 'Spot the flaw', decode: 'Decode the requirement', upgrade: 'Upgrade the point', exhibit: 'Choose the exhibit', sceptic: 'Tactful scepticism' };
-const LEVEL = { 1: 'Foundation', 2: 'Applied', 3: 'Exam-like' };
+const LEVEL = { 1: 'Foundation', 2: 'Applied', 3: 'Stretch' };
 
 /* ---------- learning state ---------- */
 const GAPS = [2, 7, 21];
@@ -113,7 +171,8 @@ function banner() { const old = document.querySelector('.notice'); if (old) old.
 function theme() { const t = S.settings.theme; document.documentElement.dataset.theme = t === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : t; }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
 function render() {
-  if (onLeave) { onLeave(); onLeave = null; } clearInterval(ticker); ticker = null;
+  if (onLeave) { onLeave(); onLeave = null; } onSync = null; clearInterval(ticker); ticker = null;
+  try { if (!blocked) pull(); } catch (e) { /* storage unavailable */ }
   const hash = location.hash || '#/', [, name = '', a, b] = hash.split('/');
   const page = ({ '': home, topics, card: cardPage, practice, session, tasks: tasksPage, task: taskPage, mock: mockPage, log: logPage, technique, progress, about, more })[name] || notFound;
   const cur = section(hash), mobCur = ['#/', '#/topics', '#/practice', '#/tasks'].includes(cur) ? cur : '#/more';
@@ -145,9 +204,9 @@ function nextStep() {
   const s = openSession(); if (s) return { t: s.title, d: `You are on question ${Math.min(s.ids.length, s.i + 1 + (s.ids[s.i] in s.res ? 1 : 0))} of ${s.ids.length}.`, b: 'Continue', u: '#/session' };
   const t = X().tasks.find(t => { const w = p.tasks[t.id]; return w && w.text && !w.saved; }); if (t) return { t: 'Finish your written task', d: `“${t.title}” has ${plural(words(p.tasks[t.id].text), 'word')} so far.`, b: 'Continue writing', u: '#/task/' + t.id };
   const nc = X().cards.find(c => !p.cards[c.id]), started = Object.keys(p.cards).length || Object.keys(p.q).length;
-  if (!started && nc) return { t: 'Start with one idea', d: `Read “${nc.title}”. It takes about two minutes, and four short questions follow.`, b: 'Read the first card', u: '#/card/' + nc.id };
+  if (!started && nc) return { t: 'Start with one idea', d: `Read “${nc.title}”. It takes about two minutes, and ${qCount(nc.id)} short questions follow.`, b: 'Read the first card', u: '#/card/' + nc.id };
   if (!(p.daily && p.daily.date === today() && p.daily.done)) return { t: 'Ten mixed questions', d: 'A short session from across the syllabus, with any questions that are due to come back.', b: 'Start today’s ten', f: startDaily };
-  if (nc) return { t: nc.title, d: 'Next card in the syllabus. Read it, then try its four questions.', b: 'Read the next card', u: '#/card/' + nc.id };
+  if (nc) return { t: nc.title, d: 'Next card in the syllabus. Read it, then try its questions.', b: 'Read the next card', u: '#/card/' + nc.id };
   return { t: 'Write a full answer', d: 'You have read every card. Written practice is closest to the real exam.', b: 'Choose a written task', u: '#/tasks' };
 }
 const startDaily = () => { P().daily = { date: today(), done: false }; startSession('daily', 'Today’s ten questions', dailyIds()); };
@@ -155,12 +214,12 @@ function home(m) {
   const n = nextStep(), D = sitting(), p = P(), due = dueList().length, doneToday = p.daily && p.daily.date === today() && p.daily.done;
   const cardsLeft = X().cards.filter(c => !p.cards[c.id]).length, weeks = D.days == null ? 0 : Math.floor((D.days - 70) / 7);
   const box = h('div');
-  const edit = h('details', h('summary', 'Change sitting or add your exam date'), h('div.formgrid', { style: 'margin-top:.6rem' }, sittingFields(() => { render(); })));
+  const edit = h('details', h('summary', 'Change your sitting or exam date'), h('div.formgrid', { style: 'margin-top:.6rem' }, sittingFields(() => { render(); })));
   const T = X().meta.areas.map(a => ({ a, ...areaStat(a.id) })), sum = k => T.reduce((x, y) => x + y[k], 0);
   m.append(h('h1.vh', 'Today'), h('div.home',
     h('section.sheet.margin.next.stack', { 'aria-labelledby': 'nx' }, h('p.muted', 'Your next step'), h('h2', { id: 'nx' }, n.t), h('p', n.d), n.u ? h('a.btn.pri', { href: n.u, 'data-t': 'next' }, n.b) : h('button.btn.pri', { onclick: n.f, 'data-t': 'next' }, n.b)),
     h('section.sheet.stack-s', { 'aria-label': 'Countdown' },
-      D.days == null ? h('p', 'Add your exam date to see a countdown.') : D.days < 0 ? h('p', 'Your exam date has passed. Choose another sitting below.') : [h('p', h('span.count', D.days), D.days === 1 ? ' day' : ' days'), h('p', D.exact ? `until ${fmtDate(D.date + 'T12:00')}` : `until ${fmtDate(D.date + 'T12:00')}, the start of the ${D.s.label} exam month. Add your exact date once ACCA confirms it.`)],
+      D.days == null ? h('p', 'Enter your exam date below to see a countdown. The exam is redesigned from September 2027, so check with ACCA which version you will sit.') : D.days < 0 ? h('p', 'Your exam date has passed. Choose another sitting below.') : [h('p', h('span.count', D.days), D.days === 1 ? ' day' : ' days'), h('p', D.exact ? `until ${fmtDate(D.date + 'T12:00')}` : `until ${fmtDate(D.date + 'T12:00')}, the ${D.s.label} date on ACCA’s timetable. Check it on your exam docket.`)],
       D.days > 0 && cardsLeft > 0 ? h('p.muted.small', weeks > 0 ? `About ${plural(Math.ceil(cardsLeft / weeks), 'card')} a week would cover every topic and leave ten weeks for mixed and timed work.` : `${plural(cardsLeft, 'card')} still to read. Start with the high-priority ones, and mix in timed writing now.`) : null,
       D.s && D.s.note && !D.exact ? h('p.muted.small', D.s.note) : null, edit),
     h('section.sheet.stack-s', h('h2', 'Today’s short session'), h('p', doneToday ? 'Done for today. Another set is ready if you want one, or stop here.' : `Ten mixed questions, about 15 minutes.${due ? ` ${plural(Math.min(due, 5), 'missed question')} will come back.` : ''}`), h('button.btn' + (doneToday ? '.quiet' : ''), { onclick: startDaily, 'data-t': 'daily' }, doneToday ? 'Do another ten' : 'Start the ten questions')),
@@ -174,8 +233,8 @@ function home(m) {
 const bar = t => h('div.bar', { role: 'img', 'aria-label': `${t.right} right and ${t.tried - t.right} missed, of ${t.total}` }, h('i', { style: `width:${100 * t.right / t.total}%` }), h('i.w', { style: `width:${100 * (t.tried - t.right) / t.total}%` }));
 function sittingFields(done) {
   const M = X().meta, cur = sitting();
-  const sel = h('select', { 'data-t': 'sitting', onchange: e => { S.settings.sitting = e.target.value; if (e.target.value !== 'own') S.settings.date = ''; save(); done(); } }, M.sittings.map(s => h('option', { value: s.id }, s.label)), h('option', { value: 'own' }, 'Another date')); sel.value = S.settings.sitting === 'own' ? 'own' : cur.s.id;
-  return [h('label', 'Sitting', sel), h('label', 'Exact exam date, if you know it', h('input', { type: 'date', value: S.settings.date, 'data-t': 'date', onchange: e => { S.settings.date = e.target.value; if (!e.target.value && S.settings.sitting === 'own') S.settings.sitting = ''; save(); done(); } }))];
+  const sel = h('select', { 'data-t': 'sitting', onchange: e => { S.settings.sitting = e.target.value; if (e.target.value !== 'own') S.settings.date = ''; save(); done(); } }, M.sittings.map(s => h('option', { value: s.id }, s.label)), h('option', { value: 'own' }, 'A later sitting: enter the date')); sel.value = S.settings.sitting === 'own' ? 'own' : cur.s.id;
+  return [h('label', 'Sitting', sel), h('label', 'Exam date, if yours is different', h('input', { type: 'date', value: S.settings.date, 'data-t': 'date', onchange: e => { S.settings.date = e.target.value; if (!e.target.value && S.settings.sitting === 'own') S.settings.sitting = ''; save(); done(); } }))];
 }
 
 /* ---------- topics and cards ---------- */
@@ -185,15 +244,15 @@ function topics(m) {
   const draw = () => { list.replaceChildren(...X().meta.areas.map(a => { const cs = X().cards.filter(c => c.area === a.id).map(c => [c, cardStat(c)]).filter(([c, s]) => topicFilter === 'all' || (topicFilter === 'high' ? c.priority === 'high' : topicFilter === 'new' ? s.tried === 0 : s.s === topicFilter)); if (!cs.length) return null; const t = areaStat(a.id);
       return h('section.area', h('div.row.between', h('h2', `${a.id}  ${a.name}`), h('span.muted.num', `${t.right} right of ${t.tried} tried, ${t.total} in all`)), h('ul.tiles', cs.map(([c, s]) => h('li', h('a.tile.' + s.s, { href: '#/card/' + c.id }, h('strong', curl(c.title)), h('span.st', s.text + (c.priority === 'high' && !s.tried ? ' · high priority' : ''))))))); }).filter(Boolean)); if (!list.children.length) list.append(h('p.sheet', topicFilter === 'weak' ? 'No topic is marked as needing work. A topic appears here when half or fewer of its tried questions were right.' : 'Nothing to show for this filter.')); };
   const chips = h('div.chips', { role: 'group', 'aria-label': 'Show' }, Object.entries(F).map(([k, t]) => h('button.chip', { 'aria-pressed': String(topicFilter === k), onclick: e => { topicFilter = k; chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); draw(); } }, t)));
-  m.append(h('div.stack', h('h1', 'Topics'), h('p.muted', `${X().cards.length} short cards, each followed by four questions. Priority is our judgement; any syllabus outcome can be examined.`), chips), h('div', { style: 'height:1.5rem' }), list); draw();
+  m.append(h('div.stack', h('h1', 'Topics'), h('p.muted', `${X().cards.length} short cards, each followed by four to six questions. Priority is our judgement; any syllabus outcome can be examined.`), chips), h('div', { style: 'height:1.5rem' }), list); draw();
 }
 function cardPage(m, id) {
   const c = card(id); if (!c) return notFound(m); m.className = 'narrow'; const cs = X().cards, i = cs.indexOf(c), s = cardStat(c);
   if (!P().cards[id]) { P().cards[id] = Date.now(); save(); }
   const ids = X().questions.filter(q => q.card === id).map(q => q.id);
   m.append(h('div.stack', h('p', h('a', { href: '#/topics' }, 'Topics'), h('span.muted', ` / ${areaName(c.area)}`)), h('h1', curl(c.title)),
-    h('article.sheet.margin.concept', h('div', h('h2', 'The idea'), h('p', inline(c.idea))), h('div', h('h2', 'Why the examiner cares'), h('p', inline(c.why))), h('div.eg', h('h2', 'Worked example'), h('p', inline(c.example))), h('div.trap', h('h2', 'Trap'), h('p', inline(c.trap)))),
-    h('div.row', h('button.btn.pri', { 'data-t': 'cardq', onclick: () => startSession('card', c.title, ids) }, s.tried ? 'Practise these four again' : 'Try the four questions'), i < cs.length - 1 ? h('a.btn.quiet', { href: '#/card/' + cs[i + 1].id }, 'Next card') : null),
+    h('article.sheet.margin.concept', h('div', h('h2', 'The idea'), md(c.idea)), h('div', h('h2', 'Why the examiner cares'), h('p', inline(c.why))), h('div.eg', h('h2', 'Worked example'), h('p', inline(c.example))), h('div.trap', h('h2', 'Trap'), h('p', inline(c.trap)))),
+    h('div.row', h('button.btn.pri', { 'data-t': 'cardq', onclick: () => startSession('card', c.title, ids) }, s.tried ? `Practise these ${qCount(id)} again` : `Try the ${qCount(id)} questions`), i < cs.length - 1 ? h('a.btn.quiet', { href: '#/card/' + cs[i + 1].id }, 'Next card') : null),
     h('p.muted.small', `${s.text}. Syllabus outcomes: ${c.codes.join(', ')}. ${X().meta.labels[c.label]}. ${c.labelNote || ''}`)));
 }
 
@@ -228,7 +287,7 @@ function sessionEnd(m, s) {
   const right = s.ids.filter(i => s.res[i]).length, wrong = s.ids.filter(i => !s.res[i]); if (s.kind === 'daily' && P().daily) P().daily.done = true; s.i = s.ids.length; save();
   const c = s.kind === 'card' ? question(s.ids[0]).card : null, cs = X().cards, nx = c && cs[cs.findIndex(x => x.id === c) + 1];
   m.append(h('div.stack', h('h1', 'Set complete'), h('div.sheet.margin.stack', h('p.total', { 'data-t': 'score' }, h('span.dbl', `${right} of ${s.ids.length}`), ' right'),
-    wrong.length ? [h('p', `${wrong.length === 1 ? 'The one you missed comes' : 'The ones you missed come'} back in about two days. Reading the card again now will help.`), h('ul', [...new Set(wrong.map(i => question(i).card))].map(k => h('li', h('a', { href: '#/card/' + k }, curl(card(k).title)))))] : h('p', 'Nothing to repeat from this set.')),
+    wrong.length ? [h('p', `${wrong.length === 1 ? 'The one you missed comes' : 'The ones you missed come'} back in about two days. Reading the card again now will help.`), h('ul', [...new Set(wrong.map(i => question(i).card))].map(k => h('li', h('a', { href: '#/card/' + k }, curl(card(k).title)))))] : h('p', 'Nothing to repeat from this set.'), h('p.muted', { 'data-t': 'honest' }, 'High scores here do not show exam readiness. The exam has no questions like these: every mark comes from a written answer. ', h('a', { href: '#/tasks' }, 'Try a written task'), '.')),
     h('div.row', nx ? h('a.btn.pri', { href: '#/card/' + nx.id }, 'Next card') : null, h('a.btn' + (nx ? '.quiet' : '.pri'), { href: '#/' }, 'Back to today'), h('a.btn.quiet', { href: '#/practice' }, 'More practice'))));
 }
 let uid = 0;
@@ -255,15 +314,15 @@ function questionView(q, onAnswer, onNext, nextText) {
   } else {
     const inp = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', id: name, 'aria-describedby': name + 'u' }); let val;
     body = h('div', h('div.numin', h('label', { for: name }, 'Your answer'), h('input', { type: 'hidden' }), inp, h('span.muted', { id: name + 'u' }, q.unit), h('button.btn.quiet', { type: 'button', 'aria-label': 'Change sign between plus and minus', onclick: () => { inp.value = /^[-−]/.test(inp.value) ? inp.value.slice(1) : '-' + inp.value; inp.focus(); } }, '+ / −')));
-    read = () => { const t = inp.value.replace(/[,\s$£%]/g, '').replace('−', '-'); val = Number(t); return !t || !Number.isFinite(val) ? 'Enter a number, such as 12.5.' : val; };
-    reveal = v => { const ok = Math.abs(v - q.answer) <= q.tolerance + 1e-9, near = (q.commonErrors || []).find(e => Math.abs(e.value - v) <= Math.max(q.tolerance, Math.abs(e.value) * .006)); inp.disabled = true; body.querySelector('button').remove();
+    read = () => { let t = inp.value.replace(/[\s$£%]/g, '').replace(/[−–]/g, '-'); if (/^\(.+\)$/.test(t)) t = '-' + t.slice(1, -1).replace(/^-/, ''); if (t.includes(',')) { if (!/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)) return 'Use a full stop for decimals, such as 37.5. Use commas only between thousands.'; t = t.replace(/,/g, ''); } val = Number(t); return !t || !Number.isFinite(val) ? 'Enter a number, such as 12.5.' : val; };
+    reveal = v => { const ok = Math.abs(v - q.answer) <= q.tolerance + 1e-9, near = (q.commonErrors || []).filter(e => Math.abs(e.value - v) <= Math.max(q.tolerance, Math.abs(e.value) * .02)).sort((a, b) => Math.abs(a.value - v) - Math.abs(b.value - v))[0]; inp.disabled = true; body.querySelector('button').remove();
       const shown = Number(q.answer).toLocaleString('en-GB'); body.append(h('div.stack-s', { style: 'margin-top:1rem' }, h('p', h('strong', `Answer: ${q.unit === '%' ? shown + '%' : q.unit === '$' ? (q.answer < 0 ? '−$' + shown.slice(1) : '$' + shown) : q.unit === '$000' ? `$${shown},000` : shown + ' ' + q.unit}`)), !ok && near ? h('p', h('strong', 'What probably happened: '), inline(near.why)) : null, h('p', inline(q.explanation)), h('details', h('summary', 'Other common slips'), h('ul', q.commonErrors.filter(e => ok || e !== near).map(e => h('li', h('strong.num', e.value.toLocaleString('en-GB') + ': '), inline(e.why))))))); return { ok, note: '' }; };
   }
   const actions = h('div.row', { style: 'margin-top:1.2rem' }, h('button.btn.pri', { type: 'submit', 'data-t': 'check' }, 'Check answer'));
   const form = h('form', { novalidate: true, onsubmit: e => { e.preventDefault(); if (checked) return; const v = read(); if (typeof v === 'string') { msg.textContent = v; return; } checked = true; msg.textContent = ''; const r = reveal(v); onAnswer(r.ok); actions.remove(); feedback(r); } }, meta, h('div.stack-s', { style: 'margin-top:.4rem' }, stem), body, msg, actions); root.append(form);
   function feedback(r) {
     const head = h('h2', { tabindex: -1 }, r.ok ? 'Right' : 'Not this time'); const fb = h('div.fb.stack.' + (r.ok ? 'ok' : 'no'), { 'data-t': 'fb' }, h('div', head, r.note ? h('p', r.note) : null));
-    if (!r.ok) { const entry = P().log[P().log.length - 1]; fb.append(h('fieldset', { style: 'border:0;padding:0;margin:0' }, h('legend', { style: 'margin-bottom:.5rem' }, 'What went wrong? This goes in your error log.'), h('div.chips', Object.entries(REASONS).map(([k, t]) => h('label.chip', h('input', { type: 'radio', name: name + 'r', value: k, onchange: () => { entry.why = k; save(); } }), t))))); }
+    if (!r.ok) { const entry = P().log.filter(x => x.q === q.id).pop(); fb.append(h('fieldset', { style: 'border:0;padding:0;margin:0' }, h('legend', { style: 'margin-bottom:.5rem' }, 'What went wrong? This goes in your error log.'), h('div.chips', Object.entries(REASONS).map(([k, t]) => h('label.chip', h('input', { type: 'radio', name: name + 'r', value: k, onchange: () => { entry.why = k; save(); } }), t))))); }
     fb.append(h('div.row', h('button.btn.pri', { type: 'button', 'data-t': 'nextq', onclick: onNext }, nextText), h('a', { href: '#/card/' + q.card }, 'Read the card: ' + curl(card(q.card).title))));
     root.append(fb); head.focus({ preventScroll: true }); fb.scrollIntoView({ block: 'nearest' });
   }
@@ -274,9 +333,9 @@ function questionView(q, onAnswer, onNext, nextText) {
 let logFilter = '';
 const TIPS = { knowledge: 'Read the card again before you retry the question.', misread: 'Underline the verb, the object and the limit before you look at the options.', application: 'Ask “so what for this organisation?” after every point.', calculation: 'Write down which figure is on top and which is underneath before you divide.', time: 'Set a limit for each question, and move on when it is reached.' };
 function logPage(m) {
-  m.className = 'narrow'; const all = P().log.map((x, i) => ({ ...x, i })).reverse(), wrap = h('div.stack');
+  m.className = 'narrow'; const all = P().log.map(x => ({ ...x, ref: x })).reverse(), wrap = h('div.stack');
   const counts = k => all.filter(x => x.why === k).length, top = Object.keys(REASONS).sort((a, b) => counts(b) - counts(a))[0];
-  const draw = () => { const L = all.filter(x => !logFilter || x.why === logFilter); wrap.replaceChildren(L.length ? h('ul.list', L.slice(0, 60).map(x => { const q = question(x.q), sel = h('select', { 'aria-label': 'Reason', onchange: e => { P().log[x.i].why = e.target.value; save(); } }, h('option', { value: '' }, 'Add a reason'), Object.entries(REASONS).map(([k, t]) => h('option', { value: k }, t))); sel.value = x.why; const r = P().q[x.q] || {};
+  const draw = () => { const L = all.filter(x => !logFilter || x.why === logFilter); wrap.replaceChildren(L.length ? h('ul.list', L.slice(0, 60).map(x => { const q = question(x.q), sel = h('select', { 'aria-label': 'Reason', onchange: e => { x.ref.why = x.why = e.target.value; save(); } }, h('option', { value: '' }, 'Add a reason'), Object.entries(REASONS).map(([k, t]) => h('option', { value: k }, t))); sel.value = x.why; const r = P().q[x.q] || {};
       return h('li.stack-s', h('p', inline(q.stem.split('\n')[0].slice(0, 170) + (q.stem.length > 170 ? '…' : ''))), h('p.muted.small', `${fmtDate(x.t)} · ${card(q.card).title} · ${r.ok ? 'right last time' : 'still to fix'}${r.due ? ` · returns ${fmtDate(r.due)}` : ''}`), h('div.row', h('div', { style: 'flex:1 1 13rem;max-width:18rem' }, sel), h('button.btn.quiet', { onclick: () => startSession('review', 'One question again', [q.id]) }, 'Try again'))); })) : h('p.sheet', all.length ? 'Nothing with this reason.' : 'Empty so far. When you miss a question, it is saved here with the reason you choose.')); };
   const chips = h('div.chips', { role: 'group', 'aria-label': 'Show by reason' }, [['', `All (${all.length})`], ...Object.entries(REASONS).map(([k, t]) => [k, `${t} (${counts(k)})`])].map(([k, t]) => h('button.chip', { 'aria-pressed': String(logFilter === k), onclick: e => { logFilter = k; chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); draw(); } }, t)));
   m.append(h('div.stack', h('h1', 'Error log'), all.length && counts(top) > 1 ? h('div.sheet.margin', h('p', h('strong', `Your most common reason: ${REASONS[top].toLowerCase()}. `), TIPS[top])) : h('p.muted', 'Patterns matter more than single slips.'), all.length ? chips : null, wrap)); draw();
@@ -288,10 +347,10 @@ const budget = t => Math.round((t.marks + t.skills.reduce((a, s) => a + s.marks,
 const skMarks = t => t.skills.reduce((a, s) => a + s.marks, 0);
 /* The clock runs only while the page is open. Time is saved every few seconds. */
 function timer(store, limit, onTick) {
-  let run = false, t0 = 0, base = store.secs; const el = h('span.clock', { 'data-t': 'clock', role: 'timer' }), lab = h('span.muted.small');
-  const now = () => base + (run ? (Date.now() - t0) / 1000 : 0);
+  let run = false, t0 = 0, from = 0; const el = h('span.clock', { 'data-t': 'clock', role: 'timer' }), lab = h('span.muted.small');
+  const now = () => run ? from + (Date.now() - t0) / 1000 : store.secs;
   const draw = () => { const left = limit - now(); el.textContent = clock(left); el.classList.toggle('over', left < 0); lab.textContent = left < 0 ? 'over time' : 'left'; };
-  const T = { el, lab, get running() { return run; }, start() { if (run) return; run = true; t0 = Date.now(); let k = 0; ticker = setInterval(() => { draw(); if (++k % 5 === 0) T.sync(); }, 1000); onTick && onTick(true); }, stop() { if (!run) return; T.sync(); base = store.secs; run = false; clearInterval(ticker); ticker = null; draw(); onTick && onTick(false); }, sync() { store.secs = Math.round(now()); save(); }, reset() { base = 0; t0 = Date.now(); store.secs = 0; draw(); } }; draw(); return T;
+  const T = { el, lab, get running() { return run; }, start() { if (run) return; run = true; from = store.secs; t0 = Date.now(); let k = 0; ticker = setInterval(() => { draw(); if (++k % 5 === 0) T.sync(); }, 1000); onTick && onTick(true); }, stop() { if (!run) return; T.sync(); run = false; clearInterval(ticker); ticker = null; draw(); onTick && onTick(false); }, sync() { store.secs = Math.round(now()); save(); }, draw }; draw(); return T;
 }
 /* The exhibit tabs stick below the header and clock, whose height depends on the screen. */
 const barSpace = () => (document.querySelector('.top') || {}).offsetHeight + ((document.querySelector('.timerbar') || {}).offsetHeight || 0);
@@ -304,13 +363,20 @@ function workArea(tabs, answer, label) { // tabs: [title, node]
   btns.forEach((b, i) => { b.addEventListener('click', () => show(i)); b.addEventListener('keydown', e => { const vis = btns.filter(x => x.offsetParent), k = vis.indexOf(b), to = e.key === 'ArrowRight' ? vis[(k + 1) % vis.length] : e.key === 'ArrowLeft' ? vis[(k - 1 + vis.length) % vis.length] : e.key === 'Home' ? vis[0] : e.key === 'End' ? vis[vis.length - 1] : null; if (to) { e.preventDefault(); show(btns.indexOf(to), true); } }); });
   bar.append(...btns); wrap.append(h('div.ex', bar, panel), h('div.answer', answer)); show(1); wrap.dataset.view = 'answer'; if (innerWidth < 1024) show(0); return wrap;
 }
-const exhibit = e => h('div.stack-s', h('h3', curl(e.title)), h('p.muted.small', curl(e.source)), md(e.body, e.title));
+const exhibit = e => h('div.stack-s', h('h2', curl(e.title)), h('p.muted.small', curl(e.source)), md(e.body, e.title));
 const reqBlock = t => h('div.req.stack-s', h('p', h('strong', 'Your role: '), t.role), h('p', h('strong', 'For: '), `${t.recipient}. `, h('strong', 'Format: '), t.format), md(t.requirement), h('p', h('strong', `(${t.marks} marks)`)), h('p', inline(t.skillSentence), ' ', h('strong', `(${skMarks(t)} marks)`)));
 function writing(w, id, label, onInput) {
   const wc = h('span.muted.small.num', { 'data-t': 'wc' }), ta = h('textarea', { id, spellcheck: 'true', placeholder: 'Plan your headings, then write.' }); ta.value = w.text; let deb; const cnt = () => wc.textContent = plural(words(ta.value), 'word'); cnt();
-  const flush = () => { clearTimeout(deb); if (w.text !== ta.value) { w.text = ta.value; } save(); };
+  let last = w.text; const dirty = () => ta.value !== last; // last: the text that this box and the record last agreed on
+  const take = () => { if (dirty()) { w.text = last = ta.value; edited(w); return true; } return false; };
+  const flush = () => { clearTimeout(deb); take(); save(); show(); };
+  const alt = h('div'); let shownOther = ''; // the version typed in another tab, if both were edited
+  const show = () => { if (w.text !== ta.value) { const a = ta.selectionStart, z = ta.selectionEnd; ta.value = w.text; if (document.activeElement === ta) ta.setSelectionRange(a, z); cnt(); onInput && !document.hidden && onInput(true); } last = ta.value;
+    if ((w.other || '') === shownOther) return; shownOther = w.other || ''; // rebuild only on change, or a click could lose its button
+    alt.replaceChildren(...(w.other ? [h('div.sheet.stack-s', { 'data-t': 'other', role: 'status' }, h('p', h('strong', 'This answer was also edited in another tab. '), 'Nothing has been lost. This is the other version:'), h('div', { style: 'white-space:pre-wrap;overflow-wrap:anywhere;max-height:14rem;overflow:auto', tabindex: 0, role: 'region', 'aria-label': 'The other version' }, w.other), h('div.row', h('button.btn', { type: 'button', 'data-t': 'addother', onclick: () => { ta.value += '\n\n' + w.other; delete w.other; flush(); cnt(); } }, 'Add it to my answer'), h('button.btn.quiet', { type: 'button', onclick: () => { delete w.other; edited(w); save(); show(); ta.focus(); } }, 'Delete the other version')))] : [])); };
+  show();
   ta.addEventListener('input', () => { cnt(); clearTimeout(deb); deb = setTimeout(flush, 350); onInput && onInput(); }); ta.addEventListener('blur', flush);
-  return { node: h('div.stack-s', h('div.row.between', h('label', { for: id }, h('strong', label)), wc), ta), ta, flush };
+  return { node: h('div.stack-s', h('div.row.between', h('label', { for: id }, h('strong', label)), wc), ta, alt), ta, flush, take, show, dirty };
 }
 function marking(t, w, onChange) {
   const M = X().meta, tot = h('p.total', { 'data-t': 'total', role: 'status' }), name = 'm' + (++uid); const tech = () => t.checklist.reduce((a, k) => a + (w.checks[k.id] || 0), 0);
@@ -339,9 +405,9 @@ function tasksPage(m) {
 }
 function taskPage(m, id) {
   const t = X().tasks.find(x => x.id === id); if (!t) return notFound(m); m.className = 'wide';
-  const w = P().tasks[id] = P().tasks[id] || newWork(), c = X().cases.find(x => x.id === t.case), lim = budget(t);
+  if (!P().tasks[id]) { P().tasks[id] = newWork(); save(); } const w = P().tasks[id], c = X().cases.find(x => x.id === t.case), lim = budget(t);
   const toggle = h('button.btn.quiet', { 'data-t': 'timer', onclick: () => tm.running ? tm.stop() : tm.start() }), tm = timer(w, lim, r => { toggle.textContent = r ? 'Pause' : w.secs ? 'Resume' : 'Start timer'; }); toggle.textContent = w.secs ? 'Resume' : 'Start timer';
-  const wr = writing(w, 'ans', 'Your answer', () => { if (!tm.running && !w.open) tm.start(); gate(); });
+  const wr = writing(w, 'ans', 'Your answer', synced => { if (!synced && !tm.running && !w.open) tm.start(); gate(); });
   const hintBox = h('div.stack-s'), lower = h('section.stack', { style: 'margin-top:2rem;max-width:60rem' });
   const hints = () => hintBox.replaceChildren(w.hints ? h('ol.hints', t.hints.slice(0, w.hints).map((x, i) => h('li', h('strong', `Hint ${i + 1}. `), inline(x)))) : '', w.hints < t.hints.length ? h('button.btn.quiet', { type: 'button', 'data-t': 'hint', onclick: () => { w.hints++; save(); hints(); } }, w.hints ? `Next hint (${t.hints.length - w.hints} left)` : 'Show a hint') : h('p.muted.small', 'No more hints.')); hints();
   const reveal = () => { tm.stop(); wr.flush(); w.open = true; save(); gate(); lower.querySelector('h2').focus(); lower.scrollIntoView(); };
@@ -351,21 +417,22 @@ function taskPage(m, id) {
     if (!w.open) { lower.replaceChildren(h('div.sheet.stack-s', h('h2', 'Model answer'), enough ? [h('p', 'Finished? Compare your answer with the model and mark it yourself.'), h('button.btn.pri', { 'data-t': 'compare', onclick: reveal }, 'Stop and mark my answer')] : [h('p', 'Locked until you have written something. Even a rough plan helps you to learn more from the model.'), (() => { const b = h('div'); b.append(h('button.linkbtn', { 'data-t': 'revealanyway', onclick: () => ask(b, 'Show the model answer without writing your own?', 'Show it', reveal, 'Keep it locked') }, 'Show it anyway')); return b; })()])); return; }
     const result = h('div.stack-s'), offer = () => result.replaceChildren(h('button.btn.pri', { 'data-t': 'savemark', onclick: () => fin() }, 'Save my marks')), mk = marking(t, w, () => { w.saved = false; offer(); });
     const fin = () => { const left = t.checklist.filter(k => w.checks[k.id] == null).length; if (left || w.band == null) { result.replaceChildren(h('p', { role: 'alert' }, `Still to mark: ${[left ? plural(left, 'checklist line') : '', w.band == null ? 'the professional skill' : ''].filter(Boolean).join(' and ')}.`), h('button.btn.pri', { 'data-t': 'savemark', onclick: fin }, 'Save my marks')); return; } w.saved = true; w.history.push({ t: Date.now(), tech: mk.tech(), skill: w.band, secs: w.secs }); save(); done(); };
-    const done = () => { const b = h('div'); b.append(h('div.row', h('button.btn', { 'data-t': 'again', onclick: () => ask(b, 'Clear this answer and start again? Your past scores are kept.', 'Clear and start again', () => { P().tasks[id] = { ...newWork(), history: w.history }; onLeave = null; clearInterval(ticker); save(); render(); }) }, 'Write it again'), h('a.btn.quiet', { href: '#/tasks' }, 'Another task'))); result.replaceChildren(h('div.sheet.margin.stack-s', { 'data-t': 'result' }, h('h3', `Saved: ${mark(mk.tech())} technical and ${mark(w.band)} for ${skillName(t.skills[0].skill).toLowerCase()}`), h('p.muted', `Time used: ${clock(w.secs)} of ${clock(lim)}. This is your own marking, not an ACCA mark.`), h('h4', 'What to do next'), advice(t, w, w.secs), w.history.length > 1 ? h('p.small.num', 'Earlier scores: ' + w.history.slice(0, -1).map(x => mark(x.tech + x.skill)).join(', ')) : null, b)); };
-    lower.replaceChildren(h('h2', { tabindex: -1 }, 'Model answer and marking'), h('details.sheet', { open: true }, h('summary', 'Model answer'), h('p.muted.small', 'This is fuller than you could write in the time. It is one good answer, not the only one.'), md(t.model)), h('div.sheet', h('h3', 'Mark your answer'), mk.node, h('div', { style: 'height:1rem' }), result)); if (w.saved) done(); else offer();
+    const done = () => { const b = h('div'); b.append(h('div.row', h('button.btn', { 'data-t': 'again', onclick: () => ask(b, 'Clear this answer and start again? Your past scores are kept.', 'Clear and start again', () => { const nw = { ...newWork(), history: w.history, vc: w.vc }; edited(nw); P().tasks[id] = nw; onLeave = null; clearInterval(ticker); save(); render(); }) }, 'Write it again'), h('a.btn.quiet', { href: '#/tasks' }, 'Another task'))); result.replaceChildren(h('div.sheet.margin.stack-s', { 'data-t': 'result' }, h('h3', `Saved: ${mark(mk.tech())} technical and ${mark(w.band)} for ${skillName(t.skills[0].skill).toLowerCase()}`), h('p.muted', `Time used: ${clock(w.secs)} of ${clock(lim)}. This is your own marking, not an ACCA mark.`), h('h4', 'What to do next'), advice(t, w, w.secs), w.history.length > 1 ? h('p.small.num', 'Earlier scores: ' + w.history.slice(0, -1).map(x => mark(x.tech + x.skill)).join(', ')) : null, b)); };
+    lower.replaceChildren(h('h2', { tabindex: -1 }, 'Model answer and marking'), h('details.sheet', { open: true }, h('summary', 'Model answer'), h('p.muted.small', 'This is about the length to aim for. It is one good answer, not the only one.'), md(t.model)), h('div.sheet', h('h3', 'Mark your answer'), mk.node, h('div', { style: 'height:1rem' }), result)); if (w.saved) done(); else offer();
   }
   m.append(h('p', h('a', { href: '#/tasks' }, 'Written tasks'), h('span.muted', ' / ' + c.name)), h('h1', curl(t.title)),
     h('div.timerbar', tm.el, tm.lab, toggle), h('p.muted.small', { style: 'margin-top:.6rem' }, `${t.marks + skMarks(t)} marks × ${X().meta.minutesPerMark} minutes. Use about ${Math.round((lim / 60) * (1 - X().meta.writingMinutesPerMark / X().meta.minutesPerMark))} of them to read and plan.`),
-    workArea([...t.exhibits.map((e, i) => [`Exhibit ${i + 1}`, exhibit(e)]), ['Pre-seen', h('div.stack-s', h('h3', c.name), md(c.preseen, 'summary'))]], h('div.stack', reqBlock(t), wr.node, hintBox), 'Exhibits'), lower);
-  gate(); onLeave = () => { tm.stop(); wr.flush(); }; hide = () => { tm.running && tm.sync(); wr.flush(); };
+    workArea([...t.exhibits.map((e, i) => [`Exhibit ${i + 1}`, exhibit(e)]), ['Pre-seen', h('div.stack-s', h('h2', c.name), md(c.preseen, 'summary'))]], h('div.stack', reqBlock(t), wr.node, hintBox), 'Exhibits'), lower);
+  gate(); onLeave = () => { tm.stop(); wr.flush(); };
+  let was; onSync = { before: () => { was = { open: w.open, saved: w.saved, typed: wr.take() }; }, after: () => { const now = P().tasks[id]; if (now !== w) { if (now || !was.typed) { onLeave = null; return render(); } P().tasks[id] = w; save(); } wr.show(); tm.draw(); hints(); if (w.open !== was.open || w.saved !== was.saved) { shown = null; gate(); } } }; hide = () => { tm.running && tm.sync(); wr.flush(); };
 }
 let hide = null; const onHide = () => { if (onLeave && hide) hide(); }; addEventListener('pagehide', onHide); document.addEventListener('visibilitychange', () => document.hidden && onHide());
 
 /* ---------- mock ---------- */
 function mockPage(m, view) {
-  const K = X().mocks[0]; if (!K) return notFound(m); const p = P(); if (!p.mocks[K.id]) { p.mocks[K.id] = { status: 'new', secs: 0, task: 1, parts: Object.fromEntries(K.parts.map(x => [x.id, newWork()])), history: [] }; }
+  const K = X().mocks[0]; if (!K) return notFound(m); const p = P(); if (!p.mocks[K.id]) { p.mocks[K.id] = { status: 'new', secs: 0, task: 1, parts: Object.fromEntries(K.parts.map(x => [x.id, newWork()])), history: [] }; save(); }
   const R = p.mocks[K.id]; const set = s => { R.status = s; save(); };
-  if (view === 'preseen') { m.className = 'narrow'; m.append(h('div.stack', h('p', h('a', { href: '#/mock' }, 'Mock exam')), h('h1', `Pre-seen: ${K.company}`), h('article.sheet.margin', md(K.preseen, 'pre-seen')))); return; }
+  if (view === 'preseen') { m.className = 'narrow'; m.append(h('div.stack', h('p', h('a', { href: '#/mock' }, 'Mock exam')), h('h1', `Pre-seen: ${K.company}`), h('p.muted', `About ${(Math.round(words(K.preseen.replace(/[|*#-]/g, ' ')) / 100) * 100).toLocaleString('en-GB')} words. Real ones vary in length, so read `, h('a', { href: X().meta.links.find(l => l.id === 'preseen').url, rel: 'noopener noreferrer', target: '_blank' }, 'ACCA’s specimen pre-seen'), ' (opens a new tab) as well.'), h('article.sheet.margin.preseen', md(K.preseen, 'pre-seen', 'h2')))); return; }
   if (view === 'run' && R.status === 'running') return mockRun(m, K, R, set);
   if (view === 'mark' && R.status === 'marking') return mockMark(m, K, R, set);
   if (view === 'results' && R.status === 'done') return mockResults(m, K, R, set);
@@ -384,15 +451,16 @@ function mockRun(m, K, R, set) {
   function draw() {
     flush(); const cur = R.task; tabs.replaceChildren(...[1, 2, 3].map(n => h('button.chip', { 'aria-pressed': String(cur === n), 'data-t': 'task' + n, onclick: () => { R.task = n; draw(); scrollTo(0, 0); } }, `Task ${n}`)));
     if (!tm.running) { writers = []; tabs.hidden = true; holder.replaceChildren(h('div.sheet.stack', { style: 'max-width:40rem;margin-top:1.5rem' }, h('h2', R.secs ? 'Paused' : 'Ready when you are'), h('p', R.secs ? 'Your answers are saved. The questions are hidden while the clock is stopped.' : 'The clock starts when you press the button. Task 1 opens first.'), h('button.btn.pri', { 'data-t': 'resume', onclick: () => tm.start() }, R.secs ? 'Resume the exam' : 'Start the clock'))); return; } tabs.hidden = false;
-    const parts = K.parts.filter(x => x.taskNo === cur), ex = K.parts.flatMap(x => x.exhibits); writers = parts.map(x => writing(R.parts[x.id], 'a' + x.id, `Your answer to ${x.part.slice(1) ? `part (${x.part.slice(1)})` : 'this task'}`));
+    const parts = K.parts.filter(x => x.taskNo === cur), ex = K.parts.flatMap(x => x.exhibits); writers = parts.map(x => Object.assign(writing(R.parts[x.id], 'a' + x.id, `Your answer to ${x.part.slice(1) ? `part (${x.part.slice(1)})` : 'this task'}`), { pid: x.id, rec: R.parts[x.id] }));
     const multi = parts.length > 1; if (!multi) writers[0].node.querySelector('strong').textContent = 'Your answer';
     // Exhibits for this task open first. Exhibits for other tasks stay available, as in the real exam.
     const mine = parts.flatMap(x => x.exhibits); const list = [...mine, ...ex.filter(e => !mine.includes(e))];
-    fit(); holder.replaceChildren(workArea([...list.map(e => [`Exhibit ${ex.indexOf(e) + 1}`, exhibit(e)]), ['Pre-seen', h('div', md(K.preseen, 'pre-seen'))]], h('div.stack-l', h('p', K.intros[cur]), parts.map((x, i) => h('section.stack', { 'data-part': x.id }, multi ? h('h2', `Part (${x.part.slice(1)})`) : null, reqBlock(x), writers[i].node))), 'Exhibits'));
+    fit(); holder.replaceChildren(workArea([...list.map(e => [`Exhibit ${ex.indexOf(e) + 1}`, exhibit(e)]), ['Pre-seen', h('div.stack-s', h('h2', `Pre-seen: ${K.company}`), md(K.preseen, 'pre-seen'))]], h('div.stack-l', h('p', K.intros[cur]), parts.map((x, i) => h('section.stack', { 'data-part': x.id }, multi ? h('h2', `Part (${x.part.slice(1)})`) : null, reqBlock(x), writers[i].node))), 'Exhibits'));
   }
   end.append(h('button.btn', { 'data-t': 'submit', onclick: () => { flush(); const empty = K.parts.filter(x => words(R.parts[x.id].text) < 5).length; ask(end, `Submit all three tasks?${empty ? ` ${plural(empty, 'part')} ${empty === 1 ? 'is' : 'are'} empty.` : ''} You cannot change your answers after this.`, 'Submit', () => { tm.stop(); flush(); set('marking'); go('#/mock/mark'); }, 'Keep working'); } }, 'Submit the exam'));
   m.append(h('h1', { style: 'font-size:1.2rem' }, `${K.title}: ${K.company}`), h('div.timerbar', tm.el, tm.lab, pause, tabs, over), holder, h('div', { style: 'margin-top:2rem;max-width:40rem' }, end)); pause.textContent = R.secs ? 'Resume' : 'Start'; draw();
   onLeave = () => { flush(); if (tm.running) { tm.sync(); clearInterval(ticker); ticker = null; } save(); }; hide = () => { flush(); tm.running && tm.sync(); };
+  onSync = { before: () => writers.forEach(x => x.take()), after: () => { if (P().mocks[K.id] !== R || R.status !== 'running' || writers.some((x, i) => x.rec !== R.parts[x.pid])) { onLeave = null; return render(); } writers.forEach(x => x.show()); tm.draw(); } };
 }
 function mockMark(m, K, R, set) {
   m.className = 'narrow'; const msg = h('p', { role: 'alert' });
@@ -405,7 +473,7 @@ function mockResults(m, K, R, set) {
   m.className = 'narrow'; const rows = K.parts.map(x => { const w = R.parts[x.id]; return { x, w, tech: techOf(x, w) }; }), byArea = {}; rows.forEach(r => { const a = byArea[r.x.area] = byArea[r.x.area] || { got: 0, of: 0 }; a.got += r.tech; a.of += r.x.marks; }); const sumT = rows.reduce((a, r) => a + r.tech, 0), sumS = rows.reduce((a, r) => a + (r.w.band || 0), 0);
   const table = (cap, head, data, foot) => h('div.sheet.stack-s', h('h2', cap), h('table.schedule', h('thead', h('tr', h('th', { scope: 'col' }, head), h('th.barcell', { scope: 'col' }, h('span.vh', 'Bar')), h('th.r', { scope: 'col' }, 'Marks'))), h('tbody', data.map(([n, g, o]) => h('tr', h('th', { scope: 'row' }, n), h('td.barcell', h('div.bar', { 'aria-hidden': 'true' }, h('i', { style: `width:${100 * g / o}%` }))), h('td.r', `${mark(g)} of ${mark(o)}`)))), foot ? h('tfoot', h('tr', h('th', { scope: 'row' }, 'Total'), h('td.barcell'), h('td.r', h('span.dbl', foot)))) : null));
   const low = rows.slice().sort((a, b) => a.tech / a.x.marks - b.tech / b.x.marks)[0], again = h('div');
-  again.append(h('div.row', h('a.btn.pri', { href: '#/tasks' }, 'Practise a written task'), h('button.btn.quiet', { 'data-t': 'remock', onclick: () => ask(again, 'Clear your answers and sit the mock again? Your totals are kept.', 'Clear and restart', () => { R.parts = Object.fromEntries(K.parts.map(x => [x.id, newWork()])); R.secs = 0; R.task = 1; set('new'); go('#/mock'); }) }, 'Sit it again')));
+  again.append(h('div.row', h('a.btn.pri', { href: '#/tasks' }, 'Practise a written task'), h('button.btn.quiet', { 'data-t': 'remock', onclick: () => ask(again, 'Clear your answers and sit the mock again? Your totals are kept.', 'Clear and restart', () => { R.parts = Object.fromEntries(K.parts.map(x => { const nw = { ...newWork(), vc: R.parts[x.id].vc }; edited(nw); return [x.id, nw]; })); R.secs = 0; R.task = 1; set('new'); go('#/mock'); }) }, 'Sit it again')));
   m.append(h('div.stack', h('h1', 'Mock results'), h('div.sheet.margin.stack-s', { 'data-t': 'mockresult' }, h('p.total', h('span.dbl', `${mark(sumT + sumS)} of 100`)), h('p', `${sumT} technical and ${mark(sumS)} professional skills, in ${clock(R.secs)} of ${clock(K.minutes * 60)}.`), h('p.muted', 'This comes from your own marking of a practice exam. Use it to choose what to work on. It does not predict your result.')),
     table('By syllabus area', 'Technical marks by area', Object.entries(byArea).sort().map(([a, v]) => [`${a}  ${areaName(a)}`, v.got, v.of]), `${sumT} of 80`), h('p.muted.small', 'Each part is counted under its main area, although answers draw on several.'),
     table('By professional skill', 'Skill', rows.map(r => [skillName(r.x.skills[0].skill), r.w.band || 0, skMarks(r.x)]), `${mark(sumS)} of 20`),
@@ -424,9 +492,9 @@ function technique(m) {
 }
 function progress(m) {
   m.className = 'narrow'; const msg = h('p', { role: 'status', 'data-t': 'iomsg' }), imp = h('div'), rst = h('div');
-  const file = h('input', { type: 'file', accept: '.json,application/json', id: 'imp', 'data-t': 'import', onchange: async e => { const f = e.target.files[0]; if (!f) return; try { if (f.size > 8e6) throw 0; const d = JSON.parse(await f.text()); if (obj(d).app !== 'acca-practice' || !obj(d.data).exams) throw 0; if (d.data.v > VERSION) { msg.textContent = 'That file comes from a newer version of this site.'; return; } const nw = clean(d.data), n = Object.values(nw.exams).reduce((a, x) => a + Object.keys(x.q).length, 0); ask(imp, `Replace the progress in this browser with the file from ${d.saved ? fmtDate(d.saved) : 'an unknown date'} (${plural(n, 'question')} tried)?`, 'Replace', () => { S = nw; save(); theme(); render(); document.querySelector('[data-t=iomsg]').textContent = 'Progress imported.'; }); } catch (x) { msg.textContent = 'That file is not a progress file from this site. Nothing was changed.'; e.target.value = ''; } } });
+  const file = h('input', { type: 'file', accept: '.json,application/json', id: 'imp', 'data-t': 'import', onchange: async e => { const f = e.target.files[0]; if (!f) return; try { if (f.size > 8e6) throw 0; const d = JSON.parse(await f.text()); if (obj(d).app !== 'acca-practice' || !obj(d.data).exams) throw 0; if (d.data.v > VERSION) { msg.textContent = 'That file comes from a newer version of this site.'; return; } const nw = clean(d.data), n = Object.values(nw.exams).reduce((a, x) => a + Object.keys(x.q).length, 0); ask(imp, `Replace the progress in this browser with the file from ${d.saved ? fmtDate(d.saved) : 'an unknown date'} (${plural(n, 'question')} tried)?`, 'Replace', () => { S = nw; S.epoch = Date.now(); save(); theme(); render(); document.querySelector('[data-t=iomsg]').textContent = 'Progress imported.'; }); } catch (x) { msg.textContent = 'That file is not a progress file from this site. Nothing was changed.'; e.target.value = ''; } } });
   imp.append(h('label.stack-s', { for: 'imp', style: 'display:grid' }, 'Choose a progress file', file));
-  rst.append(h('button.btn.danger', { 'data-t': 'reset', onclick: () => ask(rst, 'Delete all progress, answers and marks in this browser? This cannot be undone. Export a copy first if you may want it.', 'Delete everything', () => { S = clean({ settings: S.settings }); save(); render(); document.querySelector('[data-t=iomsg]').textContent = 'All progress has been deleted.'; }) }, 'Reset progress'));
+  rst.append(h('button.btn.danger', { 'data-t': 'reset', onclick: () => ask(rst, 'Delete all progress, answers and marks in this browser? This cannot be undone. Export a copy first if you may want it.', 'Delete everything', () => { S = clean({ settings: S.settings, epoch: Date.now() }); save(); render(); document.querySelector('[data-t=iomsg]').textContent = 'All progress has been deleted.'; }) }, 'Reset progress'));
   const th = h('select', { 'data-t': 'theme', onchange: e => { S.settings.theme = e.target.value; save(); theme(); } }, [['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']].map(([v, t]) => h('option', { value: v }, t))); th.value = S.settings.theme;
   m.append(h('div.stack', h('h1', 'Your data and settings'), msg, h('div.sheet.stack', h('h2', 'Settings'), h('div.formgrid', sittingFields(render), h('label', 'Appearance', th))),
     h('div.sheet.stack-s', h('h2', 'Export'), h('p', 'Progress is kept only in this browser. Save a copy to move to another device, or before you clear your browser data. The file includes the answers you have written.'), h('button.btn', { 'data-t': 'export', onclick: () => { const u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'acca-practice', saved: Date.now(), data: S })], { type: 'application/json' })); const a = h('a', { href: u, download: `acca-practice-${today()}.json` }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 5000); msg.textContent = 'Progress file saved to your downloads.'; } }, 'Export progress')),

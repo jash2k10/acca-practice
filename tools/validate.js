@@ -30,7 +30,7 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
     if (!meta.areas.some(a => a.id === c.area)) err(c.id, 'bad area');
     if (!meta.labels[c.label]) err(c.id, 'bad label'); if (!['high', 'medium', 'low'].includes(c.priority)) err(c.id, 'bad priority');
     const w = words([c.idea, c.why, c.example, c.trap].join(' ')); if (w < E.cardWords[0] || w > E.cardWords[1]) err(c.id, `card has ${w} words`);
-    const n = questions.filter(q => q.card === c.id).length; if (n !== E.questionsPerCard) err(c.id, `has ${n} questions`);
+    const n = questions.filter(q => q.card === c.id).length; if (n < E.questionsPerCard[0] || n > E.questionsPerCard[1]) err(c.id, `has ${n} questions`);
   });
 
   // questions
@@ -57,6 +57,8 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
       const right = o.filter(x => x.correct);
       if (q.type === 'multi') { if (right.length < 2 || right.length === o.length) e('multi needs 2+ right and 1+ wrong'); if (!/\bTWO\b/.test(q.stem) || right.length !== 2) e('stem must say how many'); }
       else if (right.length !== 1) e(`needs exactly one right option, has ${right.length}`);
+      // examiners give no marks for questions, so a sceptical reply that is right must be made of statements
+      if (q.type === 'sceptic') { right.forEach(x => { if (x.text.includes('?')) e('the right sceptical reply is phrased as a question'); }); }
       if (PICK.includes(q.type)) {
         const i = o.findIndex(x => x.correct); (pos[o.length] = pos[o.length] || Array(o.length).fill(0))[i]++;
         if (q.type !== 'flaw') { picks++; const r = 1 + o.filter(x => x.text.length > o[i].text.length).length; rank[r] = (rank[r] || 0) + 1; if (r === 1) longest++; }
@@ -74,6 +76,7 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
     if (t.exhibits.length < exhibitsNeeded) err(t.id, 'too few exhibits'); t.exhibits.forEach(x => str(x.id, x, ['title', 'source', 'body']));
     const sum = t.checklist.reduce((a, k) => a + k.marks, 0); if (sum !== t.marks) err(t.id, `checklist adds to ${sum}, task has ${t.marks}`);
     t.checklist.forEach(k => { str(k.id, k, ['text', 'accept']); if (![1, 2].includes(k.marks)) err(k.id, 'odd marks'); });
+    if (t.skills.some(s => s.skill === 'scepticism') && t.model.includes('?')) err(t.id, 'scepticism model answer contains a question');
     if (!t.hints || t.hints.length < 2) err(t.id, 'needs hints');
     t.skills.forEach(s => { if (!meta.skills[s.skill]) err(t.id, 'unknown skill'); if (!(s.marks > 0)) err(t.id, 'skill marks missing'); });
   };
@@ -89,7 +92,14 @@ for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root
     console.log(`  mock: ${tech} technical + ${st} skills, ${m.parts.length} parts, pre-seen ${words(m.preseen)} words`);
   });
 
+  const pre = mocks.map(m => [m.id, words(m.preseen)]); pre.forEach(([i, w]) => { if (w < E.preseenWords[0] || w > E.preseenWords[1]) err(i, `pre-seen has ${w} words`); });
+  meta.sittings.forEach(s => { if (!/^\d{4}-\d\d-\d\d$/.test(s.from) || !s.from.startsWith(s.id)) err('sittings', s.id); }); if (!meta.sittings.some(s => s.id === meta.defaultSitting)) err('sittings', 'no default');
+  guide.skills.filter(s => s.skill === 'scepticism').forEach(s => { if (s.strong.includes('?')) err('guide', 'strong scepticism example is a question'); });
+
   // syllabus coverage
+  const quick = new Set(questions.flatMap(q => q.codes)); const cardsOnly = [...all].filter(c => /^[A-H]/.test(c) && !quick.has(c));
+  if (cardsOnly.length) err('coverage', 'no quick question on: ' + cardsOnly);
+  cards.forEach(c => { const q = new Set(questions.filter(x => x.card === c.id).flatMap(x => x.codes)); c.codes.forEach(k => { if (/^[A-H]/.test(k) && !q.has(k)) err(c.id, `outcome ${k} is not practised on this card`); }); });
   const onCards = new Set([...cards.flatMap(c => c.codes), ...guide.skills.flatMap(s => s.codes), ...guide.digital.codes]);
   const onWork = new Set([...questions, ...tasks, ...mocks.flatMap(m => m.parts)].flatMap(x => x.codes));
   const noCard = [...all].filter(c => !onCards.has(c)), noWork = [...all].filter(c => !onWork.has(c));

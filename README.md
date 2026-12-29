@@ -18,4 +18,11 @@ A static study site. First exam: Strategic Business Leader (SBL), June 2027 syll
 2. Add the other five JSON files. `tools/import.js` can create them from plain-text drafts; its parser shows the format.
 3. Run validate and build. An exam picker appears once there are two exams. Page text that names SBL facts (About, Mock) needs a review for the new exam.
 
-Progress is saved in localStorage under `acca-practice:v1`, separately for each exam.
+Progress is saved in localStorage under `acca-practice:v1`, separately for each exam. Several tabs may be open: `merge()` in `src/app.js` combines changes before each write. Typed text records which tab edits it has seen (`vc`). If two tabs changed the same answer without seeing each other, the second version is kept in `other` and shown to the learner. A reset or import raises `epoch`, which replaces the data in every tab.
+
+## Rules that the validator enforces
+
+- Each card has 4 to 6 questions, and they practise every outcome listed on the card.
+- The right reply to a scepticism question, and any scepticism model answer, contains no question. ACCA's examiners give no marks for questions.
+- The mock pre-seen has 2,300 to 2,800 words. `tools/figures.js` checks that its tables add up and agree with the exhibits.
+- Sitting dates in `meta.json` come from ACCA's exam timetable. Check them there before each session.
