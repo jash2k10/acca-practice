@@ -1,0 +1,1 @@
+{ "name": "acca-practice", "version": "1.0.0", "private": true, "scripts": { "validate": "node tools/validate.js && node tools/figures.js", "build": "node build.js && node tools/blind.js", "test": "node test/e2e.js" } }
