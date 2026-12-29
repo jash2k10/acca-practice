@@ -1,0 +1,63 @@
+{
+ "id": "sbl",
+ "code": "SBL",
+ "name": "Strategic Business Leader",
+ "minutesTotal": 195,
+ "minutesPerMark": 1.95,
+ "writingMinutesPerMark": 1.65,
+ "technicalMarks": 80,
+ "skillsMarks": 20,
+ "defaultSitting": "2027-06",
+ "sittings": [
+  { "id": "2027-03", "label": "March 2027", "from": "2027-03-01" },
+  { "id": "2027-06", "label": "June 2027", "from": "2027-06-01", "note": "The last SBL sitting before the exam is redesigned." }
+ ],
+ "areas": [
+  { "id": "A", "name": "Leadership" },
+  { "id": "B", "name": "Governance and sustainability" },
+  { "id": "C", "name": "Strategy" },
+  { "id": "D", "name": "Risk" },
+  { "id": "E", "name": "Technology and data" },
+  { "id": "F", "name": "Control and audit" },
+  { "id": "G", "name": "Finance" },
+  { "id": "H", "name": "Success, change and projects" }
+ ],
+ "skills": {
+  "communication": "Communication",
+  "commercial": "Commercial acumen",
+  "analysis": "Analysis",
+  "scepticism": "Scepticism",
+  "evaluation": "Evaluation"
+ },
+ "bands": [
+  { "score": 0, "label": "Not shown", "text": "Generic, copied, or off the requirement." },
+  { "score": 1.33, "label": "Limited", "text": "Right format and some relevant points, but the skill appears only now and then." },
+  { "score": 2.66, "label": "Good", "text": "The skill runs through most of the answer, which is applied and organised." },
+  { "score": 4, "label": "Strong", "text": "The skill drives the answer: prioritised, supported by evidence, right tone, no padding." }
+ ],
+ "labels": {
+  "both": "Current SBL and redesigned S2",
+  "current": "Current SBL only",
+  "redesigned": "Redesigned S2 only"
+ },
+ "links": [
+  { "text": "ACCA past exams and question practice for SBL", "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/past-exam-papers.html" },
+  { "text": "ACCA SBL technical articles, including the four lines of defence", "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/defence-assurance-mapping.html" },
+  { "text": "ACCA SBL syllabus and study guide, 2026 to 2027 (copy hosted by a training provider)", "url": "https://www.academyofbusiness.pl/wp-content/uploads/2025/08/sbl_s26_j27_syllabus_and_study_guide.pdf" },
+  { "text": "ACCA transition tool for the new qualification", "url": "https://www.accaglobal.com/future-acca-qualification-transition-tool.html" },
+  { "text": "ACCA timeline for the new qualification", "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html" }
+ ],
+ "outcomes": {
+  "A": ["A1a","A1b","A1c","A2a","A2b","A2c","A2d","A3a","A3b","A3c","A3d","A3e"],
+  "B": ["B1a","B1b","B2a","B2b","B2c","B3a","B3b","B3c","B3d","B4a","B4b","B4c","B4d","B4e","B4f","B5a","B5b","B5c","B5d","B5e","B5f","B5g","B5h","B6a","B6b","B6c","B6d"],
+  "C": ["C1a","C1b","C2a","C2b","C2c","C2d","C2e","C3a","C3b","C3c","C3d","C3e","C4a","C4b","C4c","C4d","C5a","C5b","C5c","C5d","C5e","C5f"],
+  "D": ["D1a","D1b","D1c","D1d","D1e","D1f","D1g","D1h","D2a","D2b","D2c","D2d","D2e","D2f","D2g"],
+  "E": ["E1a","E1b","E1c","E2a","E2b","E2c","E3a","E3b","E4a","E4b","E4c","E4d","E4e","E5a","E5b","E5c","E5d"],
+  "F": ["F1a","F1b","F1c","F1d","F1e","F2a","F2b","F2c","F2d","F3a","F3b","F3c"],
+  "G": ["G1a","G1b","G2a","G2b","G2c","G2d","G2e","G2f","G3a","G3b"],
+  "H": ["H1a","H1b","H2a","H2b","H3a","H3b","H4a","H4b","H5a","H5b","H5c","H5d","H5e","H5f","H5g","H6a","H6b","H6c","H6d","H6e","H6f","H6g","H6h"],
+  "I": ["I1a","I1b","I1c","I2a","I2b","I2c","I3a","I3b","I3c","I4a","I4b","I4c","I5a","I5b","I5c"],
+  "J": ["J1","J2","J3","J4"]
+ },
+ "expected": { "cards": 40, "questions": 160, "questionsPerCard": 4, "tasks": 12, "cases": 3, "mocks": 1, "skillMarksEach": 4, "numericRange": [12, 20], "cardWords": [130, 210] }
+}

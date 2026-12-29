@@ -1,0 +1,669 @@
+[
+ {
+  "id": "sbl-c01",
+  "area": "A",
+  "title": "Leadership qualities, entrepreneurs and intrapreneurs",
+  "codes": [
+   "A1a",
+   "A1b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Leadership qualities are the personal attributes that make people willing to follow someone: vision, integrity, resilience, good judgement, the ability to listen and to communicate. They are different from management tasks, such as setting budgets. An entrepreneur uses these qualities to start something new at their own risk. An intrapreneur does something similar inside an existing organisation, using its money and people.",
+  "why": "Tasks often describe a leader's behaviour and ask whether it suits what the organisation faces next. You earn marks by linking a quality to evidence and to the challenge ahead.",
+  "example": "A regional bakery's new chief executive visits every site, admits a failed product launch was her decision, and explains the recovery plan. Openness and accountability matter here because staff trust is low and the plan needs them to change their shifts. A bakery supervisor who trials a subscription box with a small approved budget is acting as an intrapreneur.",
+  "trap": "If the requirement says qualities, do not list leadership styles or management duties. \"She holds weekly meetings\" is an activity. \"She listens before deciding\" is a quality."
+ },
+ {
+  "id": "sbl-c02",
+  "area": "A",
+  "title": "Choosing a leadership style for change",
+  "codes": [
+   "A2b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "The same change can be led in different ways. At one end, leaders explain, involve people and share decisions. At the other, they direct or even force the change through. No style is best everywhere. The fit depends on how much time there is, how much staff know, how ready they are, and how much power the leader holds.",
+  "why": "Examiners want a style justified by the facts in the case, not a description of all of them. A mix is often sensible: firm on the goal, open on how to reach it.",
+  "example": "A care-home group must replace its medicines record within three weeks after a regulator's warning. There is no time for wide consultation on whether to change, so leaders direct the deadline and the new rules. They still ask senior carers to shape the training rota, because carers know when wards are quiet.",
+  "trap": "Lewin's unfreeze, change, refreeze describes a process, not a style. Also, do not drift into judging whether the change itself is a good idea."
+ },
+ {
+  "id": "sbl-c03",
+  "area": "A",
+  "title": "Culture and the cultural web",
+  "codes": [
+   "A2a",
+   "A2c",
+   "A2d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Culture is \"how things are done here\". It is visible in stories people tell, symbols, daily routines, who really holds power, how the organisation is structured and what it measures. The cultural web is a way of collecting these clues around one central paradigm: the assumptions everybody takes for granted.",
+  "why": "Strategy fails when culture pulls the other way. You are expected to say which cultural clue helps or blocks the strategy, and what leaders should change.",
+  "example": "An engineering firm wants to sell long service contracts. Its stories celebrate heroic emergency repairs, and its bonus rewards call-outs. Both tell staff that breakdowns are good news. The firm should reward uptime instead, and publicise engineers who prevented a failure.",
+  "trap": "Labelling six elements of the web is only sorting. Marks come from the effect on the strategy and the practical change that follows. You do not need to fill in every element."
+ },
+ {
+  "id": "sbl-c04",
+  "area": "A",
+  "title": "Responsible leadership, ethics codes and public value",
+  "codes": [
+   "A1c",
+   "A3a",
+   "A3b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Responsible leaders look past short-term profit and consider everyone affected by a decision. Public value means the benefit that society gets, not only customers. For accountants, the ethics code sets five principles: integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour.",
+  "why": "You may have to judge a manager's behaviour. Name the principle at stake, show which fact threatens it, and say what a responsible leader would do now.",
+  "example": "A finance director is asked to delay telling a bank that a loan condition will be broken. Staying silent would mislead the lender, which conflicts with integrity. A responsible response is to tell the board, inform the bank promptly and bring a recovery plan. This protects trust, which the company will need when it renegotiates.",
+  "trap": "Do not lose the word \"responsible\". An answer about motivating staff and setting targets describes general management, not responsible leadership."
+ },
+ {
+  "id": "sbl-c05",
+  "area": "A",
+  "title": "Ethical threats, conflicts of interest and safeguards",
+  "codes": [
+   "A3c",
+   "A3d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "An ethical threat is a pressure that could bend someone's judgement. The five usual types are self-interest (you gain), self-review (you check your own work), advocacy (you promote someone's position), familiarity (you are too close) and intimidation (you are pressured). A safeguard removes the threat or reduces it to an acceptable level.",
+  "why": "Spotting the awkward fact is only the start. Marks follow from naming the threat, explaining what could go wrong, and suggesting a safeguard that fits its size.",
+  "example": "A procurement manager's brother owns a firm bidding for a cleaning contract. This is a self-interest and familiarity threat: the best bid may lose, and other suppliers may stop bidding. The manager should declare the interest and take no part in scoring. A colleague outside her team should make the award.",
+  "trap": "\"Her brother owns the bidder\" is a fact, not an analysis. Equally, jumping to dismissal is rarely proportionate when nothing improper has been shown."
+ },
+ {
+  "id": "sbl-c06",
+  "area": "A",
+  "title": "Preventing fraud, bribery and corruption",
+  "codes": [
+   "A3e"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Fraud is deception for gain. Bribery is offering or taking something of value to influence a decision improperly. Corruption is the wider abuse of entrusted power. Prevention combines the right tone from leaders, clear policies, checks on suppliers and agents, controls over payments, training, and a safe way to speak up.",
+  "why": "Good answers are practical. They target the point where the wrongdoing could happen, and they show how the organisation would notice it.",
+  "example": "A construction exporter pays overseas agents 12% commission when the usual rate is 4%. Nobody has asked why. High unexplained commission could hide bribes, so the firm should check agents' ownership, require evidence of work done, and have commissions above a set limit approved by someone outside sales.",
+  "trap": "Unusual facts are warning signs, not proof. Never state that a named person has committed fraud unless the case says so. Recommend a fair investigation and careful wording."
+ },
+ {
+  "id": "sbl-c07",
+  "area": "B",
+  "title": "Agency, ownership and institutional investors",
+  "codes": [
+   "B1a",
+   "B1b",
+   "B3a"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "labelNote": "Agency theory is not named in the redesigned S2 study guide, although the ideas about oversight remain useful.",
+  "idea": "When owners do not run the business, they rely on managers to act for them. The owners are the principal; the managers are the agent. The two may want different things, and managers know more. Governance tries to close that gap through reporting, independent directors, pay design and votes. Institutional investors, such as pension funds, hold large stakes and can push boards to improve.",
+  "why": "The idea is useful when you can say exactly who the principal is, what the agent wants instead, and what it costs to align them.",
+  "example": "A listed packaging company's managers plan a large purchase that would double the company's size, and their bonuses are based on revenue. Shareholders bear the risk of overpaying. A pension fund holding 9% could ask the chair for the independent valuation and vote against the pay policy.",
+  "trap": "Reciting the theory earns little. In a charity or public body there are no shareholders, so identify whose interests the managers should be serving."
+ },
+ {
+  "id": "sbl-c08",
+  "area": "B",
+  "title": "Stakeholder power, interest and conflict",
+  "codes": [
+   "B2a",
+   "B2b",
+   "B4a"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Stakeholders are people who affect, or are affected by, a decision. Mendelow's grid ranks them by power and by interest. High on both means involve them closely. High power but low interest means keep them satisfied. Low power but high interest means keep them informed. Low on both means minimal effort.",
+  "why": "Ratings shape who is consulted, what is reported to whom, and which conflict must be resolved first. Each rating needs a reason from the case.",
+  "example": "A hospital trust plans to close a village clinic. The health ministry funds the trust, so its power is high; an approaching election makes its interest high too. Patients' interest is high, but alone they have little power. If they win over the local press, their power rises quickly.",
+  "trap": "Rate interest in this decision, not interest in the organisation generally. And do not assume low power means low importance: ignoring those most harmed is still an ethical problem."
+ },
+ {
+  "id": "sbl-c09",
+  "area": "B",
+  "title": "Social responsibility and sustainability",
+  "codes": [
+   "B2c",
+   "B4d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Social responsibility means taking ownership of the effects an organisation has on people and the environment, beyond what the law requires. Its footprint can be harmful, such as pollution or unsafe work, or helpful, such as local jobs. Sustainability means meeting today's needs without leaving others to pay later.",
+  "why": "You are usually asked to judge or improve a real programme. Strong answers tie each action to this organisation's largest impacts and show the business consequence.",
+  "example": "A furniture maker sponsors a football team but buys timber from unverified forests. The sponsorship is welcome, yet its largest impact is in the supply chain. Certified timber would raise costs by an estimated 3%, but it would protect contracts with public buyers who already ask about sourcing.",
+  "trap": "Sustainability is wider than the environment. Include employees, suppliers and communities where the facts support it. Avoid theory about why businesses should be good; discuss what this one should do."
+ },
+ {
+  "id": "sbl-c10",
+  "area": "B",
+  "title": "Governance approaches, ownership models and ICGN",
+  "codes": [
+   "B3b",
+   "B3c",
+   "B3d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "A rules-based approach sets legal requirements that must be met. A principles-based approach sets expectations and asks companies to comply or explain why not. Family firms, joint stock companies and co-operatives are owned differently, so they need different balances of oversight. The ICGN Global Governance Principles offer an international baseline, covering areas such as board independence, culture, pay, risk, reporting and shareholder rights.",
+  "why": "You may advise a growing company on what good governance looks like. Use principles to judge the facts and explain the benefit to this owner.",
+  "example": "A family-owned brewery wants outside investors. The founder is chair and chief executive, and all directors are relatives. Investors would see unchecked power. Separating the two roles and adding independent directors would give them confidence that their interests will be heard.",
+  "trap": "Do not assume one country's code applies. The case may be set in an invented country. Test the idea, not a paragraph number."
+ },
+ {
+  "id": "sbl-c11",
+  "area": "B",
+  "title": "Integrated reporting and the six capitals",
+  "codes": [
+   "B4b",
+   "B4c",
+   "B4f"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "Integrated reporting carries into S2, but the six capitals are not named in its study guide.",
+  "idea": "An integrated report explains how an organisation creates value over time. It looks at six capitals: financial, manufactured, intellectual, human, social and relationship, and natural. Outside assurance on the report can make readers more confident that it is relevant and reliable.",
+  "why": "Requirements usually ask how the approach would help this organisation or its stakeholders. Show what a capital reveals that the financial statements hide.",
+  "example": "A bus company reports record profit. Its integrated report also shows driver turnover rising from 11% to 24% (human capital) and an ageing fleet (manufactured capital). Investors can now see that today's profit may be borrowed from tomorrow's service.",
+  "trap": "Manufactured capital, such as buildings, vehicles and equipment, is the one learners most often forget. Also, if you are asked to explain the value of integrated reporting, do not write the report itself."
+ },
+ {
+  "id": "sbl-c12",
+  "area": "B",
+  "title": "Environmental management systems",
+  "codes": [
+   "B4e"
+  ],
+  "priority": "low",
+  "label": "current",
+  "labelNote": "EMAS and ISO 14000 are not named in the redesigned S2 study guide.",
+  "idea": "An environmental management system is the internal machinery for controlling environmental impact: set a policy, identify impacts, set targets, act, check and improve. ISO 14000 is a family of international standards for this. EMAS is a European Union scheme that goes further in one respect: organisations publish an environmental statement that is independently verified.",
+  "why": "This is a lighter topic. You need to describe what such a system does and say what an organisation would gain from having one.",
+  "example": "A paint manufacturer has a pledge to cut waste but no data by production line. A management system would make it record waste at each line, give a manager responsibility, and check progress. That turns a promise into something it can control and show to customers.",
+  "trap": "A management system is not an external report, and a certificate does not prove that emissions are low. It shows that impacts are being managed in an organised way."
+ },
+ {
+  "id": "sbl-c13",
+  "area": "B",
+  "title": "Board duties, structure and non-executives",
+  "codes": [
+   "B5a",
+   "B5b",
+   "B5c"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "Two-tier boards are not named in the redesigned S2 study guide.",
+  "idea": "The board sets direction, oversees managers and sets the tone from the top. In a unitary board, executives and non-executives sit together and share responsibility. In a two-tier structure, a supervisory board oversees a separate management board. Non-executive directors bring challenge, outside experience and independence, because they do not run the business day to day.",
+  "why": "Cases often show a board that looks fine on paper but does not challenge. Point to the evidence, then its consequence.",
+  "example": "A software group has four non-executives. Two have served for 14 years and one is a major supplier. They receive board papers the night before. Numbers alone suggest balance, but long service, a business tie and late papers all weaken scrutiny of a risky launch.",
+  "trap": "Read the narrow requirement. If you are asked how the non-executives performed over one event, a general list of what non-executives do will miss most of the marks."
+ },
+ {
+  "id": "sbl-c14",
+  "area": "B",
+  "title": "Board diversity, induction, appraisal and development",
+  "codes": [
+   "B5d",
+   "B5e"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "A diverse board brings different experience, backgrounds and ways of thinking, which reduces the risk of everyone sharing the same blind spot. Induction helps a new director understand the business quickly. Appraisal checks how the board, its committees and individual directors perform. Continuing development keeps their knowledge current.",
+  "why": "Good answers connect a gap on the board to a decision it is about to make, and then suggest a practical way to fill it.",
+  "example": "A retailer is moving most of its sales online, yet all seven directors built their careers running shops. The gap is not simply gender or age; it is digital experience. Recruiting one director from online retail, with an induction that includes time in stores, would improve challenge without losing trading knowledge.",
+  "trap": "\"More diverse\" does not mean \"bigger\". Nor is diversity only about gender. Avoid tokenism: explain what the new voice adds, and how the chair will make sure it is heard."
+ },
+ {
+  "id": "sbl-c15",
+  "area": "B",
+  "title": "Board committees",
+  "codes": [
+   "B5f"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Committees let a smaller group of directors study sensitive matters in depth. The audit committee oversees reporting, internal control and auditors. The remuneration committee sets executive pay. The nomination committee plans board appointments and succession. A risk committee may oversee the risk framework. Their independence matters because executives should not control their own pay, scrutiny or replacement.",
+  "why": "You may be asked which committee should act, or whether one is needed. The board as a whole stays responsible, even when it delegates the work.",
+  "example": "At a chemicals company the chief executive chairs the remuneration committee. Even if the pay awards are fair, investors cannot be confident of that. An independent non-executive should take the chair, and the chief executive should leave while their own pay is discussed.",
+  "trap": "Pay is not the nomination committee's job. Check too that the case company actually has the committee before you send it work. A smaller organisation may need to create one or give the role to independent directors."
+ },
+ {
+  "id": "sbl-c16",
+  "area": "B",
+  "title": "Directors' remuneration",
+  "codes": [
+   "B5g",
+   "B5h"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Pay should attract and keep capable directors, reward long-term success and be fair enough to defend. Packages often mix salary, annual bonus, long-term incentives such as shares, pensions and other benefits. Contract terms matter too: long notice periods can reward failure. Regulation, strategy and the job market all influence the right level.",
+  "why": "Tasks often give you a package and ask for its merits and its weaknesses. Test each part against the behaviour it encourages.",
+  "example": "A shipping firm pays a bonus of 60% of salary for growth in revenue. Managers could win unprofitable contracts and still be paid. Linking part of the bonus to return on capital, safety and customer retention, with some paid in shares held for three years, would support lasting performance.",
+  "trap": "A bonus for simply staying in post does not reward performance. Share options cannot work for a charity, because it has no shares. If asked to discuss, cover strengths as well as faults."
+ },
+ {
+  "id": "sbl-c17",
+  "area": "B",
+  "title": "Public sector, charities and NGOs",
+  "codes": [
+   "B6a",
+   "B6b",
+   "B6c",
+   "B6d"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "These bodies exist to deliver a mission or public service rather than profit. Success is judged by the three Es: economy (buying inputs at the right cost), efficiency (getting more output from inputs) and effectiveness (achieving the aim). Public bodies also answer to elected politicians, so priorities can change with an election.",
+  "why": "You need to pick measures and governance that suit the mission. Funders, users and taxpayers may want different things.",
+  "example": "A city library service cuts its cost per loan by 15% by closing branches in poorer areas. Efficiency improved. Effectiveness fell, because the council's aim was to raise reading among children there. A sensible report would show both results, not only the saving.",
+  "trap": "Do not apply a pure profit test, or recommend dividends and share schemes. Financial control still matters though: a charity that runs out of cash cannot help anyone."
+ },
+ {
+  "id": "sbl-c18",
+  "area": "C",
+  "title": "Strategic planning, drift and scenarios",
+  "codes": [
+   "C1a",
+   "C1b",
+   "C2b",
+   "C2c",
+   "C2e"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Strategy sets long-term direction and commits resources. Johnson, Scholes and Whittington describe three linked parts: understanding the strategic position, making choices, and putting strategy into action. Strategic drift happens when an organisation changes more slowly than its environment, so the gap widens quietly. Scenarios are a few believable futures used to test plans.",
+  "why": "Use these ideas to diagnose a situation. Explain why the drift occurred, or what a plan should look like if the future turns out differently.",
+  "example": "A travel guide publisher improved its printed books each year while readers moved to phones. Every small step seemed sensible, yet sales fell by a third. Testing a \"print becomes a gift item\" scenario would have led it to invest earlier in licensed digital content.",
+  "trap": "Do not describe the planning model when you are asked for a judgement. And a scenario is not a forecast. You do not pick the most likely one and ignore the rest."
+ },
+ {
+  "id": "sbl-c19",
+  "area": "C",
+  "title": "The wider environment and national advantage",
+  "codes": [
+   "C2a",
+   "C2d"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "PESTEL prompts you to look at political, economic, social, technological, environmental and legal influences outside the organisation. Porter's Diamond asks why firms in one country are strong in an industry: skilled resources, demanding home customers, strong local suppliers, and vigorous rivalry.",
+  "why": "A factor only matters when you explain its effect on this organisation and how large or urgent it is. Two well-explained factors beat six labels.",
+  "example": "A new law will ban disposable vapes in 18 months. For a convenience chain that earns 8% of gross profit from them, this is a legal factor with a clear date and a measurable gap to fill. It can trial replacement products now, while the income still exists.",
+  "trap": "Do not list factors with no impact. These models look outward, so they do not answer a question about internal weaknesses. Do not argue over whether a tax is political or economic: the effect earns the credit."
+ },
+ {
+  "id": "sbl-c20",
+  "area": "C",
+  "title": "Industry competition, customers and markets",
+  "codes": [
+   "C3a",
+   "C3b",
+   "C3e"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Porter's five forces explain how much profit an industry lets its members keep: rivalry, new entrants, substitutes, and the bargaining power of buyers and of suppliers. Segmentation splits a market into groups with different needs, so that an organisation can choose which to serve.",
+  "why": "Say how strong a force is, why, and what it does to prices, costs or profit. Then suggest a response.",
+  "example": "A commercial laundry earns 45% of its revenue from one hotel group whose contract ends this year. Rival laundries offer a similar service, so buyer power is strong and a price cut is likely. Growing the care-home segment, where hygiene records matter more than price, would reduce that dependence.",
+  "trap": "Naming the force is not enough, and \"high competition\" explains nothing. Remember that a substitute meets the same need in a different way. A rival laundry is a competitor; the hotel buying its own washing machines is a substitute."
+ },
+ {
+  "id": "sbl-c21",
+  "area": "C",
+  "title": "Value chain and value networks",
+  "codes": [
+   "C3c",
+   "C3d"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "The value chain breaks an organisation into activities. Primary ones handle inputs, operations, outward delivery, marketing and sales, and service. Support ones include procurement, technology, people and infrastructure. Advantage comes from doing certain activities better, or cheaper, or linking them well. A value network looks wider, at suppliers, partners and customers.",
+  "why": "The point is to find where value is created or lost, and then decide what to improve, keep or hand to a partner.",
+  "example": "An online plant shop receives many complaints about dead plants. The cause is not customer service. Plants wait two days in an unheated warehouse before collection. Fixing the link between operations and delivery would cut refunds and protect its promise of \"healthy on arrival\".",
+  "trap": "Sorting activities into boxes is not analysis. Say which activity gives an advantage, or destroys value, and why customers would notice. Do not outsource the activity that makes the organisation special without thinking hard."
+ },
+ {
+  "id": "sbl-c22",
+  "area": "C",
+  "title": "Strategic capability, knowledge and SWOT",
+  "codes": [
+   "C4a",
+   "C4b",
+   "C4c",
+   "C4d"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Capability comes from resources (what you have) and competences (what you do well). Threshold capabilities let you compete at all. Unique resources and core competences help you win, especially when rivals cannot easily copy them. Knowledge counts too, including know-how that lives only in people's heads. SWOT brings internal strengths and weaknesses together with external opportunities and threats.",
+  "why": "Use the analysis to decide something. Rank the points and match strengths to opportunities.",
+  "example": "A piano restorer has a workshop, tools and a website; rivals have those as well. Its advantage is three craftspeople who can rebuild rare mechanisms. Two retire within four years. Recording their methods and pairing them with apprentices protects the one thing competitors cannot buy.",
+  "trap": "Strengths and weaknesses are internal. Opportunities and threats are external. \"We could open in France\" is a strategic option, not an opportunity; growing French demand is the opportunity. Avoid long, unranked lists."
+ },
+ {
+  "id": "sbl-c23",
+  "area": "C",
+  "title": "Portfolio matrices",
+  "codes": [
+   "C5d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "The study guide also names a public sector portfolio matrix. We could not verify its exact axes and labels, so this card teaches the reasoning without them.",
+  "idea": "The BCG matrix sorts products by market growth and relative market share. Relative share is your share divided by your largest rival's share. Stars have high share in fast growth; cash cows have high share in slow growth; question marks have low share in fast growth; dogs are low on both. For public services, market share means little. Ask instead how much a service is needed and supported, and how well the body can deliver it.",
+  "why": "The matrix helps allocate money and attention across a portfolio. Your comments on what to do next carry the marks.",
+  "example": "A pet-food company has 18% of the cat-treat market; its largest rival has 12%. Relative share is 1.5, so it leads. The market grows at 2%. This looks like a cash cow: protect it, spend carefully, and use the cash for newer lines.",
+  "trap": "Do not use absolute share: 18% sounds small, yet here it is the leader. Do not sell every dog automatically. It may complete a range or support other sales."
+ },
+ {
+  "id": "sbl-c24",
+  "area": "C",
+  "title": "Growth directions and sustaining advantage",
+  "codes": [
+   "C5b",
+   "C5c",
+   "C5e"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Ansoff's matrix gives four directions: sell more of the same to existing markets (penetration), take existing products to new markets, develop new products for existing customers, or do both at once (diversification). Risk usually rises as you move away from what you know. Advantage can be sustained through the marketing mix, pricing, real differences, and lock-in that makes switching costly.",
+  "why": "You are asked which direction suits this organisation and what could go wrong, not which box it sits in.",
+  "example": "A bicycle repair chain considers selling electric cargo bikes to its existing business customers. This is product development. It already has their trust and workshops, but battery repair needs new skills and stock ties up cash. A two-city pilot with a manufacturer's training would limit the risk.",
+  "trap": "Naming the box and stopping earns very little. Watch the word \"new\": new to the organisation is what matters, even if rivals already sell the product or serve the market."
+ },
+ {
+  "id": "sbl-c25",
+  "area": "C",
+  "title": "Evaluating options, acquisitions and partnering",
+  "codes": [
+   "C5a",
+   "C5f",
+   "H1b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "An organisation can grow alone, buy another business, or work with a partner through a joint venture, alliance, franchise or outsourcing contract. Each trades speed against cost, control and risk. A franchisor owns the brand and system; a franchisee pays to use them.",
+  "why": "This is a frequent source of large tasks. Test an option against strategy, stakeholders, money, skills and risk, then commit to a recommendation.",
+  "example": "A coffee-machine servicing firm wants national coverage within a year. Buying a rival is fast, but it would use all its cash and bring an unhappy workforce. A franchise model needs less capital and uses local owners' energy, but quality control weakens. If its brand rests on reliable repairs, it should franchise slowly with strict training and audits.",
+  "trap": "Avoid generic pros and cons. Do not turn one option's advantage into the other's disadvantage and count it twice. Suitability, acceptability and feasibility can organise your thoughts, but it is optional and often used mechanically."
+ },
+ {
+  "id": "sbl-c26",
+  "area": "D",
+  "title": "Risk strategy, appetite and culture",
+  "codes": [
+   "D1a",
+   "D1b",
+   "D1e",
+   "D1f",
+   "D2a",
+   "D2c"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Risk appetite is the amount of risk an organisation is willing to take to reach its goals. Enterprise risk management looks at risk across the whole organisation, linked to strategy, rather than department by department. A risk manager coordinates and advises, but managers own the risks in their area. Risks change as an organisation grows or its environment shifts.",
+  "why": "You are often asked if the approach to risk fits the strategy, and how to make good habits part of daily work.",
+  "example": "A start-up lender accepts high risk on new products but almost none on customer data. That is coherent: product failures are affordable, and a data breach could cost its licence. Staff need the same message in training, targets and what leaders praise.",
+  "trap": "Risk management does not mean removing all risk. No risk means no return. Also, appointing a risk manager does not transfer responsibility away from the board or from line managers."
+ },
+ {
+  "id": "sbl-c27",
+  "area": "D",
+  "title": "Identifying and assessing risks",
+  "codes": [
+   "D1c",
+   "D1d",
+   "D1g",
+   "D1h",
+   "D2b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "The split between strategic and operational risk, and correlated risks, are not named in the redesigned S2 study guide.",
+  "idea": "A risk is something that might happen, together with its effect. Strategic risks threaten direction or survival; operational risks arise in daily activity. Each is assessed for probability and severity, recorded in a register with an owner, and often shown on a heat map. Correlated risks move together, so one event can trigger several.",
+  "why": "Marks come from a clear chain: cause, event, consequence. Then judge how serious it is, using the case.",
+  "example": "A vineyard relies on one river for irrigation. Condition: low river levels. Risk: water use is restricted in July, the crop shrinks, and supermarket orders are missed. Drought also raises fire risk, so the two are positively correlated. Climate change makes both more likely over time.",
+  "trap": "Do not repeat a condition as if it were a risk. \"The firm has one supplier\" is a fact. \"If that supplier fails, production stops within a week\" is a risk. Avoid treating a heat map score as precise."
+ },
+ {
+  "id": "sbl-c28",
+  "area": "D",
+  "title": "Responding to risk",
+  "codes": [
+   "D2d",
+   "D2e",
+   "D2f"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "TARA gives four responses: transfer (insure or contract out), avoid (stop the activity), reduce (lower the likelihood or impact) and accept (live with it knowingly). ALARP means reducing a risk to a level that is as low as reasonably practicable, where more spending would be out of proportion to the benefit. Diversification spreads risk across activities that do not all suffer together.",
+  "why": "Marks go to specific mitigations that match a specific risk, with an idea of who does what.",
+  "example": "A festival organiser faces bad weather. It insures against cancellation (transfer), lays temporary tracks and sets a wind limit for stages (reduce), and accepts that ticket sales on the day may drop. Moving indoors would avoid the weather, but it would destroy the event's appeal.",
+  "trap": "If mitigation is asked for, do not spend the answer describing risks. \"Improve training\" is too vague. Also, transferring a cost to an insurer does not transfer the damage to your reputation."
+ },
+ {
+  "id": "sbl-c29",
+  "area": "D",
+  "title": "Four lines of defence and assurance mapping",
+  "codes": [
+   "D2g"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "idea": "Assurance comes from several layers. As ACCA teaches it, the first line is operational staff, who work with controls every day. The second is management and specialist oversight, such as compliance teams. The third is internal audit, which gives independent assurance inside the organisation. The fourth is external audit. An assurance map sets key risks against these lines to show gaps and wasteful overlaps.",
+  "why": "You need to place roles correctly and spot risks that everyone assumes somebody else is checking.",
+  "example": "A food wholesaler maps the risk of incorrect allergy labels. Packers check labels, but no manager reviews results, and internal audit has not looked for three years. External audit focuses on the financial statements. The map shows one thin line guarding a risk that could kill someone.",
+  "trap": "Internal audit is the third line, not the second. If it designs or runs controls, it can no longer check them independently. Many sources outside ACCA describe three lines; for this exam, use four."
+ },
+ {
+  "id": "sbl-c30",
+  "area": "E",
+  "title": "Cloud, mobile and smart technology",
+  "codes": [
+   "E1a",
+   "E1b",
+   "E1c"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Cloud computing means renting storage, software or computing power over the internet instead of owning it. Mobile and smart devices let staff, customers and equipment share data anywhere. The gains can include flexible capacity, lower upfront cost and faster updates. The risks include reliance on the provider, connection failures, data location rules, and difficulty in switching.",
+  "why": "The question is usually whether this suits this organisation, so weigh its needs, skills and data against each point.",
+  "example": "A ticketing firm sells most of its tickets in three frantic days each year. Owned servers would sit idle for the rest. Cloud capacity can expand and shrink, which fits its pattern. But an outage in those days would be disastrous, so the contract needs service levels, penalties and a tested fallback.",
+  "trap": "Do not write about IT in general, and do not discuss only cyber risk. Cloud is not automatically cheaper: subscription costs continue for as long as you use it and can rise."
+ },
+ {
+  "id": "sbl-c31",
+  "area": "E",
+  "title": "Big data, analytics, AI and robotics",
+  "codes": [
+   "E2a",
+   "E2b",
+   "E2c",
+   "E3a",
+   "E3b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Big data means large, varied and fast-moving information that can reveal patterns. Analytics turns it into decisions on products, prices and marketing. AI and machine learning find patterns or make predictions, and robotics automates physical or routine work. All of them depend on the quality of the data and on people asking the right questions.",
+  "why": "Expect to balance opportunity against risk, control and ethics. Link the technology to a decision this organisation needs to make.",
+  "example": "An insurer trains a model on ten years of claims to speed up decisions. Simple claims are settled in hours. Yet past decisions were harsher in some postcodes, so the model repeats this. The insurer should test results by customer group, let people appeal to a human, and explain decisions clearly.",
+  "trap": "Never ignore ethics: consent, fairness, jobs and accountability. Do not promise cost savings unless the case supports them. Remember that correlation in data does not prove a cause."
+ },
+ {
+  "id": "sbl-c32",
+  "area": "E",
+  "title": "E-business and e-marketing",
+  "codes": [
+   "E4a",
+   "E4b",
+   "E4c",
+   "E4d",
+   "E4e"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "E-business uses technology across buying, selling and serving. E-marketing differs from traditional marketing in six ways, known as the 6 Is: interactivity, intelligence, individualisation, integration, industry structure and independence of location. Together they help an organisation attract, learn about and keep customers, and manage suppliers.",
+  "why": "Marks come from showing how a digital method would improve a relationship with these particular customers, and how it fits other activities.",
+  "example": "A garden centre collects purchase history through its app (intelligence). In March it reminds customers who bought roses that pruning is due, and links to a short video (individualisation, interactivity). One tap reserves tools at the nearest store (integration). That builds loyalty rather than only pushing offers.",
+  "trap": "Do not list channels such as email and social media without saying what they change for the customer. Consider who is left out, such as customers without smartphones. Online brand damage spreads quickly, so plan how complaints will be handled."
+ },
+ {
+  "id": "sbl-c33",
+  "area": "E",
+  "title": "IT controls and cyber security",
+  "codes": [
+   "E5a",
+   "E5b",
+   "E5c",
+   "E5d"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Controls protect the confidentiality, integrity and availability of information. General controls cover the whole environment: access rights, change control, backups, physical security. Application controls sit inside a system, such as a check that a payment matches an order. Cyber security adds defences against attack, detection, and a rehearsed response.",
+  "why": "Judge the size of the risk to strategy and reputation, then recommend proportionate controls. Boards need to own this, not only the IT team.",
+  "example": "A law firm loses access to its files for four days after a member of staff opens a false invoice. Training alone is not enough. It should limit access rights, add a second login step, keep separate tested backups, and agree who speaks to clients during an incident.",
+  "trap": "If asked for a strategic response, do not answer with only password rules. Backups that have never been restored are a hope, not a control. No control removes cyber risk completely."
+ },
+ {
+  "id": "sbl-c34",
+  "area": "F",
+  "title": "Internal control systems and weaknesses",
+  "codes": [
+   "F1a",
+   "F1b",
+   "F1c",
+   "F1d",
+   "F1e"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Internal control helps an organisation run properly, report reliably and follow the law. COSO describes five parts: control environment, risk assessment, control activities, information and communication, and monitoring. Managers also need the right information, on time, to see when controls fail.",
+  "why": "A classic task gives you a messy process. For each weakness, explain why it matters and recommend a control that fixes that weakness.",
+  "example": "In a museum shop, one supervisor counts the tills, banks the cash and records the sales. Weakness: no separation of duties. Implication: cash could be lost or taken without anyone noticing. Control: a second person counts and signs, and finance compares bankings with till records each week.",
+  "trap": "State the implication every time. Do not blame staff as people; fix the system. Match controls to the risk and the organisation's size, because a control that costs more than the loss is wasteful. One general control will not fix every weakness."
+ },
+ {
+  "id": "sbl-c35",
+  "area": "F",
+  "title": "Internal audit, independence and control reporting",
+  "codes": [
+   "F2a",
+   "F2b",
+   "F2c",
+   "F2d",
+   "F3a",
+   "F3b",
+   "F3c"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "Internal audit independence and control reports to shareholders are not named in the redesigned S2 study guide.",
+  "idea": "Internal audit gives independent assurance on controls, risk and value for money. It should report to the audit committee, not to the managers it reviews. External audit gives an opinion on the financial statements. Reporting on internal control tells shareholders how risks are managed and supports reliable financial and sustainability information.",
+  "why": "You may assess the need for internal audit, threats to its independence, or how managers should respond to its recommendations.",
+  "example": "A logistics group's head of internal audit reports to the finance director and spent last year designing the new payroll system. Auditing payroll now would be a self-review threat. An outside firm could review it this year, and the head should report to the audit committee.",
+  "trap": "Do not mix up internal and external audit. Avoid extreme remedies, such as replacing the whole team. Managers may decide not to act on a recommendation, but they should give a reason and own the risk."
+ },
+ {
+  "id": "sbl-c36",
+  "area": "G",
+  "title": "Performance analysis, KPIs and critical success factors",
+  "codes": [
+   "G2f",
+   "H4b"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "Critical success factors are the few things an organisation must do well to win. Key performance indicators measure whether it is doing them. Analysis compares results over time, with targets or with others, then asks why they moved and what happens next. Look at both financial and non-financial evidence.",
+  "why": "Every number needs three things: a reason, an implication, and a link to an objective. The calculation alone earns little.",
+  "example": "A gym chain's revenue rises from $20.0m to $22.0m, up 10%. Operating profit stays at $3.0m, so margin falls from 15.0% to 13.6%. Growth came from discounted memberships. If discounts end, members may leave; if they continue, the chain is busier without being better off.",
+  "trap": "Profit is an amount; margin is a percentage of revenue. They can move in opposite directions. \"Revenue fell by 6%\" is a description. Say why, and what it means for the aim the board has set."
+ },
+ {
+  "id": "sbl-c37",
+  "area": "G",
+  "title": "Finance sources and investment choices",
+  "codes": [
+   "G2a",
+   "G2b",
+   "G2c",
+   "G2d",
+   "G2e"
+  ],
+  "priority": "high",
+  "label": "both",
+  "labelNote": "Determining overall investment needs (G2a) is not named in the redesigned S2 study guide.",
+  "idea": "Match finance to need. Debt is usually cheaper but must be serviced and raises gearing. A rights issue offers new shares to existing shareholders and lowers gearing. Sale and leaseback releases cash from an asset, but adds lease payments and gives up ownership. Investment appraisal compares cash flows over time, and its assumptions deserve a challenge.",
+  "why": "You usually have to recommend a source or an investment, using both numbers and strategy.",
+  "example": "A brewery has debt of $30m and equity of $50m. Gearing is 30 ÷ 80 = 37.5%. Raising $20m of debt takes it to 50 ÷ 100 = 50%. A $20m rights issue gives 30 ÷ 100 = 30%. If a loan condition caps gearing at 45%, new debt alone will not work.",
+  "trap": "Do not say a rights issue leaves gearing unchanged. Remember the tax and reporting effects of a choice, and check what the model leaves out."
+ },
+ {
+  "id": "sbl-c38",
+  "area": "G",
+  "title": "The finance function, budgets and variances",
+  "codes": [
+   "G1a",
+   "G1b",
+   "G3a",
+   "G3b"
+  ],
+  "priority": "medium",
+  "label": "both",
+  "labelNote": "Technology transforming the finance function (G1a) was not found in the redesigned S2 study guide.",
+  "idea": "Automation is moving finance away from processing and towards advice. Business partners sit alongside operating teams; shared service centres handle routine work in one place; outsourcing gives it to a provider. Budgets and standard costs set expectations, and variances show where reality differed.",
+  "why": "Explain what a variance might mean, who controls it, and whether the budget was still realistic. Then say what managers should do.",
+  "example": "A printing firm reports a $40,000 adverse materials price variance. The buyer did not cause it: a paper shortage lifted market prices by 9%. Usage was better than standard, because the machine crew cut waste. Blaming the buyer would be unfair; updating the standard and reviewing selling prices would be useful.",
+  "trap": "A favourable variance is not always good news. Cheap materials can cause waste, returns and unhappy customers elsewhere. Do not calculate a variance and stop before asking who could have controlled it."
+ },
+ {
+  "id": "sbl-c39",
+  "area": "H",
+  "title": "Organising people, processes and change",
+  "codes": [
+   "H1a",
+   "H2a",
+   "H2b",
+   "H3a",
+   "H3b",
+   "H4a",
+   "H5a",
+   "H5b",
+   "H5c",
+   "H5d",
+   "H5e",
+   "H5f",
+   "H5g"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "This topic has four strands. Structure and talent: does the organisation have the right shape, people and skills? POPIT checks people, organisation, processes and information technology together. Innovation: could new technology disrupt the business? Excellence and process: Baldrige reviews performance across the whole organisation, and Harmon's matrix compares a process's strategic importance with its complexity to help decide whether to improve, automate or outsource it. Managing change: Lewin's stages are unfreeze, change and refreeze. Balogun and Hope Hailey add context: time, scope, preservation, diversity, capability, capacity, readiness and power.",
+  "why": "Requirements are precise. Some ask about the context for change, others how to manage it.",
+  "example": "A council merges two call centres. Time is short, readiness is low, and one team's local knowledge must be preserved. So it explains the reasons first, keeps local specialists, moves in two phases, and then updates targets so that old habits do not return.",
+  "trap": "Lewin headings without actions earn little. Describing the change is not the same as describing its context."
+ },
+ {
+  "id": "sbl-c40",
+  "area": "H",
+  "title": "Projects: from business case to review",
+  "codes": [
+   "H6a",
+   "H6b",
+   "H6c",
+   "H6d",
+   "H6e",
+   "H6f",
+   "H6g",
+   "H6h"
+  ],
+  "priority": "high",
+  "label": "both",
+  "idea": "A project is temporary, has a clear goal and is limited by scope, time and cost. Change one and the others usually move. The business case explains why it is worth doing, including costs and benefits that are hard to value. The project initiation document defines what will be done, by whom and how it will be controlled. The sponsor champions the project and secures its funding. The project manager runs the work.",
+  "why": "Expect to repair a troubled project or judge its documents and roles. Link the fault to its effect on benefits.",
+  "example": "A clinic's booking system is four weeks late because doctors keep adding features. Nobody approves changes. The manager should log each request with its cost and delay, and the sponsor should decide. A review after launch checks if missed appointments really fell.",
+  "trap": "The project manager does have responsibility for managing project risk; it is not only the sponsor's job. There are two kinds of review, and names vary: one looks at how the project was run, while a later one checks if the benefits arrived."
+ }
+]

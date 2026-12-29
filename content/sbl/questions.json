@@ -1,0 +1,5976 @@
+[
+ {
+  "id": "sbl-q001",
+  "card": "sbl-c01",
+  "type": "single",
+  "level": 1,
+  "codes": [
+   "A1a"
+  ],
+  "stem": "A rail firm's staff report describes its new operations director. Which statement describes a leadership quality, not a management task or a style?",
+  "options": [
+   {
+    "id": "a",
+    "text": "She chairs the weekly delay meeting and circulates the minutes on the same day",
+    "correct": false,
+    "why": "This is a management activity. It may be done well, but it does not say what she is like as a leader."
+   },
+   {
+    "id": "b",
+    "text": "She uses a directive approach when safety is at risk",
+    "correct": false,
+    "why": "This names a style of leading, which is a different requirement."
+   },
+   {
+    "id": "c",
+    "text": "She admits what went wrong and takes the blame herself",
+    "correct": true,
+    "why": "Accountability is a personal attribute that makes people willing to follow her."
+   },
+   {
+    "id": "d",
+    "text": "She sets each depot a monthly punctuality target",
+    "correct": false,
+    "why": "Setting targets is a management task."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q002",
+  "card": "sbl-c01",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "A1b"
+  ],
+  "stem": "A hotel group is encouraging new ideas. Match each person to the best description.",
+  "targets": [
+   "Entrepreneur",
+   "Intrapreneur",
+   "Neither: a control role"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A night manager uses a small approved budget to test a late check-out app in one hotel",
+    "answer": "Intrapreneur",
+    "why": "She innovates inside the organisation, with its resources and its permission."
+   },
+   {
+    "id": "i2",
+    "text": "A former chef remortgages his home to open a pop-up dining business that supplies hotels",
+    "answer": "Entrepreneur",
+    "why": "He creates a new business and personally carries the risk."
+   },
+   {
+    "id": "i3",
+    "text": "A finance manager checks that every trial stays within its approved spending limit",
+    "answer": "Neither: a control role",
+    "why": "This is useful oversight, but it does not create a new opportunity."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q003",
+  "card": "sbl-c01",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "A1a",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a family toy maker must close one of its two factories. The new chief executive has met both workforces and published the reasons. Which sentence would earn the most credit in an answer on her leadership qualities?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Great leaders are open, honest, visionary, resilient, inspiring and good at communicating with their people at all times",
+    "correct": false,
+    "why": "A list of qualities that would fit any company in any situation."
+   },
+   {
+    "id": "b",
+    "text": "Being open is a good quality, and she shows it often",
+    "correct": false,
+    "why": "The quality is right, but there is no case consequence, so the point stays undeveloped."
+   },
+   {
+    "id": "c",
+    "text": "She has met both workforces and has published the reasons for closing one of the two factories",
+    "correct": false,
+    "why": "This restates the case. No meaning has been added."
+   },
+   {
+    "id": "d",
+    "text": "Her openness should limit rumours at the surviving factory, whose skilled staff could otherwise leave",
+    "correct": true,
+    "why": "It names a quality, uses the case and explains a consequence that matters to this company."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q004",
+  "card": "sbl-c01",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "A1a"
+  ],
+  "stem": "A candidate was asked to assess the leadership qualities of a museum director who is about to lead a major refurbishment. Select the sentence that answers a different question.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The director shows resilience: she kept the museum open through two years of funding cuts.",
+    "correct": false,
+    "why": "This is on target. It links a quality to evidence."
+   },
+   {
+    "id": "b",
+    "text": "That matters because the refurbishment will bring setbacks, and staff will look to her for calm.",
+    "correct": false,
+    "why": "This develops the first point by explaining why it matters next."
+   },
+   {
+    "id": "c",
+    "text": "She should therefore use Lewin's three stages, starting by unfreezing the current ways of working.",
+    "correct": true,
+    "why": "This is advice on a change process. The requirement was to assess her qualities."
+   },
+   {
+    "id": "d",
+    "text": "However, she rarely explains her decisions, which may weaken trust when galleries begin to close.",
+    "correct": false,
+    "why": "This is on target. A balanced assessment includes limits."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q005",
+  "card": "sbl-c02",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "A2b"
+  ],
+  "stem": "A chemical plant has had two near misses in a week. The regulator will close it in ten days unless new isolation rules are followed on every shift. Staff know the plant well, but they disagree about the rules. How should the plant director lead the introduction of the rules?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Explain the reasons in a newsletter and let each crew adopt the rules when it is ready",
+    "correct": false,
+    "why": "Education alone is too slow, and voluntary adoption risks closure or an accident."
+   },
+   {
+    "id": "b",
+    "text": "Set the rules and deadline firmly, and ask shift leaders how best to brief each crew",
+    "correct": true,
+    "why": "Time is short and safety is not negotiable, so direction fits. Staff knowledge is still used where it helps."
+   },
+   {
+    "id": "c",
+    "text": "Threaten to dismiss anybody who questions the rules",
+    "correct": false,
+    "why": "Force may silence the very staff who could point out a safety problem. It goes further than the situation needs."
+   },
+   {
+    "id": "d",
+    "text": "Invite all staff to design new isolation rules together, so that they feel full ownership",
+    "correct": false,
+    "why": "Collaboration builds commitment, but ten days is too short and the rules are already required."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q006",
+  "card": "sbl-c02",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "A2b"
+  ],
+  "stem": "A university wants to change how it assesses students over the next two years. Lecturers are experts, protective of their independence and hard to replace. Which TWO facts most support a participative style?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A rival university changed its assessments last year",
+    "correct": false,
+    "why": "This may show a need to change, but says little about which style would work here."
+   },
+   {
+    "id": "b",
+    "text": "The change will be reported to the governing board every month",
+    "correct": false,
+    "why": "Reporting is about oversight. It does not point to a particular style."
+   },
+   {
+    "id": "c",
+    "text": "The vice-chancellor has the formal authority to impose new rules",
+    "correct": false,
+    "why": "This would support a directive style rather than a participative one."
+   },
+   {
+    "id": "d",
+    "text": "Two years are available before the change must be complete",
+    "correct": true,
+    "why": "Involving people takes time, and here there is enough of it."
+   },
+   {
+    "id": "e",
+    "text": "Lecturers hold the expert knowledge needed to design good assessments",
+    "correct": true,
+    "why": "Their input will improve the design, not only their mood."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q007",
+  "card": "sbl-c02",
+  "type": "flaw",
+  "level": 2,
+  "codes": [
+   "A2b"
+  ],
+  "stem": "A candidate was asked to advise which leadership style suits a bank's branch redesign. Select the sentence that does not address the requirement.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The redesign is a mistake because customers over 60 still prefer to be served at a counter.",
+    "correct": true,
+    "why": "This judges the change itself. The requirement was about how to lead it."
+   },
+   {
+    "id": "b",
+    "text": "Branch staff know what customers ask for, so managers should involve them in the layout.",
+    "correct": false,
+    "why": "This is relevant: it links a participative element to a fact."
+   },
+   {
+    "id": "c",
+    "text": "The opening date is fixed by the lease, so the timetable itself should be set from the centre.",
+    "correct": false,
+    "why": "This is relevant: it explains why some direction is needed."
+   },
+   {
+    "id": "d",
+    "text": "A mix of firm deadlines and shared design would suit both the time limit and staff knowledge.",
+    "correct": false,
+    "why": "This is relevant: it reaches a reasoned conclusion on style."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q008",
+  "card": "sbl-c02",
+  "type": "decode",
+  "level": 2,
+  "codes": [
+   "A2b",
+   "I2b"
+  ],
+  "skill": "commercial",
+  "stem": "Requirement: \"Prepare briefing notes for the operations director which advise how she should lead warehouse supervisors through the move to handheld scanners.\" Which answer plan fits best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Supervisors' concerns, the approach suited to each, and what she should do first",
+    "correct": true,
+    "why": "It covers the right people, the right reader, and action she can take herself."
+   },
+   {
+    "id": "b",
+    "text": "Risks of scanners failing, with a contingency plan for the IT team to follow",
+    "correct": false,
+    "why": "Useful in another task, but it has the wrong subject and the wrong reader."
+   },
+   {
+    "id": "c",
+    "text": "Benefits and costs of handheld scanners, ending with whether the company should buy them",
+    "correct": false,
+    "why": "The decision to move has already been taken. This evaluates the technology."
+   },
+   {
+    "id": "d",
+    "text": "A full explanation of several change theories, followed by a short note on the scanners",
+    "correct": false,
+    "why": "Theory first, application last. Naming models earns nothing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q009",
+  "card": "sbl-c03",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "A2c"
+  ],
+  "stem": "A property firm says it values careful, honest advice. Match each clue to the element of its culture that it shows best.",
+  "targets": [
+   "Control systems",
+   "Routines and rituals",
+   "Stories",
+   "Symbols"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Staff still talk about the agent who sold a flooded house in a day",
+    "answer": "Stories",
+    "why": "What people retell shows what they admire."
+   },
+   {
+    "id": "i2",
+    "text": "The top seller has a reserved parking space beside the entrance",
+    "answer": "Symbols",
+    "why": "A visible sign of status tells everyone what the firm prizes."
+   },
+   {
+    "id": "i3",
+    "text": "Bonuses depend only on the number of sales each month",
+    "answer": "Control systems",
+    "why": "What is measured and rewarded shapes behaviour."
+   },
+   {
+    "id": "i4",
+    "text": "Every morning starts with agents calling out their sales",
+    "answer": "Routines and rituals",
+    "why": "A repeated habit reinforces what counts."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q010",
+  "card": "sbl-c03",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "A2c",
+   "A2d"
+  ],
+  "stem": "The same property firm wants to be known for honest advice, so that clients return. Which change would tackle the culture most directly?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Base part of the bonus on repeat clients and complaints",
+    "correct": true,
+    "why": "It changes what is measured and rewarded, which currently pushes staff towards quick sales."
+   },
+   {
+    "id": "b",
+    "text": "Print \"honest advice\" on business cards, office walls and the company's website",
+    "correct": false,
+    "why": "Slogans without a change in rewards invite cynicism."
+   },
+   {
+    "id": "c",
+    "text": "Ask staff to complete an online module that explains the meaning of culture",
+    "correct": false,
+    "why": "Knowledge of the term does not change what pays."
+   },
+   {
+    "id": "d",
+    "text": "Recruit more agents so that each has fewer clients",
+    "correct": false,
+    "why": "This changes workload, not the values that guide behaviour."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q011",
+  "card": "sbl-c03",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "A2c",
+   "A2d",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a hospital wants wards to share patient information. A ward's nickname is \"the fortress\", and its staff are proud of solving problems alone. Which is the strongest point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The ward should stop being so defensive and work properly with others",
+    "correct": false,
+    "why": "This criticises staff without explaining the cause or offering a workable step."
+   },
+   {
+    "id": "b",
+    "text": "\"The fortress\" is an example of a story or a symbol, and stories and symbols are two of the elements that make up the cultural web",
+    "correct": false,
+    "why": "Correct labelling, with no effect on the strategy and no change."
+   },
+   {
+    "id": "c",
+    "text": "Culture is very important in hospitals and poor culture can lead to worse outcomes for patients",
+    "correct": false,
+    "why": "True of any hospital. It uses no clue from the case."
+   },
+   {
+    "id": "d",
+    "text": "Pride in \"the fortress\" makes sharing feel like failure, so leaders should praise wards that ask for help early",
+    "correct": true,
+    "why": "It explains how the clue blocks the strategy and gives an action that fits the cause."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q012",
+  "card": "sbl-c03",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "A2a",
+   "A2d"
+  ],
+  "stem": "A chief executive announces a \"speak up\" culture. A month later, a manager who reported a safety shortcut is moved to a less important role, and nobody explains why. What is the most likely effect?",
+  "options": [
+   {
+    "id": "a",
+    "text": "There will be no effect, because one manager's role is a private matter",
+    "correct": false,
+    "why": "Staff will notice. Events like this become the stories that define a culture."
+   },
+   {
+    "id": "b",
+    "text": "Staff will trust what happened more than what was announced",
+    "correct": true,
+    "why": "Leaders shape culture mainly by what they do and allow. The unexplained move teaches people to stay silent."
+   },
+   {
+    "id": "c",
+    "text": "The announcement will still work, provided that it is repeated often enough by senior managers",
+    "correct": false,
+    "why": "Repetition cannot outweigh a visible contradiction. It may increase cynicism."
+   },
+   {
+    "id": "d",
+    "text": "Reporting will rise because staff now know that concerns are read",
+    "correct": false,
+    "why": "They have seen that a concern was followed by what looks like a penalty."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q013",
+  "card": "sbl-c04",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "A3b"
+  ],
+  "stem": "Match each situation to the principle of the accountants' ethics code that is most directly at risk.",
+  "targets": [
+   "Confidentiality",
+   "Integrity",
+   "Objectivity",
+   "Professional competence and due care"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A management accountant signs off a tax calculation in an area she has never studied",
+    "answer": "Professional competence and due care",
+    "why": "She lacks the knowledge that the work needs."
+   },
+   {
+    "id": "i2",
+    "text": "A finance manager tells a friend about a planned takeover",
+    "answer": "Confidentiality",
+    "why": "Private business information has been disclosed without authority."
+   },
+   {
+    "id": "i3",
+    "text": "A controller leaves a known error in a report to the bank",
+    "answer": "Integrity",
+    "why": "Knowingly presenting misleading information is not straightforward or honest."
+   },
+   {
+    "id": "i4",
+    "text": "An analyst softens a report because the project belongs to her partner",
+    "answer": "Objectivity",
+    "why": "A personal relationship has influenced professional judgement."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q014",
+  "card": "sbl-c04",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "A3a"
+  ],
+  "stem": "A water company can meet the law by warning customers about a pipe replacement one week ahead. The work will cut supply to a dialysis centre for a day. Which action best shows responsible leadership?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Send the one-week notice to every customer, because equal treatment is fair and the law requires no more",
+    "correct": false,
+    "why": "The legal minimum ignores a serious and foreseeable harm."
+   },
+   {
+    "id": "b",
+    "text": "Ask the communications team to prepare a statement in case the centre complains",
+    "correct": false,
+    "why": "This protects the company's image, not the patients."
+   },
+   {
+    "id": "c",
+    "text": "Contact the centre now and agree a temporary supply before fixing the date",
+    "correct": true,
+    "why": "It looks beyond legal compliance and acts for those who could be harmed most."
+   },
+   {
+    "id": "d",
+    "text": "Cancel the pipe replacement so that nobody is affected",
+    "correct": false,
+    "why": "This avoids today's problem but leaves an ageing pipe that could fail without warning."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q015",
+  "card": "sbl-c04",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "A1c",
+   "A3a"
+  ],
+  "stem": "A candidate was asked to evaluate how responsibly a mining company's leaders behaved when they closed a mine. Select the sentence that adds least to the answer.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Leaders gave the town nine months' notice, which let families and shops plan ahead.",
+    "correct": false,
+    "why": "Relevant: it judges conduct towards people affected."
+   },
+   {
+    "id": "b",
+    "text": "They did not disclose that the tailings dam needs repair, so residents face a risk they cannot see.",
+    "correct": false,
+    "why": "Relevant and serious: it shows a failure of openness with consequences."
+   },
+   {
+    "id": "c",
+    "text": "Leaders should set clear objectives, motivate their teams and monitor performance against targets.",
+    "correct": true,
+    "why": "This is general management. It says nothing about responsibility in this closure."
+   },
+   {
+    "id": "d",
+    "text": "Funding retraining was a positive step, although it covers only half of the workers who lost their jobs.",
+    "correct": false,
+    "why": "Relevant and balanced: it gives credit and notes a limit."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q016",
+  "card": "sbl-c04",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "A3a",
+   "A3b"
+  ],
+  "stem": "A finance director, who is a qualified accountant, is told by the chief executive to describe a one-off land sale as \"strong trading\" in a letter to staff. No accounting standard covers the letter. What should the finance director do first?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Explain that the wording is misleading and propose an accurate version",
+    "correct": true,
+    "why": "Integrity applies to all professional communication. Raising it and offering a solution is proportionate."
+   },
+   {
+    "id": "b",
+    "text": "Resign and tell a newspaper",
+    "correct": false,
+    "why": "This is extreme as a first step, and disclosure outside may breach confidentiality."
+   },
+   {
+    "id": "c",
+    "text": "Send the letter, then correct it if any member of staff asks a question",
+    "correct": false,
+    "why": "Knowingly misleading people is not cured by waiting to be caught."
+   },
+   {
+    "id": "d",
+    "text": "Agree, because the letter is not part of the audited financial statements and so the ethics code does not cover it",
+    "correct": false,
+    "why": "The code covers professional and business relationships, not only audited documents."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q017",
+  "card": "sbl-c05",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "A3d"
+  ],
+  "stem": "Match each situation to the main ethical threat it creates.",
+  "targets": [
+   "Advocacy",
+   "Familiarity",
+   "Intimidation",
+   "Self-interest",
+   "Self-review"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "An internal auditor reviews the stock system that she designed last year",
+    "answer": "Self-review",
+    "why": "She would be judging her own work and may overlook its faults."
+   },
+   {
+    "id": "i2",
+    "text": "A director votes on renting an office from a company that he owns",
+    "answer": "Self-interest",
+    "why": "He gains personally from the decision."
+   },
+   {
+    "id": "i3",
+    "text": "A manager tells the accountant that her contract will end if the forecast is not raised",
+    "answer": "Intimidation",
+    "why": "Pressure is being used to change her judgement."
+   },
+   {
+    "id": "i4",
+    "text": "A reviewer has shared holidays with the head of the department for 15 years",
+    "answer": "Familiarity",
+    "why": "Long, close ties make it harder to be critical."
+   },
+   {
+    "id": "i5",
+    "text": "An adviser publicly promotes a client's shares and is then asked for an independent opinion on them",
+    "answer": "Advocacy",
+    "why": "Having taken the client's side, the adviser will find it hard to seem or to be neutral."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q018",
+  "card": "sbl-c05",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "A3c",
+   "A3d"
+  ],
+  "stem": "A council's planning officer discovers that a developer whose application she is assessing also employs her son. She has not yet made a recommendation. Which response is the most proportionate?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The council rejects the application to protect its reputation",
+    "correct": false,
+    "why": "This punishes the developer for a problem that the council can manage internally."
+   },
+   {
+    "id": "b",
+    "text": "She declares it and a colleague takes over the assessment",
+    "correct": true,
+    "why": "The conflict is removed before it can affect the outcome, and nobody is accused of wrongdoing."
+   },
+   {
+    "id": "c",
+    "text": "She completes the assessment herself, taking extra care to be fair, and mentions her son when it is finished",
+    "correct": false,
+    "why": "Late disclosure leaves the decision open to challenge, even if it was fair."
+   },
+   {
+    "id": "d",
+    "text": "The council dismisses her for having an undeclared conflict of interest",
+    "correct": false,
+    "why": "She has just discovered it and has done nothing improper. This is out of proportion."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q019",
+  "card": "sbl-c05",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "A3d",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a charity's treasurer also runs the firm that supplies its IT, worth $80,000 a year. Which version best develops the point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "This is a self-interest threat, which is one of the five threats described in the ethical codes used by accountants",
+    "correct": false,
+    "why": "The label is right. The consequence and the safeguard are missing."
+   },
+   {
+    "id": "b",
+    "text": "The treasurer is corrupt and has been taking money from the charity",
+    "correct": false,
+    "why": "The case gives no evidence of this. It is an unsupported allegation."
+   },
+   {
+    "id": "c",
+    "text": "The treasurer runs the firm that supplies the charity's IT, and this contract is worth $80,000 every year",
+    "correct": false,
+    "why": "This only repeats the facts."
+   },
+   {
+    "id": "d",
+    "text": "He could favour his own firm at renewal, so other trustees should tender the contract without him",
+    "correct": true,
+    "why": "It names the implication and gives a safeguard that fits the size of the threat."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q020",
+  "card": "sbl-c05",
+  "type": "multi",
+  "level": 3,
+  "codes": [
+   "A3c",
+   "A3d"
+  ],
+  "stem": "A bank's loan team is paid a bonus for each loan that it approves, and the same team also checks applicants' income. Which TWO changes would reduce the ethical threat most directly?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Remind the loan team in writing that honesty is one of the bank's core values",
+    "correct": false,
+    "why": "Reminders are weak when the reward still points the other way."
+   },
+   {
+    "id": "b",
+    "text": "Move income checks to a team that has no sales bonus",
+    "correct": true,
+    "why": "It separates checking from the reward for approval."
+   },
+   {
+    "id": "c",
+    "text": "Link the loan team's bonus to loans being repaid",
+    "correct": true,
+    "why": "It changes the incentive, so that poor approvals no longer pay."
+   },
+   {
+    "id": "d",
+    "text": "Publish the number of loans approved each month",
+    "correct": false,
+    "why": "This adds visibility to volume, which may increase the pressure to approve."
+   },
+   {
+    "id": "e",
+    "text": "Raise the bonus for each loan so that staff feel no need to cheat",
+    "correct": false,
+    "why": "A higher payment for each approval strengthens the threat."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q021",
+  "card": "sbl-c06",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "A3e"
+  ],
+  "stem": "A shipping agent in one country asks for a \"speed payment\" in cash to release goods from customs. No receipt will be given. The local manager says everyone pays. What should head office advise?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Pay it this once, because the amount is small and customers are waiting for their goods",
+    "correct": false,
+    "why": "Size does not change the nature of the payment, and one payment invites the next."
+   },
+   {
+    "id": "b",
+    "text": "Pay it, but record it as \"transport costs\"",
+    "correct": false,
+    "why": "This adds a false record to a possible bribe."
+   },
+   {
+    "id": "c",
+    "text": "Refuse, report it through the company's channel, and plan for possible delay",
+    "correct": true,
+    "why": "An unreceipted cash payment to an official's process could be a bribe. Planning for delay makes refusal practical."
+   },
+   {
+    "id": "d",
+    "text": "Stop trading in that country with immediate effect",
+    "correct": false,
+    "why": "This is extreme before the facts are known and before other routes have been tried."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q022",
+  "card": "sbl-c06",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "A3e"
+  ],
+  "stem": "A hospital buys equipment through one manager, who chooses suppliers, agrees prices and approves invoices. Which TWO actions would do most to prevent purchasing fraud?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Require at least three bids, opened by a panel, above a set value",
+    "correct": true,
+    "why": "Competition and shared decisions make favouritism harder."
+   },
+   {
+    "id": "b",
+    "text": "Ask the manager to sign a statement each year confirming that no fraud has taken place",
+    "correct": false,
+    "why": "A person committing fraud would sign it. It is weak alone."
+   },
+   {
+    "id": "c",
+    "text": "Pay invoices faster",
+    "correct": false,
+    "why": "Speed reduces the time available for checks."
+   },
+   {
+    "id": "d",
+    "text": "Move the manager to a larger office with glass walls",
+    "correct": false,
+    "why": "Visibility of the room does not provide control over the transactions."
+   },
+   {
+    "id": "e",
+    "text": "Split supplier selection, ordering and invoice approval between different people",
+    "correct": true,
+    "why": "No one person could then arrange and hide an improper purchase."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q023",
+  "card": "sbl-c06",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "A3e",
+   "I4c"
+  ],
+  "skill": "scepticism",
+  "stem": "A sales director writes: \"Our new agent won three government contracts in a month. She is simply brilliant.\" Her commission is 14%; other agents receive 5%. Which reply is appropriately sceptical in tone and content?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"Three contracts in a month at 14% can only mean that bribes are being paid, and you should have realised this yourself.\"",
+    "correct": false,
+    "why": "It makes an allegation without evidence and attacks a colleague."
+   },
+   {
+    "id": "b",
+    "text": "\"Three wins is an impressive result. Before we extend her contract, could we see what the additional commission paid for?\"",
+    "correct": true,
+    "why": "It is courteous, focuses on the unexplained fact, and asks for evidence tied to a decision."
+   },
+   {
+    "id": "c",
+    "text": "\"Have you considered whether this is right? Are you sure? What do other people think about it?\"",
+    "correct": false,
+    "why": "Vague questions do not explain the concern or say what evidence is needed."
+   },
+   {
+    "id": "d",
+    "text": "\"Congratulations. We should offer the same 14% to all our agents so that they perform as well as she does.\"",
+    "correct": false,
+    "why": "It accepts the claim and ignores the warning sign."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q024",
+  "card": "sbl-c06",
+  "type": "order",
+  "level": 2,
+  "codes": [
+   "A3e"
+  ],
+  "stem": "A payroll clerk notices two employees sharing one bank account. Put the organisation's response into the most sensible order.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "The clerk reports the concern through the confidential channel",
+    "why": "The concern must first reach somebody independent of the payroll process."
+   },
+   {
+    "id": "s2",
+    "text": "Records are secured so that nothing can be altered",
+    "why": "Evidence should be protected before anyone involved becomes aware."
+   },
+   {
+    "id": "s3",
+    "text": "An independent person investigates the facts",
+    "why": "There may be an innocent reason, such as a married couple. Facts come before conclusions."
+   },
+   {
+    "id": "s4",
+    "text": "Action is taken on the findings",
+    "why": "Discipline, recovery or no action follows from the evidence."
+   },
+   {
+    "id": "s5",
+    "text": "The control is redesigned to detect shared accounts automatically",
+    "why": "Lessons are fixed into the system, so that it does not depend on one alert clerk."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q025",
+  "card": "sbl-c07",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "B1a"
+  ],
+  "stem": "In each case, managers act for someone else. Match the organisation to the party whose interests its managers should mainly serve.",
+  "targets": [
+   "Beneficiaries and donors' intentions",
+   "Its members",
+   "Shareholders",
+   "The public, through government"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A listed supermarket group",
+    "answer": "Shareholders",
+    "why": "They own the company and have appointed directors to run it for them."
+   },
+   {
+    "id": "i2",
+    "text": "A national park run by a public agency",
+    "answer": "The public, through government",
+    "why": "Funds and powers come from the public, and ministers hold the agency to account."
+   },
+   {
+    "id": "i3",
+    "text": "A housing co-operative",
+    "answer": "Its members",
+    "why": "Members own it and use it."
+   },
+   {
+    "id": "i4",
+    "text": "A cancer research charity",
+    "answer": "Beneficiaries and donors' intentions",
+    "why": "There are no owners. Trustees must use gifts for the stated cause."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q026",
+  "card": "sbl-c07",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B1a",
+   "B1b"
+  ],
+  "stem": "The managers of a listed cement company want to buy a football club. The directors would receive free seats for life. Shareholders were told only that the purchase \"supports the brand\". What is the central governance problem?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Shareholders should have been allowed to run the company themselves",
+    "correct": false,
+    "why": "Delegating to managers is normal. The issue is how they are held to account."
+   },
+   {
+    "id": "b",
+    "text": "The company did not have a sponsorship policy",
+    "correct": false,
+    "why": "A policy might help, but it is a detail beside the conflict of interest."
+   },
+   {
+    "id": "c",
+    "text": "Football clubs often lose money, so the board should have chosen a different sport to sponsor",
+    "correct": false,
+    "why": "This judges the investment, not the governance problem."
+   },
+   {
+    "id": "d",
+    "text": "Managers may be using owners' money for a benefit that suits themselves",
+    "correct": true,
+    "why": "This is the gap between ownership and control: private benefit plus poor information."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q027",
+  "card": "sbl-c07",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B3a"
+  ],
+  "stem": "A pension fund owns 7% of a listed bus group. It believes the board is ignoring driver shortages. Which action is the most constructive first step?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ask to meet the chair to discuss the evidence and the board's plan",
+    "correct": true,
+    "why": "Engagement uses the fund's influence while giving the board a chance to respond."
+   },
+   {
+    "id": "b",
+    "text": "Wait for the next annual report, because investors should not speak to companies between reports",
+    "correct": false,
+    "why": "Investors may engage during the year, provided that they are not given unfair private information."
+   },
+   {
+    "id": "c",
+    "text": "Instruct the operations director to raise drivers' wages",
+    "correct": false,
+    "why": "Shareholders do not manage the company day to day."
+   },
+   {
+    "id": "d",
+    "text": "Sell the whole holding at once without any explanation",
+    "correct": false,
+    "why": "Selling is an option, but it gives up influence and tells the board nothing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q028",
+  "card": "sbl-c07",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "B1b",
+   "B3a",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: executives at a listed engineering firm own no shares. They have rejected a takeover offer 40% above the market price, without telling shareholders. Which point is the strongest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "There is an agency problem here because the shareholders are the principal, the directors are the agent and the two have different objectives",
+    "correct": false,
+    "why": "A correct definition, but it does not use the offer or say what to do."
+   },
+   {
+    "id": "b",
+    "text": "Directors must always accept an offer which is higher than the market price",
+    "correct": false,
+    "why": "This is wrong. There may be good reasons to reject an offer, but owners should be informed."
+   },
+   {
+    "id": "c",
+    "text": "Executives would lose their jobs in a takeover, so owners need the offer and an independent view of it",
+    "correct": true,
+    "why": "It identifies whose interests conflict, why, and what would protect the principal."
+   },
+   {
+    "id": "d",
+    "text": "The offer was 40% above the market price, and executives rejected it without telling shareholders",
+    "correct": false,
+    "why": "Restating the exhibit earns nothing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q029",
+  "card": "sbl-c08",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "B2a"
+  ],
+  "stem": "A theatre plans to replace evening shows with daytime corporate events for a year. Match each stakeholder to the best way to handle them, based on power and interest in this decision.",
+  "targets": [
+   "Involve closely",
+   "Keep informed",
+   "Keep satisfied",
+   "Minimal effort"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "The city council, which provides 60% of income and whose arts strategy names the theatre",
+    "answer": "Involve closely",
+    "why": "Funding gives it high power, and its own strategy gives it high interest."
+   },
+   {
+    "id": "i2",
+    "text": "The bank, whose loan is secured and paid up to date",
+    "answer": "Keep satisfied",
+    "why": "It has power through the loan terms, but little interest while payments are safe."
+   },
+   {
+    "id": "i3",
+    "text": "Regular evening audience members, who have no formal organisation",
+    "answer": "Keep informed",
+    "why": "They care a great deal, but have limited power unless they organise."
+   },
+   {
+    "id": "i4",
+    "text": "A stationery supplier with many other customers",
+    "answer": "Minimal effort",
+    "why": "It has little influence and will barely notice the change."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q030",
+  "card": "sbl-c08",
+  "type": "flaw",
+  "level": 2,
+  "codes": [
+   "B2a"
+  ],
+  "stem": "A candidate rates stakeholders in a brewery's decision to stop using glass bottles. Select the sentence with the weakest reasoning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The bottle supplier has high interest, because the brewery buys half of its output.",
+    "correct": false,
+    "why": "Sound: interest is tied to this decision, with a reason."
+   },
+   {
+    "id": "b",
+    "text": "Employees have high interest because they depend on the brewery for their wages.",
+    "correct": true,
+    "why": "This explains interest in the business. It does not say how the bottle decision affects them."
+   },
+   {
+    "id": "c",
+    "text": "The largest supermarket has high power, since it takes 40% of sales and can refuse the new cans.",
+    "correct": false,
+    "why": "Sound: power is explained by what it could do."
+   },
+   {
+    "id": "d",
+    "text": "Local residents have low power, as no planning permission is needed for the change.",
+    "correct": false,
+    "why": "Sound: it gives a relevant reason."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q031",
+  "card": "sbl-c08",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B2b"
+  ],
+  "stem": "A port wants night-time unloading. Shipping lines support it. Residents object to noise and have started to talk to their member of parliament, who sits on the committee that renews the port's licence. How should the port's view of residents change?",
+  "options": [
+   {
+    "id": "a",
+    "text": "They should be treated as the only group that matters",
+    "correct": false,
+    "why": "Shipping lines and others still matter. The aim is to resolve a conflict, not to replace one view with another."
+   },
+   {
+    "id": "b",
+    "text": "Their power is rising, so the port should involve them before it decides",
+    "correct": true,
+    "why": "They have gained a route to someone who can affect the licence. Early involvement is wise and fair."
+   },
+   {
+    "id": "c",
+    "text": "Their interest is falling now that a politician speaks for them",
+    "correct": false,
+    "why": "Enlisting a politician shows stronger interest, not weaker."
+   },
+   {
+    "id": "d",
+    "text": "Nothing changes, because residents have no contract with the port and no direct vote on its licence",
+    "correct": false,
+    "why": "This ignores the influence they gain through an ally."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q032",
+  "card": "sbl-c08",
+  "type": "exhibit",
+  "level": 3,
+  "codes": [
+   "B2a",
+   "B4a",
+   "I3a"
+  ],
+  "skill": "analysis",
+  "stem": "You must rate the health ministry's power over a hospital trust's plan to close a clinic. You have limited time. Which exhibit should you read first?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The funding agreement, which sets conditions on service changes",
+    "correct": true,
+    "why": "Conditions on money are direct evidence of what the ministry can do about this plan."
+   },
+   {
+    "id": "b",
+    "text": "A patient survey from last year with 2,000 replies about waiting times",
+    "correct": false,
+    "why": "It may show patients' views, but not the ministry's power."
+   },
+   {
+    "id": "c",
+    "text": "The trust's organisation chart",
+    "correct": false,
+    "why": "This shows internal reporting lines, not outside influence."
+   },
+   {
+    "id": "d",
+    "text": "An article on the history of the ministry and its previous ministers",
+    "correct": false,
+    "why": "Background. It gives no evidence about this decision."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q033",
+  "card": "sbl-c09",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B2c",
+   "B4d"
+  ],
+  "stem": "A chocolate maker's largest social impact is low farmer income in its cocoa supply chain. Which step would best show genuine social responsibility?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Plant 500 trees at its head office and share photographs",
+    "correct": false,
+    "why": "Pleasant, but unrelated to its largest impact."
+   },
+   {
+    "id": "b",
+    "text": "Add a page to its website which explains that farmers are important",
+    "correct": false,
+    "why": "A statement without action may be seen as an empty claim."
+   },
+   {
+    "id": "c",
+    "text": "Pay a price premium to farmers and have the payments checked by an outside body",
+    "correct": true,
+    "why": "It targets the most important impact and gives evidence that the money arrives."
+   },
+   {
+    "id": "d",
+    "text": "Donate chocolate bars to a school fair",
+    "correct": false,
+    "why": "Kind, but very small beside the issue in its supply chain."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q034",
+  "card": "sbl-c09",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "B2c",
+   "B4d"
+  ],
+  "stem": "Which TWO facts about a clothing company describe its social footprint rather than its environmental footprint?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Two suppliers' factories have locked fire exits",
+    "correct": true,
+    "why": "Unsafe working conditions affect people."
+   },
+   {
+    "id": "b",
+    "text": "Returned clothes are sent to landfill",
+    "correct": false,
+    "why": "Waste is an environmental effect."
+   },
+   {
+    "id": "c",
+    "text": "Its apprenticeship scheme trains 200 local young people a year",
+    "correct": true,
+    "why": "A footprint can be positive. Skills and jobs are social effects."
+   },
+   {
+    "id": "d",
+    "text": "It delivers by diesel van",
+    "correct": false,
+    "why": "Emissions are an environmental effect, although poor air also harms health."
+   },
+   {
+    "id": "e",
+    "text": "Dyeing its fabric uses 90 litres of water for each shirt",
+    "correct": false,
+    "why": "Water use is an environmental effect."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q035",
+  "card": "sbl-c09",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "B2c",
+   "I2a"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a budget airline wants to improve its social responsibility. It has had three complaints upheld about how it treats disabled passengers. Which recommendation is the most useful?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The airline should take its social responsibility seriously by treating all of its passengers and other stakeholders with care and respect at all times",
+    "correct": false,
+    "why": "Nobody could disagree, and nobody would know what to do on Monday."
+   },
+   {
+    "id": "b",
+    "text": "Improve accessibility",
+    "correct": false,
+    "why": "The direction is right, but it does not say what, who or how."
+   },
+   {
+    "id": "c",
+    "text": "Set up a new charitable foundation to support a range of good causes around the world",
+    "correct": false,
+    "why": "It avoids the airline's own proven problem, and it is costly for a budget airline."
+   },
+   {
+    "id": "d",
+    "text": "Train gate staff with disabled travellers, and report upheld complaints to the board each quarter",
+    "correct": true,
+    "why": "It is specific, tackles a proven problem, and shows how progress will be watched."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q036",
+  "card": "sbl-c09",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "B4d"
+  ],
+  "stem": "A cement producer reports: \"Emissions per tonne fell by 4%.\" Output rose by 10% in the same year. What should a careful reader conclude about total emissions?",
+  "options": [
+   {
+    "id": "a",
+    "text": "They fell by 14%",
+    "correct": false,
+    "why": "Adding the two percentages has no meaning here."
+   },
+   {
+    "id": "b",
+    "text": "They rose, because the growth in output outweighed the improvement",
+    "correct": true,
+    "why": "0.96 × 1.10 = 1.056, so total emissions rose by about 5.6%. Efficiency improved, but the footprint grew."
+   },
+   {
+    "id": "c",
+    "text": "They fell by 4%, because that is the figure which has been reported to stakeholders",
+    "correct": false,
+    "why": "The 4% is per tonne. It is not the total."
+   },
+   {
+    "id": "d",
+    "text": "Nothing can be concluded unless the producer publishes its emissions in tonnes",
+    "correct": false,
+    "why": "The amount in tonnes is unknown, but the direction and percentage can be worked out."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q037",
+  "card": "sbl-c10",
+  "type": "single",
+  "level": 1,
+  "codes": [
+   "B3b"
+  ],
+  "stem": "A country's stock exchange tells listed companies to have an independent chair, \"or explain to shareholders why not\". Which approach is this?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Principles-based, because a company may depart from it with a reason",
+    "correct": true,
+    "why": "Comply or explain relies on disclosure and shareholders' judgement."
+   },
+   {
+    "id": "b",
+    "text": "Neither, because stock exchanges cannot influence governance",
+    "correct": false,
+    "why": "Listing requirements are a common way to influence governance."
+   },
+   {
+    "id": "c",
+    "text": "Rules-based, because all listed companies are told the same",
+    "correct": false,
+    "why": "What matters is whether departure is allowed. Here it is, with an explanation."
+   },
+   {
+    "id": "d",
+    "text": "A two-tier system",
+    "correct": false,
+    "why": "That describes a board structure, not the approach to regulation."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q038",
+  "card": "sbl-c10",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "B3c"
+  ],
+  "stem": "Match each ownership model to the governance issue that is most typical of it.",
+  "targets": [
+   "Members with different needs must agree",
+   "Outside challenge is missing",
+   "Owners are too scattered to oversee managers"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A third-generation family firm in which all directors are cousins",
+    "answer": "Outside challenge is missing",
+    "why": "Trust and shared purpose are strengths, but independent views are scarce."
+   },
+   {
+    "id": "i2",
+    "text": "A listed company with 40,000 small shareholders",
+    "answer": "Owners are too scattered to oversee managers",
+    "why": "Each owner has little reason or power to act alone."
+   },
+   {
+    "id": "i3",
+    "text": "A farmers' co-operative with one vote for each member",
+    "answer": "Members with different needs must agree",
+    "why": "Democratic control is fair, but decisions can be slow or divided."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q039",
+  "card": "sbl-c10",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B3b"
+  ],
+  "stem": "A developing country has weak courts, and few shareholders take an active part in companies. It is choosing a governance approach. What is the best argument for starting with some firm legal rules?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Rules always produce better governance than principles in every country and company",
+    "correct": false,
+    "why": "No approach is best everywhere. Rules can lead to box-ticking."
+   },
+   {
+    "id": "b",
+    "text": "Principles are cheaper to write",
+    "correct": false,
+    "why": "Drafting cost is a minor point and argues the other way."
+   },
+   {
+    "id": "c",
+    "text": "Rules remove the need for directors to use judgement",
+    "correct": false,
+    "why": "Judgement is still needed, and rules cannot cover every case."
+   },
+   {
+    "id": "d",
+    "text": "\"Explain why not\" works only if owners read the explanation and react",
+    "correct": true,
+    "why": "Principles depend on active, informed shareholders. Without them, minimum rules give some protection."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q040",
+  "card": "sbl-c10",
+  "type": "multi",
+  "level": 3,
+  "codes": [
+   "B3d"
+  ],
+  "stem": "A founder is preparing her logistics company for outside investors. She is chair and chief executive, the two other directors are employees, and no risk reports reach the board. Which TWO steps best reflect widely accepted international governance principles?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Give the founder a casting vote so that decisions stay quick after the investors arrive",
+    "correct": false,
+    "why": "This adds to the concentration of power that investors would worry about."
+   },
+   {
+    "id": "b",
+    "text": "Appoint an independent chair, so that one person does not control everything",
+    "correct": true,
+    "why": "Clear separation between leading the board and running the company is a core principle."
+   },
+   {
+    "id": "c",
+    "text": "Keep the present board, but publish its photographs and biographies",
+    "correct": false,
+    "why": "Publicity does not add independence or oversight."
+   },
+   {
+    "id": "d",
+    "text": "Copy the exact committee structure of a large bank",
+    "correct": false,
+    "why": "Principles should be applied in proportion to size. This would be costly and slow."
+   },
+   {
+    "id": "e",
+    "text": "Have the board review principal risks and controls at set times each year",
+    "correct": true,
+    "why": "Oversight of risk is a board responsibility, and nothing reaches it now."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q041",
+  "card": "sbl-c11",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "B4c"
+  ],
+  "stem": "Match each item from a ferry company's integrated report to the capital it describes best.",
+  "targets": [
+   "Human",
+   "Intellectual",
+   "Manufactured",
+   "Natural",
+   "Social and relationship"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "The age and condition of its four vessels",
+    "answer": "Manufactured",
+    "why": "Physical assets used to provide a service."
+   },
+   {
+    "id": "i2",
+    "text": "Captains' qualifications and staff turnover",
+    "answer": "Human",
+    "why": "People's skills, experience and motivation."
+   },
+   {
+    "id": "i3",
+    "text": "Its own route-planning software",
+    "answer": "Intellectual",
+    "why": "Knowledge-based assets that the company has developed."
+   },
+   {
+    "id": "i4",
+    "text": "Islanders' trust in the service",
+    "answer": "Social and relationship",
+    "why": "The value of its links with communities."
+   },
+   {
+    "id": "i5",
+    "text": "Its effect on seabirds and sea water quality",
+    "answer": "Natural",
+    "why": "Environmental resources that it uses or affects."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q042",
+  "card": "sbl-c11",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B4b"
+  ],
+  "stem": "A chief executive asks: \"We already publish financial statements. What would an integrated report add?\" Which reply is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It would replace the audited financial statements, so the company would save money each year",
+    "correct": false,
+    "why": "It does not replace them."
+   },
+   {
+    "id": "b",
+    "text": "It would contain more pages, so readers would have more information to work with",
+    "correct": false,
+    "why": "More is not better. The aim is concise, connected information."
+   },
+   {
+    "id": "c",
+    "text": "It would show how today's results depend on resources such as people and equipment",
+    "correct": true,
+    "why": "It explains the extra insight: how value is created over time and what may threaten it."
+   },
+   {
+    "id": "d",
+    "text": "It would prove the company is ethical",
+    "correct": false,
+    "why": "A report can support trust, but it cannot prove this."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q043",
+  "card": "sbl-c11",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "B4b",
+   "B4c",
+   "I1b"
+  ],
+  "skill": "communication",
+  "stem": "Case: a hotel chain's profit rose 6% after it cut its staff training budget in half. Guest scores have slipped. Which sentence best persuades the board that integrated reporting is useful?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Profit rose 6%, the training budget was halved and guest scores slipped",
+    "correct": false,
+    "why": "These are the facts without a reason to act."
+   },
+   {
+    "id": "b",
+    "text": "Integrated reporting is regarded as best practice around the world, and many leading companies have already adopted it with success",
+    "correct": false,
+    "why": "An appeal to fashion. It does not use the case."
+   },
+   {
+    "id": "c",
+    "text": "It would show the training cut beside falling guest scores, warning investors that the 6% may not last",
+    "correct": true,
+    "why": "It uses the facts to show what the profit figure hides and why a reader would care."
+   },
+   {
+    "id": "d",
+    "text": "Integrated reporting covers the financial, manufactured, intellectual, human, social and relationship, and natural capitals in one place",
+    "correct": false,
+    "why": "A correct list that would not persuade a busy board."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q044",
+  "card": "sbl-c11",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B4f"
+  ],
+  "stem": "Why might a mining company pay for outside assurance on the non-financial parts of its integrated report?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It allows directors to pass responsibility for the report to the assurance firm",
+    "correct": false,
+    "why": "Directors remain responsible for the report."
+   },
+   {
+    "id": "b",
+    "text": "The financial statements would otherwise not be audited",
+    "correct": false,
+    "why": "The statutory audit is separate from this."
+   },
+   {
+    "id": "c",
+    "text": "Assurance guarantees that the mine will not have an accident in the coming year",
+    "correct": false,
+    "why": "Assurance concerns the information reported. It does not guarantee future events."
+   },
+   {
+    "id": "d",
+    "text": "Readers cannot easily check figures such as injury rates themselves",
+    "correct": true,
+    "why": "Independent checking makes the information more believable, especially when the company has a reason to flatter itself."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q045",
+  "card": "sbl-c12",
+  "type": "single",
+  "level": 1,
+  "codes": [
+   "B4e"
+  ],
+  "stem": "A brewery's managing director says: \"We have a certified environmental management system, so our emissions must be low.\" What is wrong with this?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Breweries cannot be certified",
+    "correct": false,
+    "why": "Organisations of many kinds can use such systems."
+   },
+   {
+    "id": "b",
+    "text": "A certificate shows that impacts are managed systematically, not that they are small",
+    "correct": true,
+    "why": "The system sets targets and checks progress. The starting level could still be high."
+   },
+   {
+    "id": "c",
+    "text": "Nothing is wrong: certification is given only to companies with low emissions",
+    "correct": false,
+    "why": "Certification looks at the system, not at a fixed level of emissions."
+   },
+   {
+    "id": "d",
+    "text": "Certification covers only financial controls over green spending",
+    "correct": false,
+    "why": "The system covers environmental impacts, not only money."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q046",
+  "card": "sbl-c12",
+  "type": "order",
+  "level": 1,
+  "codes": [
+   "B4e"
+  ],
+  "stem": "A furniture factory is setting up an environmental management system. Put the steps into a sensible order.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "Agree a policy and get leaders' commitment",
+    "why": "Direction and support come first."
+   },
+   {
+    "id": "s2",
+    "text": "Identify the main environmental impacts",
+    "why": "The factory must know where its effects are."
+   },
+   {
+    "id": "s3",
+    "text": "Set targets and give people responsibility",
+    "why": "Targets should aim at the main impacts."
+   },
+   {
+    "id": "s4",
+    "text": "Carry out the changes and train staff",
+    "why": "Action follows the plan."
+   },
+   {
+    "id": "s5",
+    "text": "Check results and correct problems",
+    "why": "Measurement shows whether the action is working."
+   },
+   {
+    "id": "s6",
+    "text": "Review the whole system and improve it",
+    "why": "Leaders use the evidence to raise standards over time."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q047",
+  "card": "sbl-c12",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B4e"
+  ],
+  "stem": "A paper mill in the European Union already works to an international environmental management standard. A customer asks for a published, independently verified statement of its environmental performance. Which addition fits this request most directly?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Joining EMAS",
+    "correct": true,
+    "why": "EMAS includes a public environmental statement that is checked by an independent verifier."
+   },
+   {
+    "id": "b",
+    "text": "Printing the certificate on every pack",
+    "correct": false,
+    "why": "This shows certification, not performance."
+   },
+   {
+    "id": "c",
+    "text": "Adding a second set of internal environmental targets which managers review every month",
+    "correct": false,
+    "why": "Useful inside the mill, but it is not public or verified."
+   },
+   {
+    "id": "d",
+    "text": "Asking its financial auditor to mention trees in the audit report",
+    "correct": false,
+    "why": "The audit opinion covers the financial statements."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q048",
+  "card": "sbl-c12",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "B4e"
+  ],
+  "stem": "Which TWO benefits could a food processor reasonably expect from an environmental management system?",
+  "options": [
+   {
+    "id": "a",
+    "text": "An end to the need for managers to be involved",
+    "correct": false,
+    "why": "It needs continuing leadership and review."
+   },
+   {
+    "id": "b",
+    "text": "Being ready to answer customers' questions with evidence",
+    "correct": true,
+    "why": "The system produces records which support tenders and enquiries."
+   },
+   {
+    "id": "c",
+    "text": "The right to ignore environmental law in its own country",
+    "correct": false,
+    "why": "No voluntary system replaces the law."
+   },
+   {
+    "id": "d",
+    "text": "Finding waste that costs money, such as water leaks",
+    "correct": true,
+    "why": "Measuring use line by line reveals losses as well as impacts."
+   },
+   {
+    "id": "e",
+    "text": "A guarantee that it will never be fined",
+    "correct": false,
+    "why": "Good management lowers the chance, but it cannot remove it."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q049",
+  "card": "sbl-c13",
+  "type": "single",
+  "level": 1,
+  "codes": [
+   "B5b"
+  ],
+  "stem": "A company has a supervisory board that appoints and monitors a separate management board. Nobody sits on both. What is a likely advantage?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Shareholders no longer need to receive reports",
+    "correct": false,
+    "why": "Accountability to shareholders remains."
+   },
+   {
+    "id": "b",
+    "text": "Decisions are always faster, because two boards share the work of making them",
+    "correct": false,
+    "why": "Two boards may slow decisions down."
+   },
+   {
+    "id": "c",
+    "text": "Oversight is clearly separate from running the business",
+    "correct": true,
+    "why": "People who monitor are not the people being monitored."
+   },
+   {
+    "id": "d",
+    "text": "Non-executives gain more detailed knowledge of daily operations than in a unitary board",
+    "correct": false,
+    "why": "Members of a separate supervisory board are often further from operations."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q050",
+  "card": "sbl-c13",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "B5c"
+  ],
+  "stem": "A candidate was asked how well a hospital group's non-executive directors performed when a new wing went $9m over budget. Select the sentence that does not answer the question.",
+  "options": [
+   {
+    "id": "a",
+    "text": "They approved the budget in one meeting, although the papers arrived only the evening before.",
+    "correct": false,
+    "why": "On target: it judges their conduct with evidence."
+   },
+   {
+    "id": "b",
+    "text": "When costs first rose, none of them asked for a revised forecast, so the overspend grew for five months.",
+    "correct": false,
+    "why": "On target: a failure and its consequence."
+   },
+   {
+    "id": "c",
+    "text": "Non-executive directors should bring independence, outside experience and constructive challenge to the board.",
+    "correct": true,
+    "why": "This describes the general role. It does not assess what these directors did."
+   },
+   {
+    "id": "d",
+    "text": "One of them did ask for an outside cost review, which finally revealed the scale of the problem.",
+    "correct": false,
+    "why": "On target: it gives balanced credit."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q051",
+  "card": "sbl-c13",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "B5a",
+   "B5c"
+  ],
+  "stem": "A software company's board includes the following non-executives. Which TWO have the clearest threat to their independence?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ms Laurent, who was the company's finance director until last year",
+    "correct": true,
+    "why": "She may be asked to judge decisions that she made, and is close to former colleagues."
+   },
+   {
+    "id": "b",
+    "text": "Mr Okafor, who often disagrees with the chief executive",
+    "correct": false,
+    "why": "Disagreement may show independence rather than harm it."
+   },
+   {
+    "id": "c",
+    "text": "Mrs Chen, who is a non-executive of an unrelated food company",
+    "correct": false,
+    "why": "Another role takes time. With no link between the companies, it is not a clear threat to independence."
+   },
+   {
+    "id": "d",
+    "text": "Dr Rossi, who has never worked in software",
+    "correct": false,
+    "why": "Lack of sector knowledge may limit her challenge, but it does not harm independence."
+   },
+   {
+    "id": "e",
+    "text": "Mr Adeyemi, whose own firm earns a third of its income from the company",
+    "correct": true,
+    "why": "He has a financial reason to avoid upsetting executives."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q052",
+  "card": "sbl-c13",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B5a"
+  ],
+  "stem": "A chief executive tells staff that expenses rules matter. He is then seen using a company car for a family holiday. The chair hears about this. Why should the board treat it as important even though the cost is small?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Staff will copy what leaders do, so other rules will weaken too",
+    "correct": true,
+    "why": "The board sets the tone from the top. A small breach by a leader has a wide effect."
+   },
+   {
+    "id": "b",
+    "text": "The amount will be material to the financial statements",
+    "correct": false,
+    "why": "The cost is small, so this is unlikely."
+   },
+   {
+    "id": "c",
+    "text": "It shows that the chief executive has committed a serious crime and must be removed",
+    "correct": false,
+    "why": "Nothing here supports this. The facts need to be checked first."
+   },
+   {
+    "id": "d",
+    "text": "The board must approve every use of company cars, and this trip was not in the approved list",
+    "correct": false,
+    "why": "Boards do not control daily details like this."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q053",
+  "card": "sbl-c14",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "B5e",
+   "I2b"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a farm machinery maker is launching a data subscription for farmers. All its directors are engineers with more than 25 years at the company. Which recommendation is the strongest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Appoint one woman to the board to meet expectations on diversity",
+    "correct": false,
+    "why": "Gender balance matters, but as worded this is tokenism and does not address the gap."
+   },
+   {
+    "id": "b",
+    "text": "Ensure the board has appropriate diversity of thought",
+    "correct": false,
+    "why": "This is a wish, not an action."
+   },
+   {
+    "id": "c",
+    "text": "Increase the board from six to ten members, so that more opinions are heard at each meeting",
+    "correct": false,
+    "why": "Bigger does not mean more diverse. Four more engineers would add little."
+   },
+   {
+    "id": "d",
+    "text": "Recruit a non-executive who has run a subscription service, to test pricing and data plans before launch",
+    "correct": true,
+    "why": "It matches a specific gap to the coming decision and explains what the person will add."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q054",
+  "card": "sbl-c14",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B5d"
+  ],
+  "stem": "A new non-executive joins the board of a shipping company. She is an expert in retail and knows little about ships. Which induction would help most in her first two months?",
+  "options": [
+   {
+    "id": "a",
+    "text": "No induction, because her outsider's view should be kept fresh",
+    "correct": false,
+    "why": "Fresh eyes help only when she understands enough to ask good questions."
+   },
+   {
+    "id": "b",
+    "text": "Visits to a vessel and a port, meetings with key managers, and a briefing on the main risks",
+    "correct": true,
+    "why": "It builds knowledge of operations, people and risk, so that she can challenge usefully."
+   },
+   {
+    "id": "c",
+    "text": "A folder that contains five years of board minutes, all company policies and the full text of maritime law",
+    "correct": false,
+    "why": "Too much reading with no guidance or human contact."
+   },
+   {
+    "id": "d",
+    "text": "A social dinner with the chief executive",
+    "correct": false,
+    "why": "Pleasant, but it gives one person's view and little knowledge."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q055",
+  "card": "sbl-c14",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B5d"
+  ],
+  "stem": "A board reviews its own performance each year by asking the chair whether meetings went well. Which change would improve the review most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ask the chair to write a longer report on each meeting",
+    "correct": false,
+    "why": "It is still one person judging a process that he leads."
+   },
+   {
+    "id": "b",
+    "text": "Measure the review by the number of meetings held",
+    "correct": false,
+    "why": "Counting activity does not show effectiveness."
+   },
+   {
+    "id": "c",
+    "text": "Collect views from every director, including on the chair, and agree actions",
+    "correct": true,
+    "why": "It gathers different evidence, covers the chair as well, and leads to change."
+   },
+   {
+    "id": "d",
+    "text": "Hold the review every two years to give directors more time to improve before the next one",
+    "correct": false,
+    "why": "Less frequent review of the same kind adds nothing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q056",
+  "card": "sbl-c14",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "B5e",
+   "I4b"
+  ],
+  "skill": "scepticism",
+  "stem": "A chair writes: \"We are already diverse. Three of our seven directors are women, so no more needs to be done.\" All seven are former bankers, and the company runs nurseries. Which reply challenges the claim best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"The gender balance is a real strength. However, with seven bankers, who can judge whether our childcare plans are sound?\"",
+    "correct": true,
+    "why": "It gives fair credit, then shows with evidence what the claim leaves out and why it matters."
+   },
+   {
+    "id": "b",
+    "text": "\"Have you thought about diversity more widely? It would be good to consider all kinds of diversity.\"",
+    "correct": false,
+    "why": "It hints at a problem but gives no evidence or consequence."
+   },
+   {
+    "id": "c",
+    "text": "\"I am afraid that you do not understand diversity, and the board should be replaced as soon as possible.\"",
+    "correct": false,
+    "why": "Rude, and out of proportion."
+   },
+   {
+    "id": "d",
+    "text": "\"I agree that three women out of seven is a good proportion, and I see no reason to look at this again.\"",
+    "correct": false,
+    "why": "It accepts the claim without testing it."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q057",
+  "card": "sbl-c15",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "B5f"
+  ],
+  "stem": "A listed company has four committees. Match each matter to the committee that should normally lead on it.",
+  "targets": [
+   "Audit committee",
+   "Nomination committee",
+   "Remuneration committee",
+   "Risk committee"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "The external auditor wants to discuss a disagreement with management",
+    "answer": "Audit committee",
+    "why": "Auditors need a route to independent directors."
+   },
+   {
+    "id": "i2",
+    "text": "The chair is due to retire in 18 months",
+    "answer": "Nomination committee",
+    "why": "It plans succession and board appointments."
+   },
+   {
+    "id": "i3",
+    "text": "The bonus measures for executives look too easy",
+    "answer": "Remuneration committee",
+    "why": "It sets executive pay and its targets."
+   },
+   {
+    "id": "i4",
+    "text": "The board wants a detailed look at the group's exposure to storm damage",
+    "answer": "Risk committee",
+    "why": "A risk committee can study major exposures in depth."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q058",
+  "card": "sbl-c15",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "B5f"
+  ],
+  "stem": "A candidate advises a small theatre charity. Its trustees have one committee, for finance. Select the sentence that contains the error.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The unexplained cash differences should be examined by people who do not handle cash.",
+    "correct": false,
+    "why": "Sound: it calls for independent review."
+   },
+   {
+    "id": "b",
+    "text": "The charity's audit committee should therefore meet the box office manager this week.",
+    "correct": true,
+    "why": "The charity has no audit committee. The adviser has assumed one."
+   },
+   {
+    "id": "c",
+    "text": "If the trustees lack the skills, they could ask an outside accountant to help.",
+    "correct": false,
+    "why": "Sound and practical for a small body."
+   },
+   {
+    "id": "d",
+    "text": "The trustees as a whole should then receive a short report and agree what to change.",
+    "correct": false,
+    "why": "Sound: responsibility stays with all trustees."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q059",
+  "card": "sbl-c15",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B5f"
+  ],
+  "stem": "A chief executive sits on the nomination committee and has proposed two former colleagues as non-executives. What is the main concern?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Former colleagues can never be capable directors",
+    "correct": false,
+    "why": "They may be very capable. The concern is independence and an open search."
+   },
+   {
+    "id": "b",
+    "text": "The new directors may feel loyal to the person whom they are supposed to challenge",
+    "correct": true,
+    "why": "Independence can be weakened by how directors are chosen, as well as by business ties."
+   },
+   {
+    "id": "c",
+    "text": "Committees should not include anybody who has ideas about recruitment",
+    "correct": false,
+    "why": "Suggestions are welcome. The issue is influence over one's own overseers."
+   },
+   {
+    "id": "d",
+    "text": "The nomination committee ought to be setting the pay of these two directors before they join",
+    "correct": false,
+    "why": "Pay is a matter for another process. It is not the main concern."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q060",
+  "card": "sbl-c15",
+  "type": "multi",
+  "level": 3,
+  "codes": [
+   "B5f"
+  ],
+  "stem": "A listed retailer's audit committee has three members: the finance director, a retired accountant with no other link to the company, and the retailer's main landlord. Which TWO changes would strengthen it most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ask the finance director to chair, because he understands the figures best",
+    "correct": false,
+    "why": "It would make the self-review problem worse."
+   },
+   {
+    "id": "b",
+    "text": "Replace the retired accountant with a serving manager who knows the current systems",
+    "correct": false,
+    "why": "This removes the one independent member with financial knowledge."
+   },
+   {
+    "id": "c",
+    "text": "Replace the finance director with an independent non-executive",
+    "correct": true,
+    "why": "The finance director prepares what the committee must question."
+   },
+   {
+    "id": "d",
+    "text": "Replace the landlord with a member who has no business link",
+    "correct": true,
+    "why": "The landlord's income depends on the retailer, which could affect judgement."
+   },
+   {
+    "id": "e",
+    "text": "Hold the meetings in public",
+    "correct": false,
+    "why": "Sensitive matters could not be discussed openly, and independence would be unchanged."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q061",
+  "card": "sbl-c16",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B5g"
+  ],
+  "stem": "A charity that runs food banks wants to motivate its director to improve services. Which reward suits it best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Share options that can be used after three years, so that the director thinks about the long term",
+    "correct": false,
+    "why": "A charity has no shares to offer."
+   },
+   {
+    "id": "b",
+    "text": "A bonus for each year that the director stays",
+    "correct": false,
+    "why": "It rewards presence, not better services."
+   },
+   {
+    "id": "c",
+    "text": "A percentage of each donation",
+    "correct": false,
+    "why": "It could encourage aggressive fundraising, and donors would object."
+   },
+   {
+    "id": "d",
+    "text": "A modest bonus linked to agreed service results, approved by trustees",
+    "correct": true,
+    "why": "It links to the mission, is affordable and has independent approval."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q062",
+  "card": "sbl-c16",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "B5g",
+   "B5h"
+  ],
+  "answer": 140,
+  "tolerance": 0,
+  "unit": "$000",
+  "explanation": "Growth is 7 points above the 4% threshold. 7 × 5% = 35% of salary, and 35% × $400,000 = $140,000. The implication matters more than the sum: a large bonus is paid in a year when profit fell, so the scheme rewards growth at any cost. Adding a profit or return measure would align pay with owners' interests.",
+  "stem": "A chief executive's salary is $400,000. The bonus is 5% of salary for each full percentage point by which revenue growth exceeds 4%, up to a maximum of 50% of salary. Revenue grew by 11%, while operating profit fell. What bonus is payable, in $000?",
+  "commonErrors": [
+   {
+    "value": 220,
+    "why": "This uses all 11 points of growth and also exceeds the cap. Only growth above 4% counts."
+   },
+   {
+    "value": 200,
+    "why": "This is the maximum bonus. It would need growth of 14%."
+   },
+   {
+    "value": 35,
+    "why": "This is the percentage of salary. Apply it to $400,000."
+   },
+   {
+    "value": 20,
+    "why": "This is the bonus for one percentage point only."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q063",
+  "card": "sbl-c16",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "B5g"
+  ],
+  "stem": "A candidate was asked to discuss a proposed pay package for a train company's directors. Select the sentence with the faulty reasoning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Paying a third of the bonus in shares held for three years should discourage short-term cuts to maintenance.",
+    "correct": false,
+    "why": "Sound: a merit is linked to this industry's risk."
+   },
+   {
+    "id": "b",
+    "text": "The 24-month notice period could make it expensive to remove a director who performs badly.",
+    "correct": false,
+    "why": "Sound: a weakness with its consequence."
+   },
+   {
+    "id": "c",
+    "text": "The bonus for completing two years' service is a strength, because it rewards directors for performing well.",
+    "correct": true,
+    "why": "Staying for two years is not performance. It could help retention, but not for the reason given."
+   },
+   {
+    "id": "d",
+    "text": "Passenger complaints are not measured, although the company's licence depends on service quality.",
+    "correct": false,
+    "why": "Sound: it finds a gap that matters to this company."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q064",
+  "card": "sbl-c16",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "B5g",
+   "B5h",
+   "I4a"
+  ],
+  "skill": "scepticism",
+  "stem": "A pay consultant writes: \"Directors at Norfield, a warehouse group, earn 30% less than average, so an immediate 30% rise is essential.\" The consultant's comparison uses global companies ten times Norfield's size. Which response is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"The comparison group is much larger than we are. Could we see rates at similar companies before we decide?\"",
+    "correct": true,
+    "why": "It identifies the weakness in the evidence, stays courteous and asks for something useful."
+   },
+   {
+    "id": "b",
+    "text": "\"If our directors are paid 30% less than average, then we have no choice but to correct this to avoid losing them.\"",
+    "correct": false,
+    "why": "It accepts an unsuitable average as proof."
+   },
+   {
+    "id": "c",
+    "text": "\"A 30% rise seems a lot, and staff may be unhappy.\"",
+    "correct": false,
+    "why": "This is a fair worry, but it does not challenge the evidence behind the claim."
+   },
+   {
+    "id": "d",
+    "text": "\"Consultants always recommend higher pay because they want more work, so the whole report should be ignored.\"",
+    "correct": false,
+    "why": "It attacks motive without testing the evidence."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q065",
+  "card": "sbl-c17",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "B6d"
+  ],
+  "stem": "A city's bus service is subsidised so that residents without cars can reach work. Match each finding to the E that it measures.",
+  "targets": [
+   "Economy",
+   "Effectiveness",
+   "Efficiency"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "The city bought fuel 6% below the market price",
+    "answer": "Economy",
+    "why": "It is about the cost of inputs of the right quality."
+   },
+   {
+    "id": "i2",
+    "text": "Each driver hour now carries 14 passengers, up from 12",
+    "answer": "Efficiency",
+    "why": "More output from the same input."
+   },
+   {
+    "id": "i3",
+    "text": "The share of residents without cars who can reach a job centre in 45 minutes rose from 50% to 65%",
+    "answer": "Effectiveness",
+    "why": "This is the aim of the service."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q066",
+  "card": "sbl-c17",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "B6b",
+   "B6c"
+  ],
+  "stem": "A new council has just been elected after promising free school meals. The education department's five-year plan does not mention meals. What should the department's director do?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Continue with the plan unchanged, because it was approved by the last council and has three years left to run",
+    "correct": false,
+    "why": "This ignores democratic control."
+   },
+   {
+    "id": "b",
+    "text": "Show councillors the cost and the options for including meals in the plan",
+    "correct": true,
+    "why": "Elected members set priorities. Officials should give advice and then put policy into action."
+   },
+   {
+    "id": "c",
+    "text": "Refuse, because officials know more about education than politicians do",
+    "correct": false,
+    "why": "Expertise should inform the decision. It does not replace the mandate."
+   },
+   {
+    "id": "d",
+    "text": "Start free meals tomorrow without any estimate of cost",
+    "correct": false,
+    "why": "Acting without a budget could harm other services and break spending rules."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q067",
+  "card": "sbl-c17",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "B6d"
+  ],
+  "answer": 2000,
+  "tolerance": 0,
+  "unit": "$",
+  "explanation": "$360,000 ÷ 180 = $2,000. The cost for each person trained is only $800, but the charity's aim is lasting work, so $2,000 is the more meaningful figure. The implication is that raising the 40% success rate may matter more than training larger numbers.",
+  "stem": "A job-training charity spent $360,000 last year. It trained 450 people, and 180 of them found work that lasted at least six months. Its aim is lasting work. What was the cost for each person who found lasting work, in $?",
+  "commonErrors": [
+   {
+    "value": 800,
+    "why": "This divides by everyone trained. It measures output, not the outcome that the charity exists to achieve."
+   },
+   {
+    "value": 1333,
+    "why": "This divides by the 270 people who did not find lasting work."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q068",
+  "card": "sbl-c17",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "B6a"
+  ],
+  "stem": "A hospice charity can earn $200,000 a year by renting half of its garden to a car park company. Patients use the garden daily. Which consideration should weigh most with the trustees?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Whether the car park company is likely to earn a good profit from the arrangement",
+    "correct": false,
+    "why": "That is a matter for the company, apart from its ability to pay."
+   },
+   {
+    "id": "b",
+    "text": "Whether other hospices have car parks",
+    "correct": false,
+    "why": "This may be interesting, but does not settle what is right for these patients."
+   },
+   {
+    "id": "c",
+    "text": "Whether the income would do more for patients than the garden does",
+    "correct": true,
+    "why": "The mission is the test. Income is a means to it, so the two effects on patients should be compared."
+   },
+   {
+    "id": "d",
+    "text": "Whether the $200,000 can be paid to the trustees as a dividend",
+    "correct": false,
+    "why": "Charities do not distribute profit to trustees."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q069",
+  "card": "sbl-c18",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C2b"
+  ],
+  "stem": "A greetings-card company has made small improvements to its printed cards each year. Its customers now send messages by phone, and sales have fallen for six years. Managers say each year's plan was \"sensible\". What does this show?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Good strategic planning, because the plan has been updated every year and approved by the managers",
+    "correct": false,
+    "why": "Regular planning does not help if its assumptions are never challenged."
+   },
+   {
+    "id": "b",
+    "text": "A failure to control printing costs",
+    "correct": false,
+    "why": "Cost may matter, but the evidence points to customers' behaviour."
+   },
+   {
+    "id": "c",
+    "text": "A successful niche strategy",
+    "correct": false,
+    "why": "Six years of falling sales does not support this."
+   },
+   {
+    "id": "d",
+    "text": "Strategic drift: small steps have not kept up with a changing environment",
+    "correct": true,
+    "why": "Each step looked reasonable, but the gap between the strategy and the market kept growing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q070",
+  "card": "sbl-c18",
+  "type": "order",
+  "level": 1,
+  "codes": [
+   "C1b"
+  ],
+  "stem": "A museum wants to become financially secure. Put its actions in the most logical order.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "Study visitor trends, funding and its own strengths",
+    "why": "Understanding the position comes first."
+   },
+   {
+    "id": "s2",
+    "text": "Identify realistic options, such as touring exhibitions or venue hire",
+    "why": "Options should come from the analysis."
+   },
+   {
+    "id": "s3",
+    "text": "Test the options and choose",
+    "why": "Choice follows a comparison of the options."
+   },
+   {
+    "id": "s4",
+    "text": "Assign people, money and targets",
+    "why": "Strategy becomes real when resources are committed."
+   },
+   {
+    "id": "s5",
+    "text": "Review results and adjust",
+    "why": "Learning feeds the next round of analysis. In real life the stages overlap."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q071",
+  "card": "sbl-c18",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "C2e"
+  ],
+  "stem": "An electric scooter company has three scenarios: cities welcome scooters, cities restrict them, or cities run their own. The director says: \"The first is the most likely, so let us plan for that only.\" What is the best response?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Stop using scenarios, because nobody can know what will happen",
+    "correct": false,
+    "why": "Uncertainty is the reason for using them."
+   },
+   {
+    "id": "b",
+    "text": "Agree, because the purpose of scenarios is to identify the most likely future",
+    "correct": false,
+    "why": "That is forecasting. It leaves the company exposed if the forecast is wrong."
+   },
+   {
+    "id": "c",
+    "text": "Take an average of all three scenarios and base next year's budget on it",
+    "correct": false,
+    "why": "An average may describe a future that cannot exist."
+   },
+   {
+    "id": "d",
+    "text": "Look for actions that work in all three, and warning signs that show which is developing",
+    "correct": true,
+    "why": "Scenarios test how robust a plan is. They also help managers to notice change early."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q072",
+  "card": "sbl-c18",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "C2c",
+   "C1a"
+  ],
+  "stem": "A company runs printing shops near universities. Which TWO trends are external drivers of change for it?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It has decided to close on Sundays",
+    "correct": false,
+    "why": "This is the company's own choice."
+   },
+   {
+    "id": "b",
+    "text": "Its staff have strong design skills",
+    "correct": false,
+    "why": "This is an internal strength."
+   },
+   {
+    "id": "c",
+    "text": "Paper prices are rising across the world",
+    "correct": true,
+    "why": "It comes from outside and puts pressure on costs."
+   },
+   {
+    "id": "d",
+    "text": "Its machines are old and break down",
+    "correct": false,
+    "why": "This is an internal weakness."
+   },
+   {
+    "id": "e",
+    "text": "Universities accept coursework online",
+    "correct": true,
+    "why": "It comes from outside and directly reduces demand."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q073",
+  "card": "sbl-c19",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "C2a"
+  ],
+  "stem": "A company makes gas boilers for homes. Match each fact to the heading under which it fits best.",
+  "targets": [
+   "Economic",
+   "Legal",
+   "Social",
+   "Technological"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A law passed last month bans gas boilers in new homes from next year",
+    "answer": "Legal",
+    "why": "A binding law changes what may be sold."
+   },
+   {
+    "id": "i2",
+    "text": "Rising interest rates have reduced house building",
+    "answer": "Economic",
+    "why": "Borrowing costs reduce demand for new homes."
+   },
+   {
+    "id": "i3",
+    "text": "Heat pumps now work well in cold weather",
+    "answer": "Technological",
+    "why": "Better technology makes the alternative stronger."
+   },
+   {
+    "id": "i4",
+    "text": "More people worry about indoor air quality",
+    "answer": "Social",
+    "why": "Attitudes and concerns are changing."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q074",
+  "card": "sbl-c19",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "C2a",
+   "I2a"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a ski school earns 90% of its income from December to March. The snow season has shortened by 19 days in ten years. Which is the best-developed point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Losing 19 days shortens the only period when it earns, so summer courses are needed to cover fixed costs",
+    "correct": true,
+    "why": "It explains the effect on this organisation and points to a response."
+   },
+   {
+    "id": "b",
+    "text": "The ski school should move to another country",
+    "correct": false,
+    "why": "A drastic answer with no reasoning."
+   },
+   {
+    "id": "c",
+    "text": "The snow season has become 19 days shorter over the last ten years, and most income is earned between December and March",
+    "correct": false,
+    "why": "Restated facts without a conclusion."
+   },
+   {
+    "id": "d",
+    "text": "Climate change is an environmental factor in PESTEL and is one of the most important issues facing all organisations today",
+    "correct": false,
+    "why": "True of everyone. It has no effect stated for the ski school."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q075",
+  "card": "sbl-c19",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C2d"
+  ],
+  "stem": "A small country has produced several world-class makers of dairy equipment. It has demanding farmers, specialist welders, local steel suppliers and four fierce rivals. A maker plans to move all design work abroad to save money. Which concern is best supported?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It will have to pay more tax at home on its foreign designs",
+    "correct": false,
+    "why": "Tax may matter, but nothing in the facts supports this."
+   },
+   {
+    "id": "b",
+    "text": "It will break the rules of the Diamond model",
+    "correct": false,
+    "why": "Models describe. They do not set rules."
+   },
+   {
+    "id": "c",
+    "text": "It may lose the contact with demanding farmers and rivals that drives its improvement",
+    "correct": true,
+    "why": "National conditions help explain its advantage. Moving design could cut it off from them."
+   },
+   {
+    "id": "d",
+    "text": "It will certainly fail, because no company can design equipment in another country",
+    "correct": false,
+    "why": "Many do. The claim is far too strong."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q076",
+  "card": "sbl-c19",
+  "type": "exhibit",
+  "level": 3,
+  "codes": [
+   "C2a",
+   "I3a"
+  ],
+  "skill": "analysis",
+  "stem": "A task asks: \"Assess how changes outside the company affect its plan to open pharmacies in villages.\" Which exhibit gives the most useful evidence?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A profile of the chief executive",
+    "correct": false,
+    "why": "Background, with no evidence on outside change."
+   },
+   {
+    "id": "b",
+    "text": "A government report on rural population, ageing and a planned change to pharmacy licences",
+    "correct": true,
+    "why": "It covers several outside factors that affect the plan directly."
+   },
+   {
+    "id": "c",
+    "text": "The company's five-year profit history by branch",
+    "correct": false,
+    "why": "It shows past internal results, not outside change."
+   },
+   {
+    "id": "d",
+    "text": "An internal review of stock errors and staff absence at the company's existing pharmacies",
+    "correct": false,
+    "why": "These are internal weaknesses. The question looks outward."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q077",
+  "card": "sbl-c20",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "C3a"
+  ],
+  "stem": "A company runs a chain of cinemas. Match each fact to the force that it affects most.",
+  "targets": [
+   "Low threat of new entrants",
+   "Rivalry",
+   "Supplier power",
+   "Threat of substitutes"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Three film studios supply 80% of popular films",
+    "answer": "Supplier power",
+    "why": "Few alternatives let suppliers demand a larger share of ticket sales."
+   },
+   {
+    "id": "i2",
+    "text": "Homes have large screens and film subscriptions",
+    "answer": "Threat of substitutes",
+    "why": "Another way to meet the same need limits ticket prices."
+   },
+   {
+    "id": "i3",
+    "text": "A new cinema would need $8m and five years to earn it back",
+    "answer": "Low threat of new entrants",
+    "why": "High cost and a slow return keep others out."
+   },
+   {
+    "id": "i4",
+    "text": "Two chains in the same city cut prices every month",
+    "answer": "Rivalry",
+    "why": "Existing competitors are fighting for the same audience."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q078",
+  "card": "sbl-c20",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "C3a"
+  ],
+  "answer": 55,
+  "tolerance": 0.1,
+  "unit": "%",
+  "explanation": "($9m + $4.2m) ÷ $24m = 55%. Reason and implication: over half of revenue depends on two buyers, so they have strong bargaining power. Losing either would be hard to replace. This supports a plan to win smaller customers before contracts are renewed.",
+  "stem": "A packaging firm's revenue is $24m. Its largest customer buys $9m, and its second-largest buys $4.2m. What percentage of revenue comes from these two customers?",
+  "commonErrors": [
+   {
+    "value": 37.5,
+    "why": "This is the largest customer alone."
+   },
+   {
+    "value": 17.5,
+    "why": "This is the second-largest customer alone."
+   },
+   {
+    "value": 13.2,
+    "why": "This is the total in $m, not a percentage."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q079",
+  "card": "sbl-c20",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "C3a",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a taxi company buys all its vehicles from one maker, but any of six makers could supply similar cars at a similar price. Which is the best point?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Supplier power is high because the company buys every vehicle from one supplier",
+    "correct": false,
+    "why": "Buying from one maker is a choice. Alternatives are available, so power is low."
+   },
+   {
+    "id": "b",
+    "text": "Supplier power is one of the five forces, and it affects how profitable the industry can be",
+    "correct": false,
+    "why": "Correct theory without application."
+   },
+   {
+    "id": "c",
+    "text": "Suppliers are important to taxi companies",
+    "correct": false,
+    "why": "This says nothing about strength or effect."
+   },
+   {
+    "id": "d",
+    "text": "Six similar makers keep supplier power low, so the company could use rival quotes at the next renewal",
+    "correct": true,
+    "why": "It judges the strength, gives the reason and suggests an action."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q080",
+  "card": "sbl-c20",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C3b",
+   "C3e"
+  ],
+  "stem": "A gym finds three groups among its members: students who come late in the evening, parents who come after school begins, and retired people who come mid-morning. Most equipment is idle from 10:00 to 15:00. Which use of this information is the most valuable?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Offer daytime classes designed for retired people and parents",
+    "correct": true,
+    "why": "It matches groups whose needs fit the idle hours, so extra income needs little extra cost."
+   },
+   {
+    "id": "b",
+    "text": "Charge all members the same and advertise \"a gym for everyone\" across the whole city",
+    "correct": false,
+    "why": "It ignores the differences that the analysis found."
+   },
+   {
+    "id": "c",
+    "text": "Close from 10:00 to 15:00",
+    "correct": false,
+    "why": "It would drive away the two groups who come in or near those hours."
+   },
+   {
+    "id": "d",
+    "text": "Focus on students, because young people are the most interested in fitness",
+    "correct": false,
+    "why": "They come when the gym is already in use, and the claim is an assumption."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q081",
+  "card": "sbl-c21",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "C3c"
+  ],
+  "stem": "Match each activity of an online spectacles company to its place in the value chain.",
+  "targets": [
+   "Inbound logistics",
+   "Operations",
+   "Outbound logistics",
+   "Procurement",
+   "Service"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Checking lenses when they arrive from suppliers",
+    "answer": "Inbound logistics",
+    "why": "It concerns receiving and handling inputs."
+   },
+   {
+    "id": "i2",
+    "text": "Fitting lenses into frames",
+    "answer": "Operations",
+    "why": "Inputs are turned into the product."
+   },
+   {
+    "id": "i3",
+    "text": "Posting finished glasses to customers",
+    "answer": "Outbound logistics",
+    "why": "It concerns delivery to the customer."
+   },
+   {
+    "id": "i4",
+    "text": "Adjusting glasses free of charge after purchase",
+    "answer": "Service",
+    "why": "It supports the customer after the sale."
+   },
+   {
+    "id": "i5",
+    "text": "Negotiating prices for frames and equipment",
+    "answer": "Procurement",
+    "why": "This support activity serves the whole chain."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q082",
+  "card": "sbl-c21",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C3c"
+  ],
+  "stem": "A furniture company promises delivery in five days. Making a table takes one day. Finished tables wait six days for a full lorry. Where should managers look first to protect the promise?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Operations, because making the tables faster will shorten the total time",
+    "correct": false,
+    "why": "Making takes one day only. Even zero would still leave a six-day wait."
+   },
+   {
+    "id": "b",
+    "text": "Marketing, because customers may accept a longer time if the website explains it well",
+    "correct": false,
+    "why": "This weakens the promise instead of fixing the cause."
+   },
+   {
+    "id": "c",
+    "text": "The link between operations and outbound delivery",
+    "correct": true,
+    "why": "The delay is in the handover, not in making the product."
+   },
+   {
+    "id": "d",
+    "text": "Human resources, to recruit more carpenters",
+    "correct": false,
+    "why": "More tables would simply join the queue."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q083",
+  "card": "sbl-c21",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "C3d"
+  ],
+  "stem": "A cheese maker sells through a wholesaler, which is slow to pass on shop feedback. Shops say that labels fall off in fridges, but the maker learned this only after four months. Which change improves the value network most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Replace the wholesaler at once with the maker's own lorries across the whole country",
+    "correct": false,
+    "why": "Costly and slow, when the fault lies in sharing information."
+   },
+   {
+    "id": "b",
+    "text": "Agree with the wholesaler and shops to share fault reports weekly",
+    "correct": true,
+    "why": "It mends the flow of information across partners so that problems are solved sooner."
+   },
+   {
+    "id": "c",
+    "text": "Improve the cheese recipe, as quality is the basis of any food company's reputation",
+    "correct": false,
+    "why": "The recipe is not the problem."
+   },
+   {
+    "id": "d",
+    "text": "Print larger labels",
+    "correct": false,
+    "why": "Larger labels could fall off as well, and future faults would still take months to be heard."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q084",
+  "card": "sbl-c21",
+  "type": "multi",
+  "level": 3,
+  "codes": [
+   "C3c",
+   "C3d"
+  ],
+  "stem": "A luxury chocolate maker is known for its recipes and for hand-finishing. It is considering what to outsource. Which TWO activities are the most suitable?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Recipe development",
+    "correct": false,
+    "why": "This knowledge is what makes the company different."
+   },
+   {
+    "id": "b",
+    "text": "Payroll processing",
+    "correct": true,
+    "why": "It is routine, and specialists can do it accurately and cheaply."
+   },
+   {
+    "id": "c",
+    "text": "Tasting and quality checks before release",
+    "correct": false,
+    "why": "Control over quality protects the luxury name."
+   },
+   {
+    "id": "d",
+    "text": "Hand-finishing",
+    "correct": false,
+    "why": "This is a source of its advantage. Handing it over risks quality and lets rivals copy."
+   },
+   {
+    "id": "e",
+    "text": "Office cleaning",
+    "correct": true,
+    "why": "It does not affect why customers choose the chocolate."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q085",
+  "card": "sbl-c22",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "C4a"
+  ],
+  "stem": "A company runs mountain rescue training. Match each resource or skill to the description that fits best.",
+  "targets": [
+   "Core competence",
+   "Threshold capability",
+   "Unique resource"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "First-aid certificates, which every training company must hold",
+    "answer": "Threshold capability",
+    "why": "It is needed to compete, but does not make the company different."
+   },
+   {
+    "id": "i2",
+    "text": "The only permit to train on Mount Harle",
+    "answer": "Unique resource",
+    "why": "Competitors cannot get it."
+   },
+   {
+    "id": "i3",
+    "text": "A way of teaching decisions under stress, developed over 20 years and praised by clients",
+    "answer": "Core competence",
+    "why": "Something it does better than rivals, and which is hard to copy."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q086",
+  "card": "sbl-c22",
+  "type": "flaw",
+  "level": 2,
+  "codes": [
+   "C4d"
+  ],
+  "stem": "A student prepared a SWOT analysis for a bakery that wants to supply hotels. Select the item that is in the wrong category.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Strength: its bread won a national award last year.",
+    "correct": false,
+    "why": "Correct: internal and positive."
+   },
+   {
+    "id": "b",
+    "text": "Weakness: its ovens are already full from 2:00 to 6:00 each morning.",
+    "correct": false,
+    "why": "Correct: an internal limit that matters for this plan."
+   },
+   {
+    "id": "c",
+    "text": "Opportunity: the bakery could buy a second oven.",
+    "correct": true,
+    "why": "This is an action that the bakery may choose. An opportunity is an outside change, such as hotels seeking local suppliers."
+   },
+   {
+    "id": "d",
+    "text": "Threat: a large food group has started to sell part-baked bread to hotels.",
+    "correct": false,
+    "why": "Correct: external and negative."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q087",
+  "card": "sbl-c22",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "C4b",
+   "C4c",
+   "I2b"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a stained-glass studio wins work because of one woman's knowledge of old colours. She is 63 and has written nothing down. Which recommendation is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Recognise that knowledge is an important resource for organisations",
+    "correct": false,
+    "why": "A general truth with no action."
+   },
+   {
+    "id": "b",
+    "text": "Pay her to train two apprentices on live jobs, recording each colour recipe as they work",
+    "correct": true,
+    "why": "It passes on both know-how and written knowledge, in a way that suits a small studio."
+   },
+   {
+    "id": "c",
+    "text": "Recruit a replacement when she retires",
+    "correct": false,
+    "why": "Too late. Her rare knowledge would have gone, and the market may offer nobody."
+   },
+   {
+    "id": "d",
+    "text": "Introduce a knowledge management system with a searchable database, discussion boards and artificial intelligence for all employees",
+    "correct": false,
+    "why": "Too large for a small studio, and it cannot capture skill of hand by itself."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q088",
+  "card": "sbl-c22",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C4b"
+  ],
+  "stem": "A courier company's app lets customers follow a parcel on a map. Two years ago this was special. Now every rival offers it. How should the company see the app today?",
+  "options": [
+   {
+    "id": "a",
+    "text": "As a threshold capability: customers expect it, so it no longer wins business",
+    "correct": true,
+    "why": "Advantage fades as rivals copy. The company needs a new way to stand out."
+   },
+   {
+    "id": "b",
+    "text": "As a weakness, because rivals have it too",
+    "correct": false,
+    "why": "It is still needed. Matching rivals is not a weakness."
+   },
+   {
+    "id": "c",
+    "text": "As something to remove in order to save money",
+    "correct": false,
+    "why": "Removing it would put the company below what customers now expect."
+   },
+   {
+    "id": "d",
+    "text": "As a core competence, because the company was the first to offer it to its customers",
+    "correct": false,
+    "why": "Being first does not help once others match it."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q089",
+  "card": "sbl-c23",
+  "type": "number",
+  "level": 1,
+  "codes": [
+   "C5d"
+  ],
+  "answer": 0.6,
+  "tolerance": 0.01,
+  "unit": "times",
+  "explanation": "15% ÷ 25% = 0.6. Below 1 means that it is not the market leader. If the market is growing fast, this is a question mark: the company must decide whether to invest to catch up or to leave.",
+  "stem": "A tea company has 15% of the herbal tea market. Its largest rival has 25%. What is the tea company's relative market share? Give your answer to one decimal place.",
+  "commonErrors": [
+   {
+    "value": 1.7,
+    "why": "This divides the rival's share by the company's share. Turn it round."
+   },
+   {
+    "value": 15,
+    "why": "This is absolute share. The matrix uses share relative to the largest rival."
+   },
+   {
+    "value": 10,
+    "why": "This subtracts one share from the other."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q090",
+  "card": "sbl-c23",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "C5d"
+  ],
+  "answer": 1.2,
+  "tolerance": 0.005,
+  "unit": "times",
+  "explanation": "$36m ÷ $30m = 1.2. Its absolute share is 18%, while the rival's is 15%: 18 ÷ 15 gives 1.2 too. It leads the market even though 18% may sound small. In a slow market, that suggests a cash cow, whose cash can support newer products.",
+  "stem": "A garden tools company has sales of $36m in a market worth $200m. Its largest rival has sales of $30m. What is the company's relative market share?",
+  "commonErrors": [
+   {
+    "value": 0.83,
+    "why": "This is the rival's position relative to the company."
+   },
+   {
+    "value": 18,
+    "why": "This is absolute share as a percentage."
+   },
+   {
+    "value": 0.18,
+    "why": "This is absolute share as a decimal."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q091",
+  "card": "sbl-c23",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "C5d"
+  ],
+  "stem": "A camera shop chain sells film cameras: sales are small, the market is falling and a rival leads. But 40% of film customers also buy high-margin lenses on the same visit. What should the chain do with film cameras?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Invest heavily to overtake the leading rival",
+    "correct": false,
+    "why": "A shrinking market is unlikely to repay the cost."
+   },
+   {
+    "id": "b",
+    "text": "Move the cash from film cameras into lenses",
+    "correct": false,
+    "why": "Film cameras are small and are unlikely to produce much cash to move."
+   },
+   {
+    "id": "c",
+    "text": "Keep a small range at low cost, because it brings in buyers of lenses",
+    "correct": true,
+    "why": "The product supports profitable sales elsewhere. The matrix does not show such links."
+   },
+   {
+    "id": "d",
+    "text": "Stop selling them, because the matrix says that low share in a falling market should be sold or closed",
+    "correct": false,
+    "why": "This follows the label and ignores the link with lenses."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q092",
+  "card": "sbl-c23",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "C5d"
+  ],
+  "stem": "A council reviews four services by public need and support, and by how well the council can deliver. Which service most needs the council to build its ability, or find a capable partner?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Refuse collection: strong public support, delivered well at a reasonable cost",
+    "correct": false,
+    "why": "It is already working. It should be protected."
+   },
+   {
+    "id": "b",
+    "text": "A heritage tram: delivered well, but little used and little supported by residents",
+    "correct": false,
+    "why": "The ability is good, but the need is weak. The question is whether to continue."
+   },
+   {
+    "id": "c",
+    "text": "A printed council magazine: few readers, and often late",
+    "correct": false,
+    "why": "Low on both. It may be a candidate for closure."
+   },
+   {
+    "id": "d",
+    "text": "Home care for older people: strong public need, but the council lacks trained staff",
+    "correct": true,
+    "why": "The need is high and the council cannot yet serve it well. That gap calls for investment or a partner."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q093",
+  "card": "sbl-c24",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "C5e"
+  ],
+  "stem": "A company makes baby food for sale in its home country. Match each plan to the growth direction.",
+  "targets": [
+   "Diversification",
+   "Market development",
+   "Market penetration",
+   "Product development"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A loyalty scheme to sell more baby food to present customers",
+    "answer": "Market penetration",
+    "why": "Same products, same market."
+   },
+   {
+    "id": "i2",
+    "text": "Selling the same baby food in a neighbouring country",
+    "answer": "Market development",
+    "why": "Existing products, new market."
+   },
+   {
+    "id": "i3",
+    "text": "Launching baby bath products for present customers",
+    "answer": "Product development",
+    "why": "New products, existing market."
+   },
+   {
+    "id": "i4",
+    "text": "Opening a chain of business hotels",
+    "answer": "Diversification",
+    "why": "New products and a new market."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q094",
+  "card": "sbl-c24",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C5e",
+   "C5b"
+  ],
+  "stem": "A family-run tile maker sells only to builders at home. Growth has stopped. It is considering exporting its tiles, or buying a paint company. Cash is limited and managers have no experience abroad. Which first step manages the risk best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Export to one nearby country through a local distributor",
+    "correct": true,
+    "why": "It uses products that the company knows, needs little cash and borrows local knowledge."
+   },
+   {
+    "id": "b",
+    "text": "Buy the paint company, because owning two different businesses always spreads risk",
+    "correct": false,
+    "why": "It would use scarce cash in a business that managers do not know. Risk may rise."
+   },
+   {
+    "id": "c",
+    "text": "Do nothing, because growth has always brought problems",
+    "correct": false,
+    "why": "Standing still in a flat market is also a risk."
+   },
+   {
+    "id": "d",
+    "text": "Open showrooms in six countries so that the company has a global presence from the start",
+    "correct": false,
+    "why": "Large spending before any demand has been tested."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q095",
+  "card": "sbl-c24",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "C5c"
+  ],
+  "stem": "A company sells coffee machines to offices. Which TWO actions create lock-in, making customers less likely to switch?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Machines that work only with its own coffee capsules",
+    "correct": true,
+    "why": "Changing supplier would mean changing the machine."
+   },
+   {
+    "id": "b",
+    "text": "Advertising in business magazines",
+    "correct": false,
+    "why": "It may attract customers, but does not hold them."
+   },
+   {
+    "id": "c",
+    "text": "A lower price than rivals this month",
+    "correct": false,
+    "why": "Rivals can match it, and price-led customers move easily."
+   },
+   {
+    "id": "d",
+    "text": "Painting the machines in brighter colours",
+    "correct": false,
+    "why": "It is easily copied and does not raise the cost of switching."
+   },
+   {
+    "id": "e",
+    "text": "A service record for each office that sets future discounts",
+    "correct": true,
+    "why": "Customers would lose a benefit that they have built up."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q096",
+  "card": "sbl-c24",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "C5b",
+   "C5c"
+  ],
+  "stem": "A candidate advises a premium pen maker on selling a cheap plastic pen in supermarkets. Select the sentence with the faulty reasoning.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The brand stands for craftsmanship, so a cheap version could weaken what current buyers pay for.",
+    "correct": false,
+    "why": "Sound: it links the plan to brand value."
+   },
+   {
+    "id": "b",
+    "text": "Supermarkets demand large volumes at low prices, which the small workshop is not equipped to supply.",
+    "correct": false,
+    "why": "Sound: it tests capability."
+   },
+   {
+    "id": "c",
+    "text": "As the pen is in the same product category, there is no risk in making it for a new type of customer.",
+    "correct": true,
+    "why": "New customers, new channel and new production all bring risk. \"Same category\" does not remove it."
+   },
+   {
+    "id": "d",
+    "text": "A separate brand name could be tested through one chain before the company commits to machinery.",
+    "correct": false,
+    "why": "Sound: it is a practical way to limit the risk."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q097",
+  "card": "sbl-c25",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "C5f",
+   "H1b"
+  ],
+  "stem": "A successful nursery-school company wants 30 more sites in three years. It has little cash, and parents choose it for its strict teaching method. It is considering franchising. What is the greatest risk?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The company would need to raise all the money for the 30 new buildings by itself",
+    "correct": false,
+    "why": "Franchisees normally fund much of their own set-up. That is the attraction."
+   },
+   {
+    "id": "b",
+    "text": "Franchisees may not follow the method, which would damage the reputation of every site",
+    "correct": true,
+    "why": "Control is the weak point, and the method is the reason that parents choose it."
+   },
+   {
+    "id": "c",
+    "text": "The company would pay fees to the franchisees each month",
+    "correct": false,
+    "why": "This confuses the roles. Franchisees pay the franchisor."
+   },
+   {
+    "id": "d",
+    "text": "Franchisees would be less motivated than employed managers",
+    "correct": false,
+    "why": "Owners with their own money at stake are often more motivated."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q098",
+  "card": "sbl-c25",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "C5a"
+  ],
+  "answer": 8,
+  "tolerance": 0.05,
+  "unit": "years",
+  "explanation": "$18m ÷ ($1.5m + $0.75m) = 8 years. Without the savings it would be 12 years. A third of the yearly benefit depends on savings that have not yet been proved, so the company should challenge them. It should also look at integration costs, staff losses and strategic fit.",
+  "stem": "A company can buy a rival for $18m. The rival's profit is $1.5m a year. The company believes that it can save $0.75m a year by combining offices. On these figures, how many years of the combined benefit equal the price?",
+  "commonErrors": [
+   {
+    "value": 12,
+    "why": "This ignores the expected savings."
+   },
+   {
+    "value": 24,
+    "why": "This uses only the savings and ignores the rival's profit."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q099",
+  "card": "sbl-c25",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "C5a"
+  ],
+  "stem": "A candidate compares a joint venture with a takeover for a drinks company entering a new country. Select the sentence that would earn no additional credit.",
+  "options": [
+   {
+    "id": "a",
+    "text": "A joint venture partner knows the local licensing rules, which the company has never dealt with.",
+    "correct": false,
+    "why": "A relevant point linked to a gap in knowledge."
+   },
+   {
+    "id": "b",
+    "text": "However, profits would be shared, and the partners could disagree about how fast to grow.",
+    "correct": false,
+    "why": "A separate limitation of the joint venture."
+   },
+   {
+    "id": "c",
+    "text": "A takeover gives full control of the recipes, which matter because the brand is built on them.",
+    "correct": false,
+    "why": "A separate point about the takeover."
+   },
+   {
+    "id": "d",
+    "text": "With a takeover, there would be no local partner to explain the licensing rules to the company.",
+    "correct": true,
+    "why": "This repeats the first point from the other side. One idea is credited once."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q100",
+  "card": "sbl-c25",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "C5f"
+  ],
+  "stem": "Two hospitals want to share an expensive scanner. They trust each other, want to stay independent and need a clear agreement on costs, staff and priority. Which arrangement is the best fit?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A franchise, with one hospital licensing its name to the other",
+    "correct": false,
+    "why": "Neither wants to use the other's brand or system."
+   },
+   {
+    "id": "b",
+    "text": "An informal promise to help each other",
+    "correct": false,
+    "why": "Trust is useful, but priority and cost disputes are predictable."
+   },
+   {
+    "id": "c",
+    "text": "A joint venture that owns and runs the scanner under agreed terms",
+    "correct": true,
+    "why": "It shares cost and control in one defined area, while the hospitals stay independent."
+   },
+   {
+    "id": "d",
+    "text": "A merger of the two hospitals, so that all costs can be combined in the longer term",
+    "correct": false,
+    "why": "Far more than they need, and it ends their independence."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q101",
+  "card": "sbl-c26",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "D1e"
+  ],
+  "stem": "A museum lends paintings to other museums. Its board says that it is \"willing to take risks to reach new audiences\", but it would never accept damage to a unique work. Which policy fits?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Lend to every museum that asks, because the board accepts risk",
+    "correct": false,
+    "why": "It ignores the limit the board has set on damage."
+   },
+   {
+    "id": "b",
+    "text": "Let each curator decide what level of risk feels right",
+    "correct": false,
+    "why": "Decisions would be inconsistent and might exceed the board's appetite."
+   },
+   {
+    "id": "c",
+    "text": "Stop lending, because any journey could damage a painting",
+    "correct": false,
+    "why": "This removes the chance to reach new audiences, which the board wants."
+   },
+   {
+    "id": "d",
+    "text": "Lend widely, but only with strict climate, transport and insurance conditions",
+    "correct": true,
+    "why": "It accepts some risk for the aim, with firm limits where loss cannot be repaired."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q102",
+  "card": "sbl-c26",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "D2a"
+  ],
+  "stem": "A chief executive says: \"We have appointed a risk manager, so department heads can now concentrate on sales.\" What is wrong with this?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Only external auditors can manage risk",
+    "correct": false,
+    "why": "External auditors give an opinion on financial statements. They do not manage the company's risk."
+   },
+   {
+    "id": "b",
+    "text": "Nothing is wrong, as the post exists to take risk away from departments",
+    "correct": false,
+    "why": "One person cannot control risks that arise in everyone else's daily decisions."
+   },
+   {
+    "id": "c",
+    "text": "The risk manager should report to the head of sales",
+    "correct": false,
+    "why": "This would weaken the role's ability to challenge."
+   },
+   {
+    "id": "d",
+    "text": "Heads still own the risks in their departments; the risk manager supports them",
+    "correct": true,
+    "why": "Those who take decisions must manage the risks. The risk manager sets the framework, advises and reports."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q103",
+  "card": "sbl-c26",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "D2c"
+  ],
+  "stem": "Which TWO actions would best make risk awareness part of daily life at a building company?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Send the 90-page risk policy to all staff by email each January",
+    "correct": false,
+    "why": "Few will read it, and it will not change what happens on site."
+   },
+   {
+    "id": "b",
+    "text": "Include safe delivery in site managers' appraisals and bonuses",
+    "correct": true,
+    "why": "Rewards tell people what truly matters."
+   },
+   {
+    "id": "c",
+    "text": "Discipline any worker who reports a near miss",
+    "correct": false,
+    "why": "People would stop reporting, and risks would be hidden."
+   },
+   {
+    "id": "d",
+    "text": "Begin each site meeting with one near miss and what was learned from it",
+    "correct": true,
+    "why": "It makes openness a routine and keeps risk close to the work."
+   },
+   {
+    "id": "e",
+    "text": "Discuss risk only at the annual board meeting",
+    "correct": false,
+    "why": "Too rare and too far from the sites."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q104",
+  "card": "sbl-c26",
+  "type": "flaw",
+  "level": 3,
+  "codes": [
+   "D1a",
+   "D1b",
+   "D1f"
+  ],
+  "stem": "A food delivery company has grown from 20 to 900 staff and entered three countries. Select the statement in its risk review that should worry the board most.",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"Our appetite for new ideas remains high, with small trials before a full launch.\"",
+    "correct": false,
+    "why": "Reasonable: it links appetite to a limit."
+   },
+   {
+    "id": "b",
+    "text": "\"Each country manager now reports key risks to a group team each month.\"",
+    "correct": false,
+    "why": "Reasonable: it gives a view across the whole group."
+   },
+   {
+    "id": "c",
+    "text": "\"The risk register was prepared when we started, and it has not needed changes since.\"",
+    "correct": true,
+    "why": "Risks change with size, structure and location. A register from the 20-person company cannot reflect them."
+   },
+   {
+    "id": "d",
+    "text": "\"We accept some late deliveries in the first month in a new city.\"",
+    "correct": false,
+    "why": "Reasonable: it is a conscious acceptance of a modest risk."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q105",
+  "card": "sbl-c27",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "D1c",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a yoghurt maker stores all its live cultures in one freezer. Which sentence describes a risk properly?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A freezer failure could destroy the cultures and stop production for weeks, losing supermarket contracts",
+    "correct": true,
+    "why": "It gives the cause, the event and the consequence."
+   },
+   {
+    "id": "b",
+    "text": "There is a high level of operational risk that will need to be managed with great care by the company's managers",
+    "correct": false,
+    "why": "A label without an event or a consequence."
+   },
+   {
+    "id": "c",
+    "text": "The company stores all of the live cultures that it uses to make its yoghurt in just one freezer at its main site",
+    "correct": false,
+    "why": "This is a condition. It does not say what might happen."
+   },
+   {
+    "id": "d",
+    "text": "The company should buy a second freezer",
+    "correct": false,
+    "why": "This is a response, not a risk."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q106",
+  "card": "sbl-c27",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "D1d"
+  ],
+  "stem": "A company runs 60 budget hotels. Match each risk to its type.",
+  "targets": [
+   "Operational",
+   "Strategic"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A new law could limit hotel building in city centres, which is where the growth plan is focused",
+    "answer": "Strategic",
+    "why": "It threatens the direction of the whole company."
+   },
+   {
+    "id": "i2",
+    "text": "A cleaner could mix chemicals wrongly in one hotel",
+    "answer": "Operational",
+    "why": "It arises in daily activity at one site, although it could still be serious."
+   },
+   {
+    "id": "i3",
+    "text": "Home-sharing websites could take most budget travellers over ten years",
+    "answer": "Strategic",
+    "why": "It threatens the business model."
+   },
+   {
+    "id": "i4",
+    "text": "A booking clerk could enter the wrong dates for a guest",
+    "answer": "Operational",
+    "why": "An everyday processing error."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q107",
+  "card": "sbl-c27",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "D1h"
+  ],
+  "stem": "An island resort depends on flights, and also sells boat trips. Storms stop both flights and boats. It says: \"Our two sources of income spread our risk.\" What is the flaw?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The risks are negatively correlated, so they cancel each other out",
+    "correct": false,
+    "why": "They move in the same direction, not in opposite directions."
+   },
+   {
+    "id": "b",
+    "text": "The two risks are positively correlated, so both incomes fall in the same storm",
+    "correct": true,
+    "why": "Diversification works only when the parts do not all suffer together."
+   },
+   {
+    "id": "c",
+    "text": "Storms cannot be predicted, so the risk should not be recorded",
+    "correct": false,
+    "why": "Uncertainty is a reason to record it."
+   },
+   {
+    "id": "d",
+    "text": "Boat trips earn less than rooms, so they cannot reduce the risk at all in any situation",
+    "correct": false,
+    "why": "Even a smaller income could help if it were independent."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q108",
+  "card": "sbl-c27",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "D1g",
+   "D2b"
+  ],
+  "answer": 4,
+  "tolerance": 0,
+  "unit": "points",
+  "explanation": "2 × 2 = 4, down from 10. The barrier reduces the impact, not the chance of a flood. Staff shortage scores 12, so it now stands out. But scores are only a guide: a rare event that could close the site may deserve attention even with a lower score than a frequent nuisance.",
+  "stem": "A risk register scores probability and impact from 1 to 5, and multiplies them. Flood: probability 2, impact 5. Staff shortage: probability 4, impact 3. A new flood barrier would reduce the flood's impact to 2. What would the flood score become?",
+  "commonErrors": [
+   {
+    "value": 10,
+    "why": "This is the score before the barrier: 2 × 5."
+   },
+   {
+    "value": 12,
+    "why": "This is the staff shortage score."
+   },
+   {
+    "value": 5,
+    "why": "This is the original impact alone, or probability reduced by mistake."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q109",
+  "card": "sbl-c28",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "D2e"
+  ],
+  "stem": "A company organises school trips. Match each action to the type of response.",
+  "targets": [
+   "Accept",
+   "Avoid",
+   "Reduce",
+   "Transfer"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Buying insurance for medical costs abroad",
+    "answer": "Transfer",
+    "why": "The financial effect is passed to an insurer."
+   },
+   {
+    "id": "i2",
+    "text": "Ending all trips to a region with frequent rockfalls",
+    "answer": "Avoid",
+    "why": "The activity that creates the risk is stopped."
+   },
+   {
+    "id": "i3",
+    "text": "Requiring one leader for every eight children",
+    "answer": "Reduce",
+    "why": "More supervision lowers the chance and effect of accidents."
+   },
+   {
+    "id": "i4",
+    "text": "Recording that a few hats will be lost on each trip, and doing nothing",
+    "answer": "Accept",
+    "why": "The effect is trivial, so it is knowingly tolerated."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q110",
+  "card": "sbl-c28",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "D2e",
+   "D2f",
+   "I2b"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a bakery delivers bread by van at 4:00. Two drivers have fallen asleep at the wheel this year. Which mitigation is the strongest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Stop all deliveries",
+    "correct": false,
+    "why": "Without deliveries there may be no business. It is out of proportion when the risk can be reduced."
+   },
+   {
+    "id": "b",
+    "text": "There is a serious risk that a driver could be killed, which would harm the bakery's reputation",
+    "correct": false,
+    "why": "This describes the risk. Mitigation was asked for."
+   },
+   {
+    "id": "c",
+    "text": "Limit night driving to four hours, with the transport manager checking rotas weekly",
+    "correct": true,
+    "why": "It addresses the cause, gives a measurable limit and names who will check."
+   },
+   {
+    "id": "d",
+    "text": "Drivers should be reminded that they must take more care on the road and that safety is everybody's responsibility at all times",
+    "correct": false,
+    "why": "Vague, and it leaves the cause (tiredness) untouched."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q111",
+  "card": "sbl-c28",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "D2f"
+  ],
+  "stem": "A quarry has cut dust to a tenth of the legal limit. A supplier offers a system that would cut it by a further 1% for $6m, which is twice the quarry's yearly profit. Doctors see no health benefit in the last 1%. What does the ALARP idea suggest?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Close the quarry, because the risk is not zero",
+    "correct": false,
+    "why": "Almost no activity has zero risk."
+   },
+   {
+    "id": "b",
+    "text": "Buy it, because any reduction in a health risk must be made regardless of the cost",
+    "correct": false,
+    "why": "ALARP asks what is reasonably practicable. It compares cost with benefit."
+   },
+   {
+    "id": "c",
+    "text": "Do not buy it now, but keep monitoring dust and new technology",
+    "correct": true,
+    "why": "The cost is far out of proportion to the benefit, and the position should stay under review."
+   },
+   {
+    "id": "d",
+    "text": "Raise dust to the legal limit, because the company is allowed to",
+    "correct": false,
+    "why": "The aim is as low as reasonably practicable, not as high as the law permits."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q112",
+  "card": "sbl-c28",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "D2d"
+  ],
+  "stem": "A flower grower sells only red roses for one festival each year. Which change would spread its risk best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Rent more land for red roses to increase profit in good years",
+    "correct": false,
+    "why": "This raises exposure to the same risk."
+   },
+   {
+    "id": "b",
+    "text": "Grow several flowers that sell in different months",
+    "correct": true,
+    "why": "Weak demand or disease in one is less likely to affect the others at the same time."
+   },
+   {
+    "id": "c",
+    "text": "Sell the roses to three different buyers for the festival",
+    "correct": false,
+    "why": "It spreads customer risk, but one bad festival or one disease would still affect all sales."
+   },
+   {
+    "id": "d",
+    "text": "Grow red, pink and white roses for the same festival",
+    "correct": false,
+    "why": "Variety, but all depend on the same event and the same diseases."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q113",
+  "card": "sbl-c29",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "D2g"
+  ],
+  "stem": "Match each role in an airline to its line of defence, as ACCA teaches the four lines.",
+  "targets": [
+   "First line",
+   "Fourth line",
+   "Second line",
+   "Third line"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "A baggage handler who scans each bag before loading",
+    "answer": "First line",
+    "why": "Controls are carried out in daily operations."
+   },
+   {
+    "id": "i2",
+    "text": "A safety compliance team that checks scan records each week",
+    "answer": "Second line",
+    "why": "Specialist oversight, separate from the daily work but part of management."
+   },
+   {
+    "id": "i3",
+    "text": "Internal auditors who test whether the compliance checks work",
+    "answer": "Third line",
+    "why": "Independent assurance from inside the organisation."
+   },
+   {
+    "id": "i4",
+    "text": "The external audit firm",
+    "answer": "Fourth line",
+    "why": "Outside the organisation, and focused mainly on the financial statements."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q114",
+  "card": "sbl-c29",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "D2g"
+  ],
+  "stem": "A company's assurance map shows that customer refunds are reviewed by supervisors, a compliance team, internal audit and an outside consultant. Food safety is checked only by kitchen staff. What should the audit committee ask for?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Move some checking effort from refunds to food safety",
+    "correct": true,
+    "why": "The map shows overlap on a smaller risk and a gap on a more serious one."
+   },
+   {
+    "id": "b",
+    "text": "Remove the kitchen checks, since they are only the first line of defence",
+    "correct": false,
+    "why": "First-line checks are essential. The need is for more layers behind them."
+   },
+   {
+    "id": "c",
+    "text": "Add a fifth layer of review to refunds, because so many people already find it important",
+    "correct": false,
+    "why": "This adds to the overlap."
+   },
+   {
+    "id": "d",
+    "text": "Nothing, because every risk on the map has at least one check",
+    "correct": false,
+    "why": "One check by the people doing the work is thin for a serious risk."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q115",
+  "card": "sbl-c29",
+  "type": "flaw",
+  "level": 2,
+  "codes": [
+   "D2g"
+  ],
+  "stem": "A report describes assurance at a water company. Select the statement that is wrong.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Plant operators test the water every hour and record the results.",
+    "correct": false,
+    "why": "Correct: this is a first-line control."
+   },
+   {
+    "id": "b",
+    "text": "A quality team that is separate from the operators reviews the results each day.",
+    "correct": false,
+    "why": "Correct: this is second-line oversight."
+   },
+   {
+    "id": "c",
+    "text": "Internal audit forms the second line, because its staff are employed by the company.",
+    "correct": true,
+    "why": "Internal audit is the third line. Being employed inside does not make it part of management oversight."
+   },
+   {
+    "id": "d",
+    "text": "External audit adds outside assurance, mainly on the financial statements.",
+    "correct": false,
+    "why": "Correct: this is the fourth line and its usual focus."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q116",
+  "card": "sbl-c29",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "D2g"
+  ],
+  "stem": "Internal audit at a shipping group has been asked to run the fuel-purchase approval process for a year, because the manager has left. What is the main effect on assurance?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nothing changes, because the process itself stays the same",
+    "correct": false,
+    "why": "Who runs the control matters to who can check it."
+   },
+   {
+    "id": "b",
+    "text": "Assurance would become stronger, since auditors understand controls better than managers do",
+    "correct": false,
+    "why": "Their knowledge is useful, but independence is lost."
+   },
+   {
+    "id": "c",
+    "text": "External audit would have to take over the group's payroll",
+    "correct": false,
+    "why": "There is no such link."
+   },
+   {
+    "id": "d",
+    "text": "Internal audit could no longer give an independent view on fuel purchases",
+    "correct": true,
+    "why": "It would be operating the control that it is meant to test. Someone else should run it, or review it."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q117",
+  "card": "sbl-c30",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "E1c"
+  ],
+  "answer": 25,
+  "tolerance": 0,
+  "unit": "$000",
+  "explanation": "Owned: $300,000 + (5 × $40,000) = $500,000. Cloud: 5 × $95,000 = $475,000. The cloud is $25,000 cheaper, which is only 5%. Implication: cost alone should not decide this. A price rise of just over 5% would remove the saving, so flexibility, service levels and the cost of leaving matter more.",
+  "stem": "A magazine printer compares two options over five years. Owned servers: $300,000 now, plus $40,000 a year to run. Cloud: $95,000 a year with no upfront cost. Ignore discounting. By how much is the cloud cheaper over five years, in $000?",
+  "commonErrors": [
+   {
+    "value": 205,
+    "why": "This compares the upfront cost with one year of cloud fees, and leaves out the other years."
+   },
+   {
+    "value": 300,
+    "why": "This is the upfront cost that is avoided. It ignores the yearly costs of both options."
+   },
+   {
+    "value": 175,
+    "why": "This compares five years of cloud fees with the upfront cost alone. Owned servers also cost $40,000 a year to run."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q118",
+  "card": "sbl-c30",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "E1a",
+   "E1b"
+  ],
+  "stem": "A mountain hotel wants to move its booking system to the cloud. Its internet connection fails for several hours in most weeks. Which issue should be settled first?",
+  "options": [
+   {
+    "id": "a",
+    "text": "How the hotel will take bookings and check in guests when the connection fails",
+    "correct": true,
+    "why": "The service depends on the internet, and this hotel's connection is weak. It is the risk most specific to the case."
+   },
+   {
+    "id": "b",
+    "text": "Whether the cloud provider has a well-known name and many large customers in other industries",
+    "correct": false,
+    "why": "This gives some comfort, but does not solve the local problem."
+   },
+   {
+    "id": "c",
+    "text": "Whether cloud computing is modern enough for the hotel's image",
+    "correct": false,
+    "why": "Image does not decide if guests can check in."
+   },
+   {
+    "id": "d",
+    "text": "Whether hackers could steal the hotel's data",
+    "correct": false,
+    "why": "A fair concern for anyone, but no more likely here. The connection is a known and frequent failure."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q119",
+  "card": "sbl-c30",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "E1b"
+  ],
+  "stem": "A farm supplier wants to fit smart sensors that report when a customer's feed silo is low and then order more. Which TWO benefits follow directly from the plan?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Customers will never be able to change supplier",
+    "correct": false,
+    "why": "Sensors may discourage switching, but this overstates it and is not a benefit to farmers."
+   },
+   {
+    "id": "b",
+    "text": "Lorries can be planned using real demand",
+    "correct": true,
+    "why": "Data on many silos lets the supplier combine deliveries."
+   },
+   {
+    "id": "c",
+    "text": "The feed will be of better quality",
+    "correct": false,
+    "why": "Sensors measure level. They do not improve the feed."
+   },
+   {
+    "id": "d",
+    "text": "Fewer farmers will run out of feed",
+    "correct": true,
+    "why": "The sensors spot low stock before the farmer notices."
+   },
+   {
+    "id": "e",
+    "text": "There will be no need for a contract with farmers",
+    "correct": false,
+    "why": "Automatic orders make clear terms more important."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q120",
+  "card": "sbl-c30",
+  "type": "decode",
+  "level": 3,
+  "codes": [
+   "E1b",
+   "I1a"
+  ],
+  "skill": "communication",
+  "stem": "Requirement: \"Prepare two presentation slides, with notes, for the board. They should set out the benefits and the risks of moving patient records to the cloud. Do not recommend a provider.\" Which plan meets it?",
+  "options": [
+   {
+    "id": "a",
+    "text": "One slide on benefits and one on risks, with notes that repeat the words on the slides in full sentences",
+    "correct": false,
+    "why": "The structure is right, but notes that repeat the slide add nothing."
+   },
+   {
+    "id": "b",
+    "text": "Two slides comparing the prices and features of three cloud providers for the clinic",
+    "correct": false,
+    "why": "Choosing a provider was excluded."
+   },
+   {
+    "id": "c",
+    "text": "One slide on benefits and one on risks, each with short points, and notes that explain each point for this clinic",
+    "correct": true,
+    "why": "It fits the format, covers both sides, uses the notes to add meaning and respects the boundary."
+   },
+   {
+    "id": "d",
+    "text": "A four-page report on the history and future of cloud computing in health care",
+    "correct": false,
+    "why": "Wrong format, and too general."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q121",
+  "card": "sbl-c31",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "E3b"
+  ],
+  "stem": "A bank's AI model recommends which small firms should receive loans. It was trained on past decisions. A review shows that firms owned by women are refused more often, even with similar finances. What should the bank do first?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Give up all use of data in lending",
+    "correct": false,
+    "why": "This is extreme. Human decisions can be biased too, and data can help to reveal it."
+   },
+   {
+    "id": "b",
+    "text": "Continue, because the model only reflects the bank's own history",
+    "correct": false,
+    "why": "Repeating unfair decisions is not a defence, and it could be unlawful."
+   },
+   {
+    "id": "c",
+    "text": "Remove the owner's gender from the data and continue, because the model can then no longer discriminate",
+    "correct": false,
+    "why": "Other data may act as a stand-in for gender. The effect must be tested, not assumed."
+   },
+   {
+    "id": "d",
+    "text": "Stop using it for automatic refusals while the cause is tested and people review cases",
+    "correct": true,
+    "why": "It limits harm now and starts to find and correct the bias."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q122",
+  "card": "sbl-c31",
+  "type": "multi",
+  "level": 2,
+  "codes": [
+   "E2b",
+   "E2c"
+  ],
+  "stem": "A supermarket combines till records, weather data and loyalty-card data. Which TWO uses would help a pricing or product decision directly?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Counting how many terabytes of data are collected each month",
+    "correct": false,
+    "why": "Volume is not insight."
+   },
+   {
+    "id": "b",
+    "text": "Storing the data for as long as possible in case it is useful",
+    "correct": false,
+    "why": "It adds cost and privacy risk with no decision in mind."
+   },
+   {
+    "id": "c",
+    "text": "Showing the chief executive that rivals also use big data",
+    "correct": false,
+    "why": "It does not inform a price or a product."
+   },
+   {
+    "id": "d",
+    "text": "Finding which salads sell out on warm days, and by how much",
+    "correct": true,
+    "why": "It guides stock and price decisions for a clear event."
+   },
+   {
+    "id": "e",
+    "text": "Seeing which customers stop buying a product after a price rise",
+    "correct": true,
+    "why": "It shows how sensitive different groups are to price."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q123",
+  "card": "sbl-c31",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "E3a",
+   "E3b",
+   "I4b"
+  ],
+  "skill": "scepticism",
+  "stem": "A technology director writes: \"Robots will cut our warehouse costs by 40%, as they did at a supplier's demonstration site.\" The company handles fragile, odd-shaped goods. Which reply is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"Robots put people out of work, so this proposal should not be considered by the company.\"",
+    "correct": false,
+    "why": "An ethical concern is valid, but this dismisses the plan without examining it."
+   },
+   {
+    "id": "b",
+    "text": "\"Could we trial them on our own fragile items first? The demonstration may have used standard boxes, so 40% may not apply here.\"",
+    "correct": true,
+    "why": "It tests the key assumption against the company's own goods and offers a practical way to find out."
+   },
+   {
+    "id": "c",
+    "text": "\"The demonstration sounds convincing. I will include the 40% saving in next year's budget and let the staff know.\"",
+    "correct": false,
+    "why": "It accepts a sales figure as fact and could commit the company too soon."
+   },
+   {
+    "id": "d",
+    "text": "\"Are you sure about 40%? It seems very high to me.\"",
+    "correct": false,
+    "why": "It shows doubt, but gives no reason, no evidence and no way forward."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q124",
+  "card": "sbl-c31",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "E2a"
+  ],
+  "stem": "An analyst at a chain of toy shops finds that shops with more plants near the entrance have higher sales. She suggests buying plants for every shop. What should managers do next?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reject the finding, because plants cannot affect sales",
+    "correct": false,
+    "why": "This is an assumption too. A small trial could test it."
+   },
+   {
+    "id": "b",
+    "text": "Collect ten more years of data before taking any decision at all",
+    "correct": false,
+    "why": "This delays a cheap and simple test for no good reason."
+   },
+   {
+    "id": "c",
+    "text": "Check for another cause, such as larger shops having both more plants and more sales",
+    "correct": true,
+    "why": "Two things that move together may share a cause. Testing avoids paying for something that has no effect."
+   },
+   {
+    "id": "d",
+    "text": "Buy the plants, because the data comes from every shop and so must be reliable",
+    "correct": false,
+    "why": "Good data can still be read wrongly."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q125",
+  "card": "sbl-c32",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "E4c"
+  ],
+  "stem": "A cycling holiday company markets online. Match each feature to the characteristic of e-marketing that it shows best.",
+  "targets": [
+   "Independence of location",
+   "Individualisation",
+   "Integration",
+   "Intelligence",
+   "Interactivity"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Visitors use a chat tool to build and change a route",
+    "answer": "Interactivity",
+    "why": "The customer takes part rather than only receiving a message."
+   },
+   {
+    "id": "i2",
+    "text": "Click records show that people leave at the page on insurance",
+    "answer": "Intelligence",
+    "why": "Data reveals what customers do and where they lose interest."
+   },
+   {
+    "id": "i3",
+    "text": "Returning visitors see trips that match their fitness level",
+    "answer": "Individualisation",
+    "why": "The message fits the person."
+   },
+   {
+    "id": "i4",
+    "text": "The route page links directly to train tickets sold by a partner",
+    "answer": "Integration",
+    "why": "Marketing connects with other activities and partners."
+   },
+   {
+    "id": "i5",
+    "text": "A customer in Chile books a tour in Austria at midnight",
+    "answer": "Independence of location",
+    "why": "Distance and opening hours no longer limit reach."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q126",
+  "card": "sbl-c32",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "E4a",
+   "E4e",
+   "I2a"
+  ],
+  "skill": "commercial",
+  "stem": "Case: a wool shop's older customers love its free knitting advice. It wants to sell online. Which suggestion is best developed?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Offer bookable video advice with a basket link, so that online buyers get the help that sets the shop apart",
+    "correct": true,
+    "why": "It carries the shop's real advantage into the online service and explains the effect."
+   },
+   {
+    "id": "b",
+    "text": "Use social media, email, a blog, search advertising, online videos and influencers to raise awareness among as many people as possible",
+    "correct": false,
+    "why": "A list of channels with no link to these customers."
+   },
+   {
+    "id": "c",
+    "text": "Give each customer a personalised experience, because individualisation is one of the 6 Is",
+    "correct": false,
+    "why": "The concept is right, but there is no detail on how or why here."
+   },
+   {
+    "id": "d",
+    "text": "Close the shop and sell only online, because rents are high",
+    "correct": false,
+    "why": "The case does not support this, and it would remove what customers love."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q127",
+  "card": "sbl-c32",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "E4d"
+  ],
+  "stem": "A cake company's brand is known for warmth in its shops. Online, a customer posts a photo of a damaged wedding cake, and it spreads within hours. What does this show about online branding compared with traditional branding?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The brand matters less online, because customers mainly compare prices on the internet",
+    "correct": false,
+    "why": "The damage came from the brand's promise being broken in public."
+   },
+   {
+    "id": "b",
+    "text": "The company should ask websites to remove all photos that customers post",
+    "correct": false,
+    "why": "This is rarely possible, and it can make the story bigger."
+   },
+   {
+    "id": "c",
+    "text": "Traditional branding is no longer needed once a company has a website",
+    "correct": false,
+    "why": "Shops still shape the brand. The two should support each other."
+   },
+   {
+    "id": "d",
+    "text": "Customers help to shape the brand online, so a fast and genuine reply matters",
+    "correct": true,
+    "why": "The company no longer controls the message alone, and speed is far greater."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q128",
+  "card": "sbl-c32",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "E4b",
+   "E4e"
+  ],
+  "stem": "A restaurant group orders from 40 suppliers by phone. Orders are often misheard. Which e-business step would solve the problem and strengthen supplier relationships?",
+  "options": [
+   {
+    "id": "a",
+    "text": "An auction each morning in which the 40 suppliers must cut prices to win",
+    "correct": false,
+    "why": "It might lower prices, but it does not fix the errors and could harm relations."
+   },
+   {
+    "id": "b",
+    "text": "A shared ordering site where suppliers confirm orders and see planned demand",
+    "correct": true,
+    "why": "It removes the source of mistakes and gives suppliers something useful in return."
+   },
+   {
+    "id": "c",
+    "text": "A new website that shows the menus to customers",
+    "correct": false,
+    "why": "Useful for marketing, but it does not touch the ordering problem."
+   },
+   {
+    "id": "d",
+    "text": "An email to all suppliers, which asks them to listen more carefully when an order is given",
+    "correct": false,
+    "why": "It leaves the process unchanged and may offend them."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q129",
+  "card": "sbl-c33",
+  "type": "order",
+  "level": 2,
+  "codes": [
+   "E5b",
+   "E5c"
+  ],
+  "stem": "A shipping office discovers harmful software spreading between its computers. Put the response into the best order.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "Isolate the affected computers from the network",
+    "why": "Stopping the spread comes first."
+   },
+   {
+    "id": "s2",
+    "text": "Find out what has been affected and preserve evidence",
+    "why": "Decisions need facts, and evidence can be lost during repair."
+   },
+   {
+    "id": "s3",
+    "text": "Tell those who need to know, such as leaders, regulators and customers at risk",
+    "why": "Honest and timely messages protect people and trust."
+   },
+   {
+    "id": "s4",
+    "text": "Restore clean systems from tested backups",
+    "why": "Restoring too early could bring the software back."
+   },
+   {
+    "id": "s5",
+    "text": "Review the causes and improve the controls",
+    "why": "Lessons reduce the chance of it happening again."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q130",
+  "card": "sbl-c33",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "E5a",
+   "E5b"
+  ],
+  "stem": "A payroll system lets any manager change any employee's bank details. No record is kept of who made the change. Which control reduces the risk of theft most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Send a reminder that changing details without permission is misconduct",
+    "correct": false,
+    "why": "It may deter some, but it neither prevents nor detects."
+   },
+   {
+    "id": "b",
+    "text": "Restrict changes to two named staff, have each approved by a second person, and log them",
+    "correct": true,
+    "why": "It prevents most improper changes, and it detects the rest."
+   },
+   {
+    "id": "c",
+    "text": "Ask managers to choose passwords of at least twelve characters",
+    "correct": false,
+    "why": "The managers already have access. Stronger passwords do not limit what they may do."
+   },
+   {
+    "id": "d",
+    "text": "Back up the payroll file every night",
+    "correct": false,
+    "why": "Backups help after data is lost. They would copy the false details."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q131",
+  "card": "sbl-c33",
+  "type": "decode",
+  "level": 3,
+  "codes": [
+   "E5a",
+   "E5c",
+   "I2b"
+  ],
+  "skill": "commercial",
+  "stem": "A hotel group suffered a data theft. Requirement: \"Advise the board on the strategic response needed to rebuild guests' trust.\" Which content fits best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Password length, software update settings and the technical design of a new firewall",
+    "correct": false,
+    "why": "Operational detail. The board asked for a strategic response."
+   },
+   {
+    "id": "b",
+    "text": "A legal history of data protection in several countries",
+    "correct": false,
+    "why": "Background that does not advise the board on what to do."
+   },
+   {
+    "id": "c",
+    "text": "A calculation of the hotel group's profit for the last three years",
+    "correct": false,
+    "why": "It has no link to rebuilding trust."
+   },
+   {
+    "id": "d",
+    "text": "Honest messages to guests, support for those affected, and board ownership of data security",
+    "correct": true,
+    "why": "These address trust and direction, which is what the board must lead."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q132",
+  "card": "sbl-c33",
+  "type": "multi",
+  "level": 3,
+  "codes": [
+   "E5b",
+   "E5d"
+  ],
+  "stem": "An architects' firm keeps its only backup on a disk beside the main server. It has never tried to restore from it. Which TWO improvements matter most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Buy a faster disk so that the backup finishes earlier each night",
+    "correct": false,
+    "why": "Speed is not the weakness."
+   },
+   {
+    "id": "b",
+    "text": "Test at regular times that files can be restored",
+    "correct": true,
+    "why": "A backup has value only if it works when needed."
+   },
+   {
+    "id": "c",
+    "text": "Put a label on the disk that says \"Important\"",
+    "correct": false,
+    "why": "A label does not protect the data."
+   },
+   {
+    "id": "d",
+    "text": "Keep a separate copy away from the building and the network",
+    "correct": true,
+    "why": "Fire, theft or harmful software could destroy both copies today."
+   },
+   {
+    "id": "e",
+    "text": "Back up only the finished drawings",
+    "correct": false,
+    "why": "Work in progress would be lost, which increases the exposure."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q133",
+  "card": "sbl-c34",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "F1a"
+  ],
+  "stem": "A nursery-school group reviews its internal control. Match each finding to the part of internal control that it concerns most.",
+  "targets": [
+   "Control activities",
+   "Control environment",
+   "Information and communication",
+   "Monitoring",
+   "Risk assessment"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Directors ignore the rules on expenses that they set for others",
+    "answer": "Control environment",
+    "why": "Leaders' behaviour sets the foundation for everything else."
+   },
+   {
+    "id": "i2",
+    "text": "Nobody has considered what could go wrong with the new minibus service",
+    "answer": "Risk assessment",
+    "why": "New risks have not been identified or judged."
+   },
+   {
+    "id": "i3",
+    "text": "One person orders food, receives it and approves payment",
+    "answer": "Control activities",
+    "why": "Duties are not separated."
+   },
+   {
+    "id": "i4",
+    "text": "Heads learn of overspending ten weeks after it happens",
+    "answer": "Information and communication",
+    "why": "Managers need timely information in order to act."
+   },
+   {
+    "id": "i5",
+    "text": "Nobody checks if agreed improvements were made",
+    "answer": "Monitoring",
+    "why": "There is no check that controls are working over time."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q134",
+  "card": "sbl-c34",
+  "type": "upgrade",
+  "level": 2,
+  "codes": [
+   "F1c",
+   "F1e",
+   "I5c"
+  ],
+  "skill": "evaluation",
+  "stem": "Case: at a zoo, visitors can pay for animal feeding in cash to any keeper, who writes the amount in a notebook. Which answer is the most complete?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Cash could be kept without trace. Sell numbered tickets at the shop, and match them to feeding visits daily",
+    "correct": true,
+    "why": "It gives the implication and a specific control that can be checked."
+   },
+   {
+    "id": "b",
+    "text": "Keepers write amounts in a notebook, which is a weak control because notebooks are old-fashioned and could easily be replaced by something else",
+    "correct": false,
+    "why": "It names the wrong reason and offers no real control."
+   },
+   {
+    "id": "c",
+    "text": "Keepers are clearly dishonest and should be watched on camera all day",
+    "correct": false,
+    "why": "It blames staff without evidence and is excessive."
+   },
+   {
+    "id": "d",
+    "text": "The zoo needs better internal controls over cash",
+    "correct": false,
+    "why": "True, but too vague to act on."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q135",
+  "card": "sbl-c34",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "F1b"
+  ],
+  "stem": "The managing director of a parcel company receives a 70-page control report each quarter. She missed a warning on page 52 about unlicensed drivers. Which change helps most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A quarterly meeting at which all 70 pages are read aloud",
+    "correct": false,
+    "why": "It costs time and is still too late for urgent issues."
+   },
+   {
+    "id": "b",
+    "text": "No report, because managers should tell her if anything is wrong",
+    "correct": false,
+    "why": "It removes a safeguard and relies on people to report their own problems."
+   },
+   {
+    "id": "c",
+    "text": "A one-page monthly summary of breaches above agreed limits, with details available",
+    "correct": true,
+    "why": "It is timely, short and draws attention to what needs action."
+   },
+   {
+    "id": "d",
+    "text": "A longer report, so that each warning can be explained in depth",
+    "correct": false,
+    "why": "More pages made the problem in the first place."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q136",
+  "card": "sbl-c34",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "F1d",
+   "F1e"
+  ],
+  "stem": "A village museum takes $300 a week in its gift shop. A consultant suggests a $25,000 till system with cameras and daily outside audits. What is the best response?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Buy the system, because cash controls should be as strong as possible",
+    "correct": false,
+    "why": "$25,000 is far more than a year's takings of about $15,600. The cost is out of proportion."
+   },
+   {
+    "id": "b",
+    "text": "Close the shop to remove the risk",
+    "correct": false,
+    "why": "The museum would lose income and a service to visitors."
+   },
+   {
+    "id": "c",
+    "text": "Do nothing, because the amount is small and volunteers can be trusted",
+    "correct": false,
+    "why": "Even small sums need basic care, which also protects honest volunteers."
+   },
+   {
+    "id": "d",
+    "text": "Use a simple till, have two people count the cash, and check totals weekly",
+    "correct": true,
+    "why": "The controls fit the size of the risk and address the main weakness at low cost."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q137",
+  "card": "sbl-c35",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "F2a",
+   "F2b"
+  ],
+  "stem": "Match each statement to the type of audit it describes best.",
+  "targets": [
+   "External audit",
+   "Internal audit"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Its work plan is approved by the audit committee and covers risk, controls and efficiency",
+    "answer": "Internal audit",
+    "why": "It serves the organisation with a wide scope."
+   },
+   {
+    "id": "i2",
+    "text": "It gives shareholders an opinion on the financial statements",
+    "answer": "External audit",
+    "why": "This is its main purpose."
+   },
+   {
+    "id": "i3",
+    "text": "It is carried out by employees, or by a firm hired for the task, and tells managers how to improve",
+    "answer": "Internal audit",
+    "why": "Internal audit can be provided in-house or outsourced."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q138",
+  "card": "sbl-c35",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "F2b",
+   "F2c"
+  ],
+  "stem": "A head of internal audit reports to the operations director, who also sets her bonus. Last month her report on warehouse losses was toned down before the board saw it. Which change matters most?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The whole internal audit team should be replaced",
+    "correct": false,
+    "why": "Extreme. The structure is the problem, not proven failings of the team."
+   },
+   {
+    "id": "b",
+    "text": "She should report to the audit committee, which should also decide her pay",
+    "correct": true,
+    "why": "It removes the power of the person being audited over the auditor."
+   },
+   {
+    "id": "c",
+    "text": "The external auditor should check the warehouse instead",
+    "correct": false,
+    "why": "It has a different purpose, and the reporting line would stay wrong."
+   },
+   {
+    "id": "d",
+    "text": "She should write longer reports, so that nobody can shorten them without being noticed",
+    "correct": false,
+    "why": "Length does not solve the pressure on her."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q139",
+  "card": "sbl-c35",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "F2d"
+  ],
+  "stem": "Internal audit recommends a $90,000 alarm system for a store that holds $20,000 of spare parts. The store manager disagrees. What is the most appropriate response by management?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ask internal audit to choose, install and operate a new alarm",
+    "correct": false,
+    "why": "It would then have to audit its own work."
+   },
+   {
+    "id": "b",
+    "text": "Ignore the report and hope that the issue is forgotten",
+    "correct": false,
+    "why": "No reason is recorded, and nobody owns the risk."
+   },
+   {
+    "id": "c",
+    "text": "Decline, record the reason, and agree a cheaper way to reduce the risk",
+    "correct": true,
+    "why": "Managers may reject a recommendation if they give a sound reason and take ownership of the risk."
+   },
+   {
+    "id": "d",
+    "text": "Buy the alarm, because recommendations by internal audit must always be followed",
+    "correct": false,
+    "why": "They are advice. Management decides, and explains its decision."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q140",
+  "card": "sbl-c35",
+  "type": "decode",
+  "level": 3,
+  "codes": [
+   "F3a",
+   "F3b",
+   "F3c",
+   "I1b"
+  ],
+  "skill": "communication",
+  "stem": "Requirement: \"Explain to a sceptical finance director why the company should publish a report on its internal controls for shareholders.\" Which plan fits?",
+  "options": [
+   {
+    "id": "a",
+    "text": "What shareholders gain, how it supports reliable figures, and an answer to his concern about cost",
+    "correct": true,
+    "why": "It explains the reasons to this reader and deals with his likely objection."
+   },
+   {
+    "id": "b",
+    "text": "A draft of the internal control report, ready for the company to publish",
+    "correct": false,
+    "why": "The task was to explain why, not to write the report."
+   },
+   {
+    "id": "c",
+    "text": "An argument that the finance director should be more positive about good governance",
+    "correct": false,
+    "why": "Criticising the reader is unlikely to persuade him."
+   },
+   {
+    "id": "d",
+    "text": "A description of how to test each control in the purchasing system",
+    "correct": false,
+    "why": "This is an audit programme."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q141",
+  "card": "sbl-c36",
+  "type": "number",
+  "level": 1,
+  "codes": [
+   "G2f"
+  ],
+  "answer": 7.5,
+  "tolerance": 0.05,
+  "unit": "%",
+  "explanation": "$2.7m ÷ $36m = 7.5%. The figure means little by itself. Compare it with last year, the target and similar chains, then ask why it differs.",
+  "stem": "A bookshop chain's operating profit was $2.7m on revenue of $36m. What was its operating margin, in %?",
+  "commonErrors": [
+   {
+    "value": 13.3,
+    "why": "This divides revenue by profit. Turn it round."
+   },
+   {
+    "value": 0.075,
+    "why": "This is the decimal. The answer was asked for in %."
+   },
+   {
+    "value": 33.3,
+    "why": "This is revenue less profit in $m, which is cost, not margin."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q142",
+  "card": "sbl-c36",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "G2f"
+  ],
+  "answer": -8,
+  "tolerance": 0.05,
+  "unit": "%",
+  "explanation": "Before: $8.0m ÷ 40 = $200,000 a site. After: $9.2m ÷ 50 = $184,000. Change: −$16,000 ÷ $200,000 = −8%. Total revenue rose by 15%, but each site earns less on average. New sites may need time, or may be taking customers from old ones. Managers should compare old and new sites before opening more.",
+  "stem": "A chain of launderettes grew its revenue from $8.0m to $9.2m while opening new sites. The number of sites rose from 40 to 50. By what percentage did revenue per site change? Enter a fall as a negative number.",
+  "commonErrors": [
+   {
+    "value": 15,
+    "why": "This is the change in total revenue."
+   },
+   {
+    "value": 8,
+    "why": "The size is right, but revenue per site fell, so the sign should be negative."
+   },
+   {
+    "value": -16,
+    "why": "This is the change in $000 for each site, not a percentage."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q143",
+  "card": "sbl-c36",
+  "type": "upgrade",
+  "level": 3,
+  "codes": [
+   "G2f",
+   "I3c"
+  ],
+  "skill": "analysis",
+  "stem": "Case: a hotel's target is to raise the share of guests who return. Occupancy rose from 70% to 82% after heavy discounts, but returning guests fell from 35% to 28%. Which comment is the best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Occupancy increased by 12 percentage points from 70% to 82%, while returning guests decreased by 7 percentage points from 35% to 28%",
+    "correct": false,
+    "why": "Correct arithmetic with no reason and no implication."
+   },
+   {
+    "id": "b",
+    "text": "Occupancy of 82% is excellent, so the discounts have been a success",
+    "correct": false,
+    "why": "It ignores the target and the fall in returning guests."
+   },
+   {
+    "id": "c",
+    "text": "The hotel needs to work harder on guest loyalty",
+    "correct": false,
+    "why": "No evidence, no reason and no specific action."
+   },
+   {
+    "id": "d",
+    "text": "Discounts filled rooms with one-off guests, so occupancy may drop when they end and the loyalty target is slipping",
+    "correct": true,
+    "why": "It links two measures, gives a likely reason and explains the effect on the objective."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q144",
+  "card": "sbl-c36",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "H4b",
+   "G2f"
+  ],
+  "stem": "A train company's critical success factor is \"passengers trust that they will arrive on time\". Match each measure to the best judgement on it.",
+  "targets": [
+   "Good measure of the factor",
+   "Not linked to the factor",
+   "Partial measure"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Percentage of passengers arriving within five minutes of the timetable",
+    "answer": "Good measure of the factor",
+    "why": "It measures the outcome from the passenger's point of view."
+   },
+   {
+    "id": "i2",
+    "text": "Number of trains owned",
+    "answer": "Not linked to the factor",
+    "why": "It counts resources and says nothing about punctuality."
+   },
+   {
+    "id": "i3",
+    "text": "Percentage of trains leaving the first station on time",
+    "answer": "Partial measure",
+    "why": "It is related, but a train can leave on time and arrive late."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q145",
+  "card": "sbl-c37",
+  "type": "number",
+  "level": 1,
+  "codes": [
+   "G2b"
+  ],
+  "answer": 37.5,
+  "tolerance": 0.05,
+  "unit": "%",
+  "explanation": "$45m ÷ ($45m + $75m) = 37.5%. Whether this is high depends on the industry, how steady the cash flows are and any limit agreed with lenders.",
+  "stem": "A company has debt of $45m and equity of $75m. What is its gearing, measured as debt ÷ (debt + equity), in %?",
+  "commonErrors": [
+   {
+    "value": 60,
+    "why": "This is debt ÷ equity, which is another version of gearing. Use the definition in the question."
+   },
+   {
+    "value": 62.5,
+    "why": "This is equity's share of total finance."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q146",
+  "card": "sbl-c37",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "G2b"
+  ],
+  "answer": 30,
+  "tolerance": 0.05,
+  "unit": "%",
+  "explanation": "Equity becomes $105m. $45m ÷ ($45m + $105m) = 30%. A rights issue reduces gearing from 37.5%, which leaves more room to borrow later. But shareholders must be willing to invest, so the company needs a convincing reason.",
+  "stem": "The same company (debt $45m, equity $75m) raises $30m through a rights issue. Ignoring issue costs, what is its new gearing, measured as debt ÷ (debt + equity), in %?",
+  "commonErrors": [
+   {
+    "value": 37.5,
+    "why": "A rights issue does not leave gearing unchanged. It adds to equity."
+   },
+   {
+    "value": 50,
+    "why": "This treats the $30m as new debt: 75 ÷ 150."
+   },
+   {
+    "value": 42.9,
+    "why": "This is debt ÷ equity after the issue: 45 ÷ 105."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q147",
+  "card": "sbl-c37",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "G2b",
+   "G2e"
+  ],
+  "stem": "A theatre owner sells its building for $12m and rents it back for 20 years. Its aim is to repair other sites. Which is the most important long-term drawback?",
+  "options": [
+   {
+    "id": "a",
+    "text": "It will receive no cash until the lease comes to an end",
+    "correct": false,
+    "why": "The cash is received at the time of sale."
+   },
+   {
+    "id": "b",
+    "text": "Its shareholders will have to put more money into the company",
+    "correct": false,
+    "why": "That describes a rights issue."
+   },
+   {
+    "id": "c",
+    "text": "It must pay rent and will not gain if the building rises in value",
+    "correct": true,
+    "why": "Cash now is exchanged for a long commitment and loss of ownership."
+   },
+   {
+    "id": "d",
+    "text": "It will have to stop using the building as a theatre on the day that the sale is completed",
+    "correct": false,
+    "why": "Leaseback allows it to keep using the building."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q148",
+  "card": "sbl-c37",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "G2c",
+   "G2d",
+   "I4c"
+  ],
+  "skill": "scepticism",
+  "stem": "A project sponsor writes: \"The net present value is $1.1m, so approval should be a formality.\" The model assumes that a new theme café will be full every day from its first week. Which reply is best?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"A positive figure is encouraging. Could we see the result if it takes a year to reach full capacity?\"",
+    "correct": true,
+    "why": "It accepts what is positive and tests the assumption that drives the result."
+   },
+   {
+    "id": "b",
+    "text": "\"Models are only guesses, so we should decide by instinct instead.\"",
+    "correct": false,
+    "why": "Instinct has weaker support than a tested model."
+   },
+   {
+    "id": "c",
+    "text": "\"Your model is unrealistic, and I am surprised that you sent it to the board.\"",
+    "correct": false,
+    "why": "The doubt may be right, but the tone is rude and nothing useful is requested."
+   },
+   {
+    "id": "d",
+    "text": "\"A net present value of $1.1m is positive, so I am happy to approve it today.\"",
+    "correct": false,
+    "why": "It accepts the output without testing the inputs."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q149",
+  "card": "sbl-c38",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "G3b"
+  ],
+  "answer": -50,
+  "tolerance": 0.5,
+  "unit": "$",
+  "explanation": "Budget: 10,000 × 0.5 × $0.80 = $4,000. Actual: $4,050, so $50 adverse. The small total hides two larger movements. Price was $0.75 a kg, saving 5,400 × $0.05 = $270. But 400 kg extra was used, costing 400 × $0.80 = $320. Cheaper flour may have caused more waste, so the buyer and the baker should look at it together.",
+  "stem": "A bakery planned to make 10,000 loaves using 0.5 kg of flour each at $0.80 a kg. It made 10,000 loaves and used 5,400 kg, which cost $4,050. By how much was the flour cost over budget (adverse) or under budget (favourable) in total? Enter $, with adverse as a negative number.",
+  "commonErrors": [
+   {
+    "value": 270,
+    "why": "This is the price variance alone (favourable)."
+   },
+   {
+    "value": -320,
+    "why": "This is the usage variance alone (adverse)."
+   },
+   {
+    "value": 50,
+    "why": "The size is right, but the cost was over budget, so enter it as negative."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q150",
+  "card": "sbl-c38",
+  "type": "number",
+  "level": 1,
+  "codes": [
+   "G3b"
+  ],
+  "answer": 18000,
+  "tolerance": 0,
+  "unit": "$",
+  "explanation": "Adjusted budget: $600,000 × 1.10 = $660,000. Actual: $642,000, so spending was $18,000 lower. Against the original budget it looked $42,000 over. A fair comparison allows for activity, so the manager deserves credit, not criticism, provided that service quality held up.",
+  "stem": "A call centre budgeted $600,000 for wages and spent $642,000. Calls were 10% higher than planned, and wages vary directly with calls. By how much was spending below a budget adjusted for the actual number of calls, in $?",
+  "commonErrors": [
+   {
+    "value": 42000,
+    "why": "This compares with the original budget and ignores the extra calls."
+   },
+   {
+    "value": 60000,
+    "why": "This is the adjustment for extra calls alone."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q151",
+  "card": "sbl-c38",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "G1a",
+   "G1b"
+  ],
+  "stem": "A furniture group's finance team spends 80% of its time entering invoices. Software can now read and match invoices. The operations director wants help with pricing. What is the best plan?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Keep entering invoices by hand, because it protects jobs",
+    "correct": false,
+    "why": "It leaves the need unmet and the cost high."
+   },
+   {
+    "id": "b",
+    "text": "Automate the matching, then train some of the team to work as partners to operations",
+    "correct": true,
+    "why": "It moves people from routine work to advice that the business needs, and it develops their skills."
+   },
+   {
+    "id": "c",
+    "text": "Buy the software, and leave the roles as they are",
+    "correct": false,
+    "why": "Time would be freed with no plan for how to use it."
+   },
+   {
+    "id": "d",
+    "text": "Dismiss the whole finance team, because software can now do everything that they did before",
+    "correct": false,
+    "why": "Judgement, control and advice are still needed."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q152",
+  "card": "sbl-c38",
+  "type": "sceptic",
+  "level": 3,
+  "codes": [
+   "G3a",
+   "G3b",
+   "I3b"
+  ],
+  "skill": "analysis",
+  "stem": "A factory manager says: \"Our materials price variance is $30,000 favourable, so my new supplier is a success.\" You also learn that customer returns have doubled since the change. What is the best next step?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Compare the cause and cost of the returns with the $30,000 saving",
+    "correct": true,
+    "why": "It uses separate evidence to test the claim and looks at the whole effect."
+   },
+   {
+    "id": "b",
+    "text": "Congratulate the manager and ask other factories to use the same supplier",
+    "correct": false,
+    "why": "The rise in returns needs to be explained first."
+   },
+   {
+    "id": "c",
+    "text": "Remove the materials variance from the report, because it is misleading",
+    "correct": false,
+    "why": "It is still useful, provided that it is read with other information."
+   },
+   {
+    "id": "d",
+    "text": "Tell the manager that the new supplier is certainly to blame for the returns",
+    "correct": false,
+    "why": "The timing is suggestive, but it is not proof."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q153",
+  "card": "sbl-c39",
+  "type": "match",
+  "level": 2,
+  "codes": [
+   "H5c"
+  ],
+  "stem": "A hospital reviews four processes by strategic importance and by complexity. Match each to the most sensible first approach.",
+  "targets": [
+   "Automate",
+   "Do it at the lowest cost, or stop",
+   "Improve with its own skilled people",
+   "Use an outside expert"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Heart surgery: vital to its purpose, and highly complex",
+    "answer": "Improve with its own skilled people",
+    "why": "This is core work which depends on scarce expertise."
+   },
+   {
+    "id": "i2",
+    "text": "Sending appointment reminders: important for attendance, but simple",
+    "answer": "Automate",
+    "why": "High value and low complexity suit automation."
+   },
+   {
+    "id": "i3",
+    "text": "Specialist tax advice: rarely needed and not core, but complex",
+    "answer": "Use an outside expert",
+    "why": "It is costly to keep the skill in-house for little strategic value."
+   },
+   {
+    "id": "i4",
+    "text": "Watering office plants: simple and not important",
+    "answer": "Do it at the lowest cost, or stop",
+    "why": "It deserves almost no management time."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q154",
+  "card": "sbl-c39",
+  "type": "decode",
+  "level": 3,
+  "codes": [
+   "H5b",
+   "H5g",
+   "I5a"
+  ],
+  "skill": "evaluation",
+  "stem": "A city merges two bus companies. Requirement: \"Assess the contextual features that will affect how the merger should be managed.\" Which content answers it?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A list of steps for the first 100 days",
+    "correct": false,
+    "why": "This is a plan. The task asks for the features that should shape a plan."
+   },
+   {
+    "id": "b",
+    "text": "Better routes, cheaper fuel and one brand, which are the reasons for merging",
+    "correct": false,
+    "why": "These are benefits of the change, not its context."
+   },
+   {
+    "id": "c",
+    "text": "Time before the deadline, drivers' readiness, local practices to keep, and who holds power",
+    "correct": true,
+    "why": "These describe the setting for the change, and each affects how to manage it."
+   },
+   {
+    "id": "d",
+    "text": "The history of the two companies since they were founded",
+    "correct": false,
+    "why": "Background. Only features that affect the change matter."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q155",
+  "card": "sbl-c39",
+  "type": "order",
+  "level": 2,
+  "codes": [
+   "H5f",
+   "H3a"
+  ],
+  "stem": "A paper company moves to shared teams with flexible roles. Put the leader's actions into an order that follows unfreezing, changing and refreezing.",
+  "steps": [
+   {
+    "id": "s1",
+    "text": "Share evidence that the old roles are causing late orders",
+    "why": "It creates a reason to leave the present way of working."
+   },
+   {
+    "id": "s2",
+    "text": "Listen to concerns and involve respected staff",
+    "why": "It reduces resistance before the change starts."
+   },
+   {
+    "id": "s3",
+    "text": "Train teams, and begin new roles in one section",
+    "why": "The change is made with support, on a limited scale."
+   },
+   {
+    "id": "s4",
+    "text": "Extend the roles to all sections, using lessons from the first",
+    "why": "The change is widened."
+   },
+   {
+    "id": "s5",
+    "text": "Update job descriptions, appraisals and bonuses to match",
+    "why": "It fixes the new way in place, so old habits do not return."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q156",
+  "card": "sbl-c39",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "H1a",
+   "H3b",
+   "H4a"
+  ],
+  "stem": "An insurance company buys new claims software. Staff still print every claim, teams do not share work, and nobody was trained. The software is blamed. What would a wider review most likely show?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Staff are lazy and should be told to use the software properly",
+    "correct": false,
+    "why": "It blames people and ignores the missing training and the old process."
+   },
+   {
+    "id": "b",
+    "text": "People, organisation and processes were not changed along with the technology",
+    "correct": true,
+    "why": "Results depend on all four working together. Changing only one leads to disappointment."
+   },
+   {
+    "id": "c",
+    "text": "The company should have bought the most expensive software",
+    "correct": false,
+    "why": "Nothing suggests that the software itself is at fault."
+   },
+   {
+    "id": "d",
+    "text": "Technology never improves insurance companies",
+    "correct": false,
+    "why": "One poor project does not support this claim."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q157",
+  "card": "sbl-c40",
+  "type": "single",
+  "level": 2,
+  "codes": [
+   "H6b",
+   "H6g"
+  ],
+  "stem": "A bridge repair must finish before a festival. The council adds a cycle lane to the plans but refuses more money. What should the project manager explain?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The cycle lane must be refused, because a project's scope can never change",
+    "correct": false,
+    "why": "Scope can change through an agreed process."
+   },
+   {
+    "id": "b",
+    "text": "The festival must be moved to suit the project",
+    "correct": false,
+    "why": "That is not the project manager's decision, and it does not address the choice."
+   },
+   {
+    "id": "c",
+    "text": "The team will work harder, and all the targets can still be met as they were first agreed",
+    "correct": false,
+    "why": "It hides a real conflict and stores up a failure."
+   },
+   {
+    "id": "d",
+    "text": "Extra scope needs more time or money, or something else must be left out",
+    "correct": true,
+    "why": "Scope, time and cost are linked. The council should make the choice knowingly."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q158",
+  "card": "sbl-c40",
+  "type": "match",
+  "level": 1,
+  "codes": [
+   "H6e",
+   "H6c"
+  ],
+  "stem": "Match each responsibility to the person who should normally hold it.",
+  "targets": [
+   "Project manager",
+   "Project sponsor"
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "text": "Champion the project to the board and secure its funding",
+    "answer": "Project sponsor",
+    "why": "The sponsor is the senior supporter."
+   },
+   {
+    "id": "i2",
+    "text": "Plan the work and keep the risk log up to date from day to day",
+    "answer": "Project manager",
+    "why": "Running the project includes managing its risks."
+   },
+   {
+    "id": "i3",
+    "text": "Decide on a change that needs money above the project manager's limit",
+    "answer": "Project sponsor",
+    "why": "Larger decisions go to the sponsor, within the limit that the board has given."
+   },
+   {
+    "id": "i4",
+    "text": "Allocate tasks to team members and track progress each week",
+    "answer": "Project manager",
+    "why": "This is daily control of the project."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q159",
+  "card": "sbl-c40",
+  "type": "number",
+  "level": 2,
+  "codes": [
+   "H6d",
+   "H6c"
+  ],
+  "answer": 3.6,
+  "tolerance": 0.05,
+  "unit": "years",
+  "explanation": "Net saving: $35,000 − $10,000 = $25,000 a year. $90,000 ÷ $25,000 = 3.6 years. Happier visitors are a real benefit, but the $5,000 is hard to support, so it should be described rather than added in as if it were cash. The $35,000 is realised only if staff hours really fall or are used elsewhere.",
+  "stem": "A library's new booking system costs $90,000 to set up and $10,000 a year to run. It should save $35,000 a year in staff time. The project team also counts $5,000 a year for \"happier visitors\". Using only the savings in staff time, how many years will it take to recover the set-up cost?",
+  "commonErrors": [
+   {
+    "value": 3,
+    "why": "This includes the $5,000 for happier visitors."
+   },
+   {
+    "value": 2.6,
+    "why": "This ignores the yearly running cost: 90 ÷ 35."
+   },
+   {
+    "value": 9,
+    "why": "This divides the set-up cost by the running cost."
+   }
+  ]
+ },
+ {
+  "id": "sbl-q160",
+  "card": "sbl-c40",
+  "type": "single",
+  "level": 3,
+  "codes": [
+   "H6f",
+   "H6h",
+   "I5b"
+  ],
+  "skill": "evaluation",
+  "stem": "A new hospital ward opened on time. Eight months later, managers ask if patients' waiting times have really fallen as promised, and how they may change next winter. Which activity provides the best basis for this?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A review of benefits, comparing waiting times with the business case and allowing for seasonal demand",
+    "correct": true,
+    "why": "It tests if the promised benefits have arrived and gives a reasoned basis for the forecast."
+   },
+   {
+    "id": "b",
+    "text": "A review of how well the project team kept to its timetable, meetings and reports",
+    "correct": false,
+    "why": "It helps to run future projects, but does not show whether patients benefit."
+   },
+   {
+    "id": "c",
+    "text": "A party to thank the builders",
+    "correct": false,
+    "why": "Good for morale, but it provides no evidence."
+   },
+   {
+    "id": "d",
+    "text": "A new project plan for building another ward",
+    "correct": false,
+    "why": "It assumes the answer before the evidence has been examined."
+   }
+  ]
+ }
+]

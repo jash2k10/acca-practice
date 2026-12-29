@@ -1,0 +1,103 @@
+#!/usr/bin/env node
+/* Checks every exam in content/. Exit code 1 if anything is wrong. */
+const fs = require('fs'), path = require('path');
+const root = path.join(__dirname, '..', 'content');
+let errors = 0;
+const words = s => s.replace(/[|*#-]/g, ' ').split(/\s+/).filter(Boolean).length;
+const TYPES = ['single', 'multi', 'match', 'order', 'number', 'flaw', 'decode', 'upgrade', 'exhibit', 'sceptic'];
+const PICK = ['single', 'decode', 'upgrade', 'exhibit', 'sceptic', 'flaw'];
+
+for (const exam of fs.readdirSync(root).filter(d => fs.existsSync(path.join(root, d, 'meta.json')))) {
+  const load = f => JSON.parse(fs.readFileSync(path.join(root, exam, f + '.json'), 'utf8'));
+  const meta = load('meta'), cards = load('cards'), questions = load('questions'), cases = load('cases'), tasks = load('tasks'), mocks = load('mocks'), guide = load('guide');
+  const err = (id, m) => { errors++; console.error(`  ERROR ${id}: ${m}`); };
+  const str = (id, o, ks) => ks.forEach(k => { if (typeof o[k] !== 'string' || !o[k].trim()) err(id, `missing ${k}`); });
+  const all = new Set(Object.values(meta.outcomes).flat()), E = meta.expected;
+  const codesOk = (id, cs) => { if (!Array.isArray(cs) || !cs.length) return err(id, 'no codes'); cs.forEach(c => { if (!all.has(c)) err(id, 'unknown code ' + c); }); };
+  console.log(`\n${meta.code}: ${meta.name}`);
+
+  // ids: unique everywhere and well formed
+  const ids = new Set(); const id = (x, re) => { if (ids.has(x)) err(x, 'duplicate id'); ids.add(x); if (!re.test(x)) err(x, 'badly formed id'); };
+  const R = s => new RegExp(`^${exam}-${s}$`);
+  cards.forEach(c => id(c.id, R('c\\d\\d'))); questions.forEach(q => id(q.id, R('q\\d{3}')));
+  cases.forEach(c => id(c.id, R('case-[a-z]+'))); tasks.forEach(t => id(t.id, R('t\\d\\d')));
+  mocks.forEach(m => { id(m.id, R('m\\d')); m.parts.forEach(p => id(p.id, R('m\\d-\\d[a-z]'))); });
+
+  // counts
+  [['cards', cards], ['questions', questions], ['tasks', tasks], ['cases', cases], ['mocks', mocks]].forEach(([k, a]) => { if (a.length !== E[k]) err(k, `expected ${E[k]}, found ${a.length}`); });
+  cards.forEach(c => {
+    str(c.id, c, ['title', 'idea', 'why', 'example', 'trap']); codesOk(c.id, c.codes);
+    if (!meta.areas.some(a => a.id === c.area)) err(c.id, 'bad area');
+    if (!meta.labels[c.label]) err(c.id, 'bad label'); if (!['high', 'medium', 'low'].includes(c.priority)) err(c.id, 'bad priority');
+    const w = words([c.idea, c.why, c.example, c.trap].join(' ')); if (w < E.cardWords[0] || w > E.cardWords[1]) err(c.id, `card has ${w} words`);
+    const n = questions.filter(q => q.card === c.id).length; if (n !== E.questionsPerCard) err(c.id, `has ${n} questions`);
+  });
+
+  // questions
+  const pos = {}, rank = {}, types = {}, levels = {}; let longest = 0, picks = 0;
+  questions.forEach(q => {
+    const e = m => err(q.id, m);
+    if (!cards.some(c => c.id === q.card)) e('unknown card'); if (!TYPES.includes(q.type)) e('bad type');
+    if (![1, 2, 3].includes(q.level)) e('bad level'); str(q.id, q, ['stem']); codesOk(q.id, q.codes);
+    if (q.skill && !meta.skills[q.skill]) e('unknown skill');
+    types[q.type] = (types[q.type] || 0) + 1; levels[q.level] = (levels[q.level] || 0) + 1;
+    const uniq = (a, w) => { if (new Set(a).size !== a.length) e('repeated ' + w); };
+    if (q.type === 'number') {
+      if (!Number.isFinite(q.answer) || !(q.tolerance >= 0)) e('bad answer'); str(q.id, q, ['explanation', 'unit']);
+      (q.commonErrors || []).forEach(x => { if (!x.why) e('error not explained'); if (Math.abs(x.value - q.answer) <= q.tolerance) e('common error equals the answer'); });
+      if (!(q.commonErrors || []).length) e('no common errors');
+    } else if (q.type === 'match') {
+      if (!q.items || q.items.length < 3) e('too few items'); uniq(q.items.map(i => i.text), 'item');
+      q.items.forEach(i => { str(q.id, i, ['id', 'text', 'answer', 'why']); if (!q.targets.includes(i.answer)) e('answer not in targets'); });
+      if (q.targets.length < 2) e('too few targets');
+    } else if (q.type === 'order') { if (!q.steps || q.steps.length < 4) e('too few steps'); q.steps.forEach(s => str(q.id, s, ['id', 'text', 'why'])); }
+    else {
+      const o = q.options || []; if (o.length < 3) e('too few options'); uniq(o.map(x => x.text), 'option');
+      o.forEach(x => { str(q.id, x, ['id', 'text', 'why']); if (typeof x.correct !== 'boolean') e('correct missing'); if (/\b(option|answer) [A-F]\b/.test(x.why)) e('explanation refers to a letter'); });
+      const right = o.filter(x => x.correct);
+      if (q.type === 'multi') { if (right.length < 2 || right.length === o.length) e('multi needs 2+ right and 1+ wrong'); if (!/\bTWO\b/.test(q.stem) || right.length !== 2) e('stem must say how many'); }
+      else if (right.length !== 1) e(`needs exactly one right option, has ${right.length}`);
+      if (PICK.includes(q.type)) {
+        const i = o.findIndex(x => x.correct); (pos[o.length] = pos[o.length] || Array(o.length).fill(0))[i]++;
+        if (q.type !== 'flaw') { picks++; const r = 1 + o.filter(x => x.text.length > o[i].text.length).length; rank[r] = (rank[r] || 0) + 1; if (r === 1) longest++; }
+      }
+    }
+  });
+  if (types.number + 1 < E.numericRange[0] || types.number > E.numericRange[1]) err('questions', `numeric count ${types.number}`);
+  TYPES.forEach(t => { if (!types[t]) err('questions', 'no question of type ' + t); });
+  Object.entries(pos).forEach(([n, a]) => { const tot = a.reduce((x, y) => x + y, 0); if (tot > 20) a.forEach((v, i) => { const s = v / tot; if (s < 0.6 / n || s > 1.5 / n) err('position', `right answer in place ${i + 1} of ${n}: ${v} of ${tot}`); }); });
+  if (longest / picks > 0.35) err('length', `the right option is the longest in ${longest} of ${picks}`);
+
+  // written tasks
+  const written = (t, exhibitsNeeded) => {
+    str(t.id, t, ['role', 'recipient', 'format', 'requirement', 'skillSentence', 'model']); codesOk(t.id, t.codes);
+    if (t.exhibits.length < exhibitsNeeded) err(t.id, 'too few exhibits'); t.exhibits.forEach(x => str(x.id, x, ['title', 'source', 'body']));
+    const sum = t.checklist.reduce((a, k) => a + k.marks, 0); if (sum !== t.marks) err(t.id, `checklist adds to ${sum}, task has ${t.marks}`);
+    t.checklist.forEach(k => { str(k.id, k, ['text', 'accept']); if (![1, 2].includes(k.marks)) err(k.id, 'odd marks'); });
+    if (!t.hints || t.hints.length < 2) err(t.id, 'needs hints');
+    t.skills.forEach(s => { if (!meta.skills[s.skill]) err(t.id, 'unknown skill'); if (!(s.marks > 0)) err(t.id, 'skill marks missing'); });
+  };
+  cases.forEach(c => str(c.id, c, ['name', 'summary', 'preseen']));
+  tasks.forEach(t => { written(t, 2); str(t.id, t, ['title']); if (!cases.some(c => c.id === t.case)) err(t.id, 'unknown case'); });
+  mocks.forEach(m => {
+    m.parts.forEach(p => { written(p, 0); if (!p.exhibits.length && !p.uses) err(p.id, 'no exhibits'); (p.uses || []).forEach(u => { if (!m.parts.some(x => x.id === u)) err(p.id, 'uses unknown part'); }); });
+    const tech = m.parts.reduce((a, p) => a + p.marks, 0), sk = {}; m.parts.forEach(p => p.skills.forEach(s => sk[s.skill] = (sk[s.skill] || 0) + s.marks));
+    const st = Object.values(sk).reduce((a, b) => a + b, 0);
+    if (tech !== meta.technicalMarks) err(m.id, `technical marks ${tech}`); if (st !== meta.skillsMarks) err(m.id, `skills marks ${st}`);
+    Object.keys(meta.skills).forEach(s => { if (sk[s] !== E.skillMarksEach) err(m.id, `${s} has ${sk[s]} marks`); });
+    if (new Set(m.parts.map(p => p.taskNo)).size !== 3) err(m.id, 'needs three tasks'); if (m.minutes !== meta.minutesTotal) err(m.id, 'minutes');
+    console.log(`  mock: ${tech} technical + ${st} skills, ${m.parts.length} parts, pre-seen ${words(m.preseen)} words`);
+  });
+
+  // syllabus coverage
+  const onCards = new Set([...cards.flatMap(c => c.codes), ...guide.skills.flatMap(s => s.codes), ...guide.digital.codes]);
+  const onWork = new Set([...questions, ...tasks, ...mocks.flatMap(m => m.parts)].flatMap(x => x.codes));
+  const noCard = [...all].filter(c => !onCards.has(c)), noWork = [...all].filter(c => !onWork.has(c));
+  if (noCard.length) err('coverage', 'not taught: ' + noCard); if (noWork.length) err('coverage', 'not practised: ' + noWork);
+
+  console.log(`  ${cards.length} cards, ${questions.length} questions, ${cases.length} cases, ${tasks.length} written tasks, ${mocks.length} mock`);
+  console.log('  types:', JSON.stringify(types)); console.log('  levels:', JSON.stringify(levels));
+  console.log('  right-answer position:', JSON.stringify(pos)); console.log(`  right option is the longest: ${longest} of ${picks} (${Math.round(100 * longest / picks)}%); length rank:`, JSON.stringify(rank));
+  console.log(`  syllabus outcomes: ${all.size}, taught ${all.size - noCard.length}, practised ${all.size - noWork.length}`);
+}
+console.log(errors ? `\nFAILED with ${errors} error(s)` : '\nPASSED'); process.exit(errors ? 1 : 0);

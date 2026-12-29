@@ -1,0 +1,1156 @@
+[
+ {
+  "id": "sbl-t01",
+  "case": "sbl-case-ferry",
+  "title": "Two routes, two stories",
+  "role": "You are a senior business analyst at Skarnholm Ferries.",
+  "recipient": "The board",
+  "format": "Report",
+  "codes": [
+   "B6d",
+   "G2f",
+   "H4b",
+   "J1",
+   "J2"
+  ],
+  "marks": 16,
+  "skills": [
+   {
+    "skill": "analysis",
+    "marks": 4
+   }
+  ],
+  "area": "G",
+  "exhibits": [
+   {
+    "id": "sbl-t01-e1",
+    "title": "Route performance table",
+    "source": "Finance team, January 20X7",
+    "body": "| | Harvik 20X5 | Harvik 20X6 | Selness 20X5 | Selness 20X6 |\n|---|---|---|---|---|\n| Fares, $m | 14.0 | 14.7 | 6.0 | 5.4 |\n| Subsidy, $m | 2.0 | 2.0 | 5.0 | 5.0 |\n| Direct costs, $m | 13.6 | 15.2 | 10.2 | 10.6 |\n| Route contribution, $m | 2.4 | 1.5 | 0.8 | (0.2) |\n| Passengers, 000 | 560 | 588 | 150 | 126 |\n| Sailings | 2,800 | 2,800 | 1,500 | 1,500 |\n| Sailings on time | 93% | 85% | 95% | 96% |\n| Residents satisfied | 78% | 69% | 84% | 86% |\n| Passengers who are residents | 35% | 35% | 80% | 90% |\n\nThe company's target for sailings on time is 95% on every route. Route contribution is stated before shared costs such as head office and vessel finance."
+   },
+   {
+    "id": "sbl-t01-e2",
+    "title": "Notes from the two route managers",
+    "source": "Emails to finance, January 20X7",
+    "body": "**Harvik manager.** \"A record year for passengers. The summer was hectic. We kept the same number of sailings, so boarding took longer and boats left late. I had to pay a lot of overtime, and *Skua* broke down twice in August. We hired a replacement boat each time. Several residents wrote to the council after missing hospital appointments. Visitors do not seem to mind a short delay. I have asked for two more boarding staff, but head office wants to see lower costs first.\"\n\n**Selness manager.** \"The crew are proud of our timekeeping. Passenger numbers fell after the fish-processing plant closed in March 20X6, because its workers used to cross daily. We also raised fares by about 7% in January 20X6. I expected the higher fares to make up the difference. They did not. Those who still travel have few alternatives: there is no bridge, and the nearest clinic is on the mainland. The subsidy pays for exactly 1,500 sailings a year, so I cannot cut the timetable even when a boat is nearly empty.\""
+   }
+  ],
+  "requirement": "Prepare a report for the board which **analyses the performance of the Harvik and Selness routes in 20X6**, explaining the likely reasons for the main changes and what they mean for Skarnholm's objectives.\n\nDo not recommend whether either route should close.",
+  "skillSentence": "Professional skills marks are available for demonstrating **analysis skills** in investigating the route data and showing what lies behind it.",
+  "hints": [
+   "Read the requirement again. It asks for reasons and implications, on two routes, in one year. It rules out closure.",
+   "Look for measures that seem to disagree. Harvik has more passengers but less contribution. Selness is punctual but losing money.",
+   "Work out one or two simple ratios, such as contribution as a percentage of the route's income, or passengers for each sailing.",
+   "Structure: Harvik (money, then service), Selness (money, then service), then what both mean for the three objectives. Aim for eight developed points."
+  ],
+  "model": "**Report to the board: Harvik and Selness route performance, 20X6**\n\n**1. Harvik: busier, but less rewarding**\n\nPassengers rose 5% to 588,000 and fares rose 5% to $14.7m, so growth came from volume rather than price. However, direct costs rose by 11.8%, from $13.6m to $15.2m. Contribution therefore fell from $2.4m to $1.5m, and from 15.0% to 9.0% of the route's income. Harvik is the larger source of contribution, so this directly weakens our ability to fund new vessels.\n\nThe cause appears to be capacity. The number of sailings did not change, so each carried 210 passengers on average instead of 200. The averages hide a sharper summer peak. Slow boarding led to overtime, and *Skua's* two breakdowns meant hiring replacement boats. These are costs of coping, not of growing, and they may return each summer.\n\nService suffered too. Punctuality fell from 93% to 85%, well below the 95% target, and residents' satisfaction dropped by nine points to 69%. Residents are only 35% of passengers, but they include people with hospital appointments, and they have complained to the council. The council decides on the subsidy, so a service problem could become a funding problem.\n\n**2. Selness: reliable, but financially fragile**\n\nFares fell 10% to $5.4m, although prices rose by about 7%, because passengers fell 16% to 126,000. The closure of the fish plant removed daily travellers. The fare rise may have discouraged others, although we cannot separate the two effects without further data.\n\nCosts barely move with passenger numbers, because the subsidy agreement fixes 1,500 sailings. Average passengers for each sailing fell from 100 to 84. As a result, a contribution of $0.8m became a loss of $0.2m. The plant's closure looks permanent, so this is unlikely to correct itself.\n\nService was strong: 96% of sailings were on time and 86% of residents were satisfied. This matters because residents are now 90% of passengers and have few alternatives. Yet subsidy for each passenger has risen from about $33 to $40. The council may ask if this is good value before the agreement ends in December 20X7.\n\n**3. What this means for our objectives**\n\n- **Connection:** met on both routes, but Harvik's delays weaken the promise of a *dependable* crossing.\n- **5% margin:** together the routes contributed $1.3m, down from $3.2m. That fall of $1.9m is larger than the $1.24m fall in company operating profit, so these two routes are central to our margin problem.\n- **Carbon:** we have no emissions data by route. Emptier Selness boats and an ageing *Skua* suggest that progress is at risk, and we should measure this.\n\n**Conclusion.** Harvik has a problem of peak capacity, and Selness has a problem of lost demand. They need different responses, and an average for the company would hide both.",
+  "checklist": [
+   {
+    "id": "sbl-t01-k1",
+    "marks": 2,
+    "text": "Harvik: contribution fell although passengers and fares rose, because costs grew faster (about 12% against 5%); this weakens funding for vessels",
+    "accept": "Any correct cost or margin comparison"
+   },
+   {
+    "id": "sbl-t01-k2",
+    "marks": 2,
+    "text": "Harvik: reason for higher costs is peak crowding on an unchanged timetable (overtime, slow boarding, hired boats), and it may recur",
+    "accept": "Breakdown of Skua treated as a separate cause"
+   },
+   {
+    "id": "sbl-t01-k3",
+    "marks": 2,
+    "text": "Harvik: punctuality is 85% against a 95% target, linked to its cause and to the promise of a dependable crossing",
+    "accept": "Link to complaints"
+   },
+   {
+    "id": "sbl-t01-k4",
+    "marks": 2,
+    "text": "Harvik: falling satisfaction among residents could influence the council, which decides on the subsidy",
+    "accept": "Political effect of the May 20X7 election"
+   },
+   {
+    "id": "sbl-t01-k5",
+    "marks": 2,
+    "text": "Selness: fares fell 10% despite higher prices, because of the plant closure and possibly the fare rise",
+    "accept": "Comment that the two causes cannot be separated"
+   },
+   {
+    "id": "sbl-t01-k6",
+    "marks": 2,
+    "text": "Selness: costs are fixed by 1,500 sailings, so fewer passengers turned a contribution into a loss that may last",
+    "accept": "Passengers for each sailing, 100 to 84"
+   },
+   {
+    "id": "sbl-t01-k7",
+    "marks": 2,
+    "text": "Selness: strong service matters because 90% of users are residents with few alternatives, but subsidy per passenger is rising",
+    "accept": "Value for money or the three Es"
+   },
+   {
+    "id": "sbl-t01-k8",
+    "marks": 2,
+    "text": "Overall: links both routes to the company's objectives, such as the 5% margin, connection or carbon",
+    "accept": "Combined contribution, $3.2m to $1.3m"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t02",
+  "case": "sbl-case-ferry",
+  "title": "Closing the ticket offices",
+  "role": "You are a senior business analyst at Skarnholm Ferries.",
+  "recipient": "Peter Aldane, the chair",
+  "format": "Email",
+  "codes": [
+   "B2b",
+   "E4a",
+   "E4b",
+   "B4a",
+   "J3"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "scepticism",
+    "marks": 4
+   }
+  ],
+  "area": "E",
+  "exhibits": [
+   {
+    "id": "sbl-t02-e1",
+    "title": "Proposal from the commercial director",
+    "source": "Rolf Tannick to the board, February 20X7",
+    "body": "\"Colleagues, I propose that we close all five ticket offices on 31 March.\n\nThe case is simple. **82% of our tickets are now sold online.** Offices are a relic. Closing them saves $420,000 a year in wages and rent, which goes straight to profit.\n\nEverybody has a smartphone these days. The few people who still use an office will switch to our app, so we will not lose a single passenger. I have spoken to a dozen summer visitors on the Harvik boat, and every one of them books by phone or laptop.\n\nStaff will be sad, naturally, but 14 posts is a small number in a company of 310. We can tell them the week before, to avoid a fuss. The council need not be troubled with an operational matter.\n\nOur investors have waited long enough for a dividend. This is the quickest way to show that we are serious.\""
+   },
+   {
+    "id": "sbl-t02-e2",
+    "title": "Ticket sales and other information",
+    "source": "Customer services, February 20X7",
+    "body": "| Tickets sold in 20X6 | Number, 000 | Online | Phone | Office |\n|---|---|---|---|---|\n| Visitors | 700 | 95% | 2% | 3% |\n| Residents | 300 | 52% | 8% | 40% |\n| All | 1,000 | 82.1% | 3.8% | 14.1% |\n\n- The average value of a ticket sold at an office is $24.\n- Office staff also arranged 3,100 crossings for passengers who need help to board.\n- Redundancy payments would be about $260,000, paid once.\n- The app failed for 11 hours on a Saturday in August. Queues formed at the offices, which sold tickets by hand.\n- The subsidy agreement says that Skarnholm must keep \"a way to book that residents without internet access can readily use\". It also requires three months' notice to the council of any reduction in customer service.\n- The phone line has two staff and is open on weekdays from 9:00 to 17:00."
+   }
+  ],
+  "requirement": "Write an email to the chair which **responds to the commercial director's claims about closing the ticket offices**, giving credit where it is due and explaining why his conclusions should be challenged.",
+  "skillSentence": "Professional skills marks are available for demonstrating **scepticism skills** by probing the proposal's claims and challenging them professionally.",
+  "hints": [
+   "You are writing to the chair about a colleague's proposal. Be courteous about Mr Tannick and firm about the evidence.",
+   "Take each claim in turn: 82%, everybody has a smartphone, $420,000 saved, no passengers lost, no need to tell the council.",
+   "For each one use: claim, doubt, evidence, consequence. What does the 82% average hide?",
+   "Try a break-even. Offices sold 141,000 tickets at $24. What share of that income would cancel the saving?"
+  ],
+  "model": "**To:** Peter Aldane\n**Subject:** Proposal to close the ticket offices\n\nDear Peter\n\nRolf is right to look for savings. Our margin was only 2% last year, and most customers do now book online. However, I believe that the proposal needs more work before the board relies on it.\n\n**\"82% of tickets are sold online.\"** This is correct, but it is an average dominated by summer visitors. Among residents the figure is 52%, and 40% of their tickets are bought at an office. In fact, residents buy about 120,000 of the 141,000 office tickets. The proposal would fall mainly on the people whom we exist to serve.\n\n**\"Everybody has a smartphone.\"** The evidence offered is a conversation with a dozen visitors, who are not typical of office users. A quarter of islanders are over 65, and coverage on the outer islands is poor. Even willing users may be unable to rely on the app. It also failed for 11 hours in August, when the offices kept us trading.\n\n**\"It saves $420,000, straight to profit.\"** Redundancy would cost about $260,000, so the first year's gain would be nearer $160,000. Income is also at risk. Office sales are worth about $3.4m a year. If only 12% to 13% of this were lost, the whole saving would disappear. The claim that we will not lose \"a single passenger\" has no support.\n\n**\"The council need not be troubled.\"** This concerns me most. Our subsidy agreement requires a booking method that residents without internet access can readily use, and three months' notice of reduced service. Closing on 31 March could break both terms. Subsidy was $10.8m last year, many times the saving, and the council decides on renewal this December, a few months after an election.\n\n**People.** The offices also arranged 3,100 crossings for passengers who need help to board. The proposal does not say who would do this. Telling 14 staff only a week before would be unfair and could damage trust among the rest of our island workforce.\n\nI suggest that we ask Rolf to return with a revised proposal which includes resident survey results, a costed phone service with longer hours, and an early conversation with the council. A trial at the least-used office would give us evidence at low risk.\n\nI would be glad to help him prepare this.\n\nKind regards\nSenior business analyst",
+  "checklist": [
+   {
+    "id": "sbl-t02-k1",
+    "marks": 2,
+    "text": "82% is an average driven by visitors; 40% of residents' tickets are bought at offices, so the effect falls on residents",
+    "accept": "About 85% of office tickets are bought by residents"
+   },
+   {
+    "id": "sbl-t02-k2",
+    "marks": 2,
+    "text": "Smartphone claim rests on a dozen visitors and ignores older residents, poor coverage or the app failure",
+    "accept": "Any two of these, explained"
+   },
+   {
+    "id": "sbl-t02-k3",
+    "marks": 2,
+    "text": "Saving is overstated in the first year because of redundancy of $260,000",
+    "accept": "Saving may also be reduced by a longer phone service"
+   },
+   {
+    "id": "sbl-t02-k4",
+    "marks": 2,
+    "text": "Lost income could cancel the saving: about $3.4m of office sales, break-even near 12% to 13%",
+    "accept": "A reasoned comment without the calculation: 1 mark"
+   },
+   {
+    "id": "sbl-t02-k5",
+    "marks": 2,
+    "text": "Council must be told: agreement needs an accessible booking method and three months' notice; subsidy is far larger than the saving",
+    "accept": "Reputational effect before renewal"
+   },
+   {
+    "id": "sbl-t02-k6",
+    "marks": 2,
+    "text": "Effect on assisted passengers or on staff, with a constructive next step such as a trial or survey",
+    "accept": "Unfair notice to 14 staff"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t03",
+  "case": "sbl-case-ferry",
+  "title": "Paying for a new vessel",
+  "role": "You are a financial consultant advising Skarnholm Ferries.",
+  "recipient": "The board",
+  "format": "Report",
+  "codes": [
+   "G2a",
+   "G2b",
+   "G2d",
+   "G2e",
+   "J1"
+  ],
+  "marks": 14,
+  "skills": [
+   {
+    "skill": "evaluation",
+    "marks": 4
+   }
+  ],
+  "area": "G",
+  "exhibits": [
+   {
+    "id": "sbl-t03-e1",
+    "title": "Two ways to raise $24m",
+    "source": "Finance director's paper, March 20X7",
+    "body": "The low-carbon vessel to replace *Skua* will cost **$24m**.\n\n**Option A: bank loan of $24m.** Interest of 6% a year, repaid over 15 years, secured on the new vessel. The bank can release the money within six weeks. Our existing loans of $18m cost 4% a year. They carry a condition that gearing, measured as debt ÷ (debt + equity), must stay at or below 45%.\n\n**Option B: rights issue of $14m and a bank loan of $10m.** The rights issue would be offered to our two shareholders in proportion to their holdings. The loan would also cost 6%.\n\n| $m | Now | Option A | Option B |\n|---|---|---|---|\n| Debt | 18 | 42 | 28 |\n| Equity | 42 | 42 | 56 |\n| Yearly interest | 0.72 | 2.16 | 1.32 |\n\nThe naval architect expects the vessel to add **$1.5m a year to operating profit**, after its depreciation. This comes from lower fuel use, fewer repairs and no replacement hire. The estimate assumes that shore charging is ready at both ports when the vessel arrives. Operating profit in 20X6 was $0.86m."
+   },
+   {
+    "id": "sbl-t03-e2",
+    "title": "What the shareholders say",
+    "source": "Notes of two meetings, March 20X7",
+    "body": "**Council finance officer.** \"The council supports a cleaner ferry; it was in our climate plan. Our share of a rights issue would be a little over $7m. That needs a vote of the full council. The budget is set in March each year, and there is an election in May. A new council could take a different view. We would not wish to see our holding fall below half, because residents see this as their ferry.\"\n\n**Brannick Capital's director.** \"We have had no dividend since 20X4. We are not against new investment, but we want a plan for returning to a 5% margin before we put in more money. If the council takes up shares and we do not, our 49% will shrink, and we will want to understand the price. A loan keeps things simple, although I notice that the bank will want its money whether passengers turn up or not.\"\n\nBoth asked about government grants. The finance director has not yet made enquiries."
+   }
+  ],
+  "requirement": "Prepare a report for the board which **evaluates the two finance options for the new vessel** and recommends which one Skarnholm should pursue.",
+  "skillSentence": "Professional skills marks are available for demonstrating **evaluation skills** in weighing the two options objectively and reaching a reasoned recommendation.",
+  "hints": [
+   "Work out gearing for both options using the definition given. Compare it with the loan condition.",
+   "Compare yearly interest with operating profit, with and without the vessel's expected $1.5m. How much room is left?",
+   "Money is not the only test. Think about speed, control, the election, and what each shareholder wants.",
+   "Finish with one clear recommendation, and what must happen first. Do not count one option's advantage again as the other's disadvantage."
+  ],
+  "model": "**Report to the board: financing the low-carbon vessel**\n\n**1. Option A: bank loan of $24m**\n\n*For.* It is quick and simple. Money could arrive within six weeks, ownership does not change and no council vote is needed. That matters because *Skua* is already causing breakdowns and hire costs.\n\n*Against.* Gearing would rise from 30% to 50% (42 ÷ 84), which breaks the 45% condition on our existing loans. Lenders could demand early repayment or tougher terms, so Option A is not available as it stands unless they agree to a change.\n\nInterest would treble to $2.16m. Operating profit was only $0.86m last year. Even if the vessel delivers the full $1.5m, profit would be $2.36m, leaving just $0.20m after interest and before any loan repayments. A single poor summer, or a delay to shore charging, would leave a loss. The bank must be paid in either case.\n\n**2. Option B: rights issue of $14m and loan of $10m**\n\n*For.* Gearing would be 33.3% (28 ÷ 84), comfortably inside the condition. This keeps some capacity to borrow for the next ageing vessel. Interest would be $1.32m. With the expected benefit, $1.04m would remain, which gives far more protection if fares or savings disappoint.\n\nIt would also show commitment from both owners, which may help if we later apply for grants.\n\n*Against.* It depends on two shareholders with different priorities. The council must vote to invest about $7.1m, and the May election could delay or reverse this. Brannick wants a plan for a 5% margin before it invests. If it does not take up its rights, its holding will fall, and disputes over the price could take up months. During a delay, *Skua* continues to burn fuel and break down.\n\n**3. Points that affect both options**\n\nThe $1.5m estimate comes from the architect and relies on charging points that we do not control. We should test the result if only half is achieved: operating profit of $1.61m would cover Option B's interest, but not Option A's.\n\nNeither option includes a grant. Any grant would reduce the amount needed, so enquiries should start now. Interest is normally deductible for tax, but with such low profits this benefit would be small.\n\n**4. Recommendation**\n\nI recommend **Option B**. Skarnholm's profit is too thin, and its income too seasonal, for a debt-only solution, and Option A breaks an existing condition.\n\nTo limit the risk of delay, the board should:\n\n- give Brannick a margin recovery plan and an independent share valuation by the end of April\n- brief all council groups before the election, so that support does not rest on one party\n- ask the bank for a commitment on the $10m that stays open until the council votes\n- confirm the dates for shore charging before ordering the vessel.",
+  "checklist": [
+   {
+    "id": "sbl-t03-k1",
+    "marks": 2,
+    "text": "Option A gearing of 50% breaks the 45% condition, with the consequence explained",
+    "accept": "Method correct with an arithmetic slip: 1 mark"
+   },
+   {
+    "id": "sbl-t03-k2",
+    "marks": 2,
+    "text": "Option B gearing of 33.3% is within the condition and leaves room for later borrowing",
+    "accept": "Comparison with the present 30%"
+   },
+   {
+    "id": "sbl-t03-k3",
+    "marks": 2,
+    "text": "Interest compared with profit: Option A leaves little or no protection ($2.36m against $2.16m)",
+    "accept": "Fixed payments against seasonal income"
+   },
+   {
+    "id": "sbl-t03-k4",
+    "marks": 2,
+    "text": "Challenges the $1.5m estimate, such as its dependence on shore charging or its source",
+    "accept": "Testing a lower figure"
+   },
+   {
+    "id": "sbl-t03-k5",
+    "marks": 2,
+    "text": "Option B depends on council approval and the election, with the effect of delay",
+    "accept": "Council's wish to stay above half"
+   },
+   {
+    "id": "sbl-t03-k6",
+    "marks": 2,
+    "text": "Brannick's position: dividend, margin plan, or a smaller holding if it does not invest",
+    "accept": "Conflict between shareholders"
+   },
+   {
+    "id": "sbl-t03-k7",
+    "marks": 1,
+    "text": "Speed or simplicity of Option A, linked to Skua's condition",
+    "accept": "No change in ownership"
+   },
+   {
+    "id": "sbl-t03-k8",
+    "marks": 1,
+    "text": "Clear recommendation that follows from the analysis, with a practical next step",
+    "accept": "Well-supported Option A, if it deals with the loan condition"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t04",
+  "case": "sbl-case-ferry",
+  "title": "A project drifting off course",
+  "role": "You are a project adviser at Skarnholm Ferries.",
+  "recipient": "Ingrid Solheim, the chief executive",
+  "format": "Briefing notes",
+  "codes": [
+   "H6a",
+   "H6b",
+   "H6c",
+   "H6e",
+   "H6f",
+   "H6g",
+   "J3"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "commercial",
+    "marks": 4
+   }
+  ],
+  "area": "H",
+  "exhibits": [
+   {
+    "id": "sbl-t04-e1",
+    "title": "Progress report on the shore charging project",
+    "source": "Project manager, June 20X7",
+    "body": "The project will install charging points at Harvik and the mainland port, for use by the new vessel. The vessel is due on **1 March 20X8**.\n\n| | Approved | Now expected |\n|---|---|---|\n| Finish date | 31 January 20X8 | 15 April 20X8 |\n| Cost | $3.2m | $3.9m |\n| Charging points | 2 | 3 |\n\n**Reasons for change**\n\n- The harbour master at Harvik asked for a third point for visiting yachts. I agreed, as it seemed helpful. It adds five weeks and $0.4m.\n- The electricity company needs longer than we assumed to upgrade the island's cable.\n- Steel prices have risen.\n\nI have not updated the risk log since February, as we have been so busy. I copy my reports to all directors but have had no replies."
+   },
+   {
+    "id": "sbl-t04-e2",
+    "title": "Extract from a conversation with the project team",
+    "source": "Your notes, June 20X7",
+    "body": "- \"Nobody is quite sure who the sponsor is. The operations director signed the first form, but she left in April.\"\n- \"There was a business case for two charging points. I have never seen a project initiation document.\"\n- \"The electricity company told us about the cable in January. It was mentioned at a meeting, but nobody wrote it down.\"\n- \"If the chargers are late, the new vessel cannot sail. We would have to hire a boat, at about $45,000 a week.\"\n- \"The yacht owners' club is delighted. They have offered nothing towards the cost.\"\n- \"Everybody works hard. We just get asked for things by different people.\""
+   }
+  ],
+  "requirement": "Prepare briefing notes for the chief executive which **recommend actions to bring the shore charging project back under control**, explaining why each action is needed.",
+  "skillSentence": "Professional skills marks are available for demonstrating **commercial acumen** in recommending practical actions that protect the arrival of the new vessel.",
+  "hints": [
+   "The chief executive needs actions, not a history. For each: what, who, by when, and why.",
+   "What are the root causes? Look for missing roles and documents, and for changes nobody approved.",
+   "Compare 15 April with 1 March. What does the gap cost? Then ask if the third charging point is worth it.",
+   "Finishing the third point adds five weeks. Would removing it be enough by itself?"
+  ],
+  "model": "**Briefing notes: shore charging project**\n**For:** Ingrid Solheim, chief executive\n\n**Why it matters now**\n\nThe chargers are forecast for 15 April, more than six weeks after the vessel arrives on 1 March. Without them the vessel cannot sail. Hiring a boat for about six and a half weeks at $45,000 a week would cost close to $0.3m, on top of the $0.7m overspend.\n\n**Recommended actions**\n\n**1. Appoint a sponsor this week.** The previous sponsor left in April and nobody has replaced her. As a result, reports go unanswered and decisions drift. The finance director or new operations director would suit, as either has the authority to secure funds and settle disputes. You should confirm the name in writing to the whole team.\n\n**2. Take the third charging point out of this phase.** It serves visiting yachts, not our vessel. It adds five weeks and $0.4m, and the yacht club has offered nothing. Removing it should bring completion back to about 11 March and remove more than half of the overspend. We could offer it as a later project if the club or harbour pays. The harbour master should hear this from you, with thanks for his support on the main scheme.\n\n**3. Set up change control.** The project manager agreed to the extra point because it \"seemed helpful\". From now on, each request should show its effect on scope, time and cost. The project manager may approve small changes within an agreed limit, and the sponsor decides on the rest.\n\n**4. Deal directly with the electricity company.** The cable is now likely to be the longest task. You or the sponsor should meet its senior manager within two weeks to agree a firm date, and ask whether weekend work or a temporary supply is possible. This is what could close the remaining gap to 1 March.\n\n**5. Write a short project initiation document.** The team is working without one, so people are \"asked for things by different people\". Four pages would be enough: objective, two chargers, milestones, budget, roles and reporting. The sponsor should approve it by the end of June.\n\n**6. Bring the risk log up to date and review it every fortnight.** The cable delay was known in January but never recorded, which cost five months in which we could have acted. The project manager owns the log, and each risk needs a named person and a response.\n\n**7. Prepare a fallback.** Even with these steps, the date is tight. We should ask the shipyard if delivery can move by two weeks, and get a quotation for a hired boat now, before the season begins.\n\n**Order of priority**\n\nActions 1, 2 and 4 protect the date and should start this week. The others stop the same problems from coming back. The project team is working hard: the fault lies in unclear roles, not effort.",
+  "checklist": [
+   {
+    "id": "sbl-t04-k1",
+    "marks": 2,
+    "text": "Appoint a sponsor, explaining the effect of the gap since April",
+    "accept": "Named role with suitable authority"
+   },
+   {
+    "id": "sbl-t04-k2",
+    "marks": 2,
+    "text": "Remove or postpone the third point, since it does not serve the vessel and adds five weeks and $0.4m",
+    "accept": "Keep it only if funded by others and built later"
+   },
+   {
+    "id": "sbl-t04-k3",
+    "marks": 2,
+    "text": "Introduce change control linked to scope, time and cost",
+    "accept": "Limits for approval"
+   },
+   {
+    "id": "sbl-t04-k4",
+    "marks": 2,
+    "text": "Act on the electricity cable at senior level, as it affects the finishing date",
+    "accept": "Temporary supply or a firm date"
+   },
+   {
+    "id": "sbl-t04-k5",
+    "marks": 2,
+    "text": "Create an initiation document, or clear roles and reporting lines, and explain the benefit",
+    "accept": "Milestones and a budget baseline"
+   },
+   {
+    "id": "sbl-t04-k6",
+    "marks": 1,
+    "text": "Update and review the risk log, using the missed January warning",
+    "accept": "Project manager owns it"
+   },
+   {
+    "id": "sbl-t04-k7",
+    "marks": 1,
+    "text": "Fallback for the gap after 1 March, such as later delivery or a hire quotation, with a cost",
+    "accept": "About $0.3m of hire cost"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t05",
+  "case": "sbl-case-hearing",
+  "title": "A new pay scheme for directors",
+  "role": "You are an adviser to Orrelby Hearing.",
+  "recipient": "Dr Miriam Oduya, founder",
+  "format": "Report",
+  "codes": [
+   "B5g",
+   "B5h",
+   "B5f",
+   "J2"
+  ],
+  "marks": 14,
+  "skills": [
+   {
+    "skill": "evaluation",
+    "marks": 4
+   }
+  ],
+  "area": "B",
+  "exhibits": [
+   {
+    "id": "sbl-t05-e1",
+    "title": "Proposed pay scheme for directors",
+    "source": "Tom Achterberg, sales director, April 20X7",
+    "body": "\"To attract investors we need directors who are hungry. I propose this package for the four of us from July.\n\n| Element | Proposal |\n|---|---|\n| Salary | $180,000 each (now $150,000) |\n| Annual bonus | 1% of salary for every 1% growth in advanced hearing-aid revenue, paid in cash, no upper limit |\n| Loyalty bonus | $25,000 for each year of service completed |\n| Shares | Each director receives shares worth 50% of salary after three years, if yearly operating profit has reached $8m |\n| Notice period | 24 months |\n\nOur salaries have not changed for four years, and a recruitment firm tells me that similar companies pay between $165,000 and $190,000. The share award will make us think like owners. I see no need for a committee, as the four of us can agree this at our next meeting.\""
+   },
+   {
+    "id": "sbl-t05-e2",
+    "title": "Letter from one of the interested investors",
+    "source": "Hallmead Growth Fund, April 20X7",
+    "body": "\"Thank you for a very open visit. We were impressed by the clinics and by the loyalty of your older patients.\n\nWe have some questions before we go further. First, returned hearing aids have almost doubled as a share of sales, and nine complaints were upheld last year. Audiologists told us that they feel pressed to recommend advanced models. We would like to know how directors' pay takes account of this.\n\nSecond, we could not see who approves directors' pay. In our other companies, independent directors do this, and no director decides their own reward.\n\nFinally, we support fair pay. We are glad that you wish to keep a team who have built the company together, and we do like to see managers hold shares. We would expect any award to depend on results that last.\""
+   }
+  ],
+  "requirement": "Prepare a report for Dr Oduya which **discusses the merits and the weaknesses of the proposed pay scheme** and recommends how it should be improved.",
+  "skillSentence": "Professional skills marks are available for demonstrating **evaluation skills** in giving a balanced view of the scheme.",
+  "hints": [
+   "\"Discusses the merits and the weaknesses\" means both sides. Find at least two real merits before you criticise.",
+   "For each element ask: what behaviour will this encourage in a hearing clinic?",
+   "Link the revenue bonus to the mission, to returned aids and to the regulator's power.",
+   "Recommendations should be specific: which measure, what limit, who approves."
+  ],
+  "model": "**Report: proposed pay scheme for directors**\n**To:** Dr Miriam Oduya\n\n**1. Merits**\n\n**Salary.** The proposed $180,000 falls within the range of $165,000 to $190,000 quoted for similar companies, and salaries have been unchanged for four years. A reasonable rise would lower the risk of losing directors during a demanding expansion. The evidence comes from a recruitment firm, though, so an independent comparison would be wise.\n\n**Shares after three years.** This is the strongest part of the scheme. It rewards results over a longer period, and it aligns directors with you and the new owners. Hallmead has said that it likes managers to hold shares. The $8m target is also demanding, compared with $5.1m in 20X6.\n\n**2. Weaknesses**\n\n**The revenue bonus rewards the wrong behaviour.** It depends only on sales of advanced hearing aids. Directors would gain if clinics persuaded patients to buy models that they do not need. This contradicts \"honestly advised\". There are already warning signs: returns have risen from 6% to 11%, and upheld complaints from two to nine. The regulator can suspend licences, so the bonus could put the whole company at risk.\n\n**There is no upper limit, and profit is ignored.** Revenue rose by 15% last year, but margin fell from 12.0% to 11.1%. Directors could be paid more for growth that earns less. Payment in cash also leaves no way to recover a bonus if sales are later returned.\n\n**The loyalty bonus does not reward performance.** It pays $25,000 a year for staying, however well or badly a director performs. For four directors that is $100,000 a year, about 2% of current operating profit.\n\n**A 24-month notice period could reward failure.** Removing one director could cost $360,000 in salary alone. Investors are likely to resist this.\n\n**The approval process is a conflict of interest.** Four directors would decide their own pay. Even a fair package would look unfair, and Hallmead has raised this directly.\n\n**3. Recommendations**\n\n1. **Replace the revenue bonus** with one capped at 40% of salary. Base half on operating profit and half on patient measures, such as returns below 6% and no upheld complaints about unsuitable sales.\n2. **Hold back part of the bonus** for 12 months, and reduce it if returns or complaints rise.\n3. **Remove the loyalty bonus.** Use the shares to encourage directors to stay.\n4. **Keep the share award**, but add a patient-care condition to the profit target.\n5. **Reduce the notice period** to six to twelve months.\n6. **Appoint independent non-executive directors** to approve pay before the scheme starts. No director should vote on their own package.\n\n**Conclusion.** Fair salaries and share ownership are worth keeping. The sales bonus and approval process are not, because they threaten the trust on which Orrelby depends.",
+  "checklist": [
+   {
+    "id": "sbl-t05-k1",
+    "marks": 2,
+    "text": "Merit: salary in line with the market or unchanged for four years, with the benefit explained",
+    "accept": "A doubt about the source earns credit within these marks"
+   },
+   {
+    "id": "sbl-t05-k2",
+    "marks": 2,
+    "text": "Merit: share award encourages a long-term view and aligns directors with owners",
+    "accept": "Demanding target compared with $5.1m"
+   },
+   {
+    "id": "sbl-t05-k3",
+    "marks": 2,
+    "text": "Weakness: revenue bonus encourages unsuitable sales; linked to returns, complaints, mission or regulator",
+    "accept": "Pressure on audiologists"
+   },
+   {
+    "id": "sbl-t05-k4",
+    "marks": 2,
+    "text": "Weakness: no upper limit, ignores profit, or paid in cash without recovery, with a consequence",
+    "accept": "Margin fell while revenue grew"
+   },
+   {
+    "id": "sbl-t05-k5",
+    "marks": 1,
+    "text": "Weakness: loyalty bonus rewards staying, not performance",
+    "accept": "Cost of about $100,000 a year"
+   },
+   {
+    "id": "sbl-t05-k6",
+    "marks": 1,
+    "text": "Weakness: 24-month notice makes removal costly",
+    "accept": "Reward for failure"
+   },
+   {
+    "id": "sbl-t05-k7",
+    "marks": 2,
+    "text": "Weakness: directors set their own pay, and investors will object",
+    "accept": "No independent directors or committee"
+   },
+   {
+    "id": "sbl-t05-k8",
+    "marks": 2,
+    "text": "Recommendations: specific new measures, caps or independent approval that fix the weaknesses named",
+    "accept": "At least two practical changes"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t06",
+  "case": "sbl-case-hearing",
+  "title": "A board that investors can trust",
+  "role": "You are an adviser to Orrelby Hearing.",
+  "recipient": "The board, to be presented by Dr Oduya",
+  "format": "Two slides with notes",
+  "codes": [
+   "A1a",
+   "B1b",
+   "B3c",
+   "B3d",
+   "B5a",
+   "B5b",
+   "B5c",
+   "B5e",
+   "I1c",
+   "J4"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "communication",
+    "marks": 4
+   }
+  ],
+  "area": "B",
+  "exhibits": [
+   {
+    "id": "sbl-t06-e1",
+    "title": "Transcript of a conversation with Dr Oduya",
+    "source": "Your notes, May 20X7",
+    "body": "\"I started this company in one rented room. We decide quickly, and that is why we have done well. I ring Samuel, we agree, and it happens the same day.\n\nInvestors say that they want 'better governance'. To me that sounds like slow meetings and strangers telling me how to treat patients. I am not against advice. I just need to know what would actually change, and what good it would do for us.\n\nAnd between ourselves, there are gaps. None of us has run a company with 60 clinics. Lena is excellent, but she is worried that nobody checks her figures before they go to the bank. Nobody on the board is an audiologist now that I spend my time on the business. We found out about three of the nine complaints from a newspaper.\""
+   },
+   {
+    "id": "sbl-t06-e2",
+    "title": "Summary of last year's board meetings",
+    "source": "Company secretary, May 20X7",
+    "body": "| Topic | Finding |\n|---|---|\n| Meetings planned | 12 |\n| Meetings held | 7 |\n| Average length | 55 minutes |\n| Time spent on sales | 70% |\n| Time spent on patient safety or complaints | 3% |\n| Decisions confirmed by telephone only | 19, including the leases for four new clinics |\n| Papers sent before the meeting | For 2 of 7 meetings |\n\nOne of the new leases has no break clause. The clinic has fewer than half of the patients expected, and the lease will run for ten more years at $85,000 a year. There is no record of who questioned it."
+   }
+  ],
+  "requirement": "Prepare **two presentation slides with accompanying notes** which explain **the changes to its board that Orrelby should make before investors join, and how these would benefit the company**.",
+  "skillSentence": "Professional skills marks are available for demonstrating **communication skills** in making the case clearly and persuasively to a founder who values speed.",
+  "hints": [
+   "Format matters. Slides hold short points. Notes explain them. Do not write the same words twice.",
+   "Try one slide on the changes and one on the benefits.",
+   "Dr Oduya fears slowness and strangers. Your notes should answer this directly, using her own examples.",
+   "Useful evidence: the lease with no break clause, 3% of time on complaints, complaints found in a newspaper."
+  ],
+  "model": "**SLIDE 1: Four changes to our board**\n\n- Separate the roles of chair and chief executive\n- Add three independent non-executive directors\n- Create an audit committee and a combined pay and appointments committee\n- Meet ten times a year, with papers five days before\n\n**Notes to slide 1**\n\n*Chair and chief executive.* Miriam would stay as chief executive and lead the company every day. An independent chair would run the board and make sure that hard questions are asked. Today one person holds both roles and 80% of the shares, so nobody is well placed to disagree.\n\n*Non-executives.* We should choose people who fill our gaps: a registered audiologist, someone who has grown a company beyond 60 sites, and an experienced accountant. They advise and challenge. They do not run clinics. A short induction in the clinics will help them to understand our patients.\n\n*Committees.* The audit committee would review the figures before they go to the bank, which Lena has asked for. The second committee would agree directors' pay and plan appointments. Two committees are enough for our size.\n\n*Meetings.* We held seven of twelve planned meetings last year, and papers arrived in advance for only two.\n\n**SLIDE 2: What we gain**\n\n- Better big decisions; small ones stay fast\n- Earlier warning on patient care\n- Confidence for investors, banks and the regulator\n- A stronger team for 63 clinics\n\n**Notes to slide 2**\n\n*Decisions.* Speed has served us well, and most decisions should stay with managers. We suggest that only large commitments, such as leases above an agreed value, come to the board. One of last year's leases has no break clause and costs $85,000 a year for ten more years. That is $850,000. One question at a meeting could have saved us much of it.\n\n*Patients.* Only 3% of board time went on safety or complaints, and we learned of three complaints from a newspaper. A regular report, reviewed by an audiologist on the board, would bring problems to us first. This protects \"honestly advised\".\n\n*Confidence.* The funds would own 30% and have asked about governance. Independent directors show that their interests, and those of a smaller shareholder such as Samuel, will be heard. This could make $15m easier to raise.\n\n*Skills.* We plan to grow from 38 clinics to 63. None of us has done this before. Experienced directors cost far less than learning by mistake.\n\n*Close.* These changes do not replace the founder's values. They help to protect them as the company grows.",
+  "checklist": [
+   {
+    "id": "sbl-t06-k1",
+    "marks": 2,
+    "text": "Separate chair and chief executive, with the reason in this company",
+    "accept": "Miriam holds both roles and 80% of shares"
+   },
+   {
+    "id": "sbl-t06-k2",
+    "marks": 2,
+    "text": "Independent non-executives with skills matched to gaps, such as an audiologist or experience of growth",
+    "accept": "Induction for new directors"
+   },
+   {
+    "id": "sbl-t06-k3",
+    "marks": 2,
+    "text": "Suitable committees for this size of company, with a purpose, such as checking figures or pay",
+    "accept": "One committee, well explained: 1 mark"
+   },
+   {
+    "id": "sbl-t06-k4",
+    "marks": 2,
+    "text": "Better scrutiny of large decisions, using the lease or the telephone decisions",
+    "accept": "Meeting frequency and papers in advance"
+   },
+   {
+    "id": "sbl-t06-k5",
+    "marks": 2,
+    "text": "Earlier warning on patient care, using 3% of time or complaints in the newspaper",
+    "accept": "Regulatory risk"
+   },
+   {
+    "id": "sbl-t06-k6",
+    "marks": 2,
+    "text": "Benefits for investors or growth, and an answer to the fear of slowness",
+    "accept": "Limits on what comes to the board"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t07",
+  "case": "sbl-case-hearing",
+  "title": "The machine that never gets tired",
+  "role": "You are an adviser to Orrelby Hearing.",
+  "recipient": "Dr Miriam Oduya, founder",
+  "format": "Email",
+  "codes": [
+   "E2c",
+   "E3a",
+   "E3b",
+   "I3b",
+   "J3"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "scepticism",
+    "marks": 4
+   }
+  ],
+  "area": "E",
+  "exhibits": [
+   {
+    "id": "sbl-t07-e1",
+    "title": "Email about EarScan",
+    "source": "Samuel Oduya, operations director, June 20X7",
+    "body": "\"Miriam, I have found the answer to our staff costs. **EarScan** is an AI tool that reads a hearing test and recommends a hearing aid in 40 seconds. The supplier says:\n\n- it is **96% accurate**, tested on 50,000 people\n- it will let us **halve the number of audiologists**, which will save $3.5m a year\n- 200 clinics already use it and \"love it\"\n- patients trust a computer more than a person.\n\nIt costs $600,000 a year. If we sign by Friday, we get 15% off. The tool also learns which models earn us the most, so that recommendations and profit go together.\n\nI suggest that we use it in all 38 clinics from August. We do not need to tell patients. They only care about the result.\""
+   },
+   {
+    "id": "sbl-t07-e2",
+    "title": "What we know about EarScan and our patients",
+    "source": "Clinical manager's note, June 20X7",
+    "body": "- The 50,000 people in the test were aged **18 to 60**. Our average patient is 71.\n- \"Accurate\" means that the tool agreed with an audiologist's reading of a test. It does not measure whether the patient could hear better with the recommended aid.\n- We employ 126 audiologists at an average cost of $56,000 a year.\n- The supplier's 200 clinics are mainly in one country, and most use the tool as a **second opinion**. I spoke to two. One saves about 10 minutes for each patient. The other stopped because of faults.\n- The Calder Hearing Council says that a registered audiologist must be responsible for each recommendation, and that patients must know if software has influenced it.\n- Test data would be stored on the supplier's servers abroad.\n- We have a shortage of audiologists: 11 posts are vacant, and patients wait 19 days for a test."
+   }
+  ],
+  "requirement": "Write an email to Dr Oduya which **responds to the claims made about EarScan**, explaining which of them should be questioned and why, and suggesting a sensible way forward.",
+  "skillSentence": "Professional skills marks are available for demonstrating **scepticism skills** in questioning the supplier's evidence and the operations director's conclusions.",
+  "hints": [
+   "There are two voices to test: the supplier, who wants a sale, and Samuel, who wants lower costs.",
+   "Compare the people in the test with Orrelby's patients. Then ask what \"accurate\" means.",
+   "Check the saving. What would half of 126 audiologists cost? Then ask if halving is permitted at all.",
+   "Do not dismiss the tool. Where could it help, given the vacancies and 19-day wait?"
+  ],
+  "model": "**To:** Dr Miriam Oduya\n**Subject:** EarScan: questions before we commit\n\nDear Miriam\n\nSamuel is right to look at this technology. We have 11 vacancies and patients wait 19 days, so a tool that saves audiologists time could be valuable. However, several claims do not yet support a launch in all 38 clinics.\n\n**\"96% accurate.\"** The test covered people aged 18 to 60. Our average patient is 71, and older patients may have more complex hearing loss. The figure may not hold for them. It also shows only that the tool agreed with an audiologist's reading, not that patients heard better. With returns already at 11%, the second question is the one that matters.\n\n**\"We can halve the number of audiologists and save $3.5m.\"** The arithmetic is roughly right: 63 posts at $56,000 is about $3.5m. The assumption behind it is not. The Hearing Council requires a registered audiologist to be responsible for each recommendation. A clinic that uses the tool saves about ten minutes for each patient, which is useful but far from half a job. We are also short of staff already. The figure leaves out the $600,000 yearly fee and any redundancy cost.\n\n**\"200 clinics love it.\"** Most use it as a second opinion, not to replace staff. Of the two that our clinical manager contacted, one has stopped because of faults. Two is a small sample, so we should speak to more.\n\n**\"It learns which models earn us the most.\"** This concerns me greatly. A tool that steers patients towards profitable models conflicts with our promise of honest advice. After nine upheld complaints last year, it could also threaten our licence. This feature should be switched off, and we should be able to prove it.\n\n**\"We do not need to tell patients.\"** The rules say that we must. Most of our patients come through personal recommendation, so discovering this later could do lasting damage. The claim that patients trust a computer more than a person has no evidence behind it.\n\n**The Friday deadline.** A 15% discount is worth $90,000 a year. That is small beside the cost of a poor decision, and deadlines like this are a common sales method.\n\n**A way forward.** I suggest a three-month trial in three clinics, with the tool as a second opinion only. We would tell patients, ask for their consent, and compare recommendations, returns and time saved. Before it starts, we need an answer on where data is stored and who can see it. The results would give you a sound basis for a wider decision.\n\nKind regards\nAdviser",
+  "checklist": [
+   {
+    "id": "sbl-t07-k1",
+    "marks": 2,
+    "text": "Accuracy was tested on ages 18 to 60, not on patients like Orrelby's, with the consequence",
+    "accept": "Accuracy means agreement, not better hearing"
+   },
+   {
+    "id": "sbl-t07-k2",
+    "marks": 2,
+    "text": "Halving staff is unrealistic because an audiologist must be responsible, or because only 10 minutes are saved",
+    "accept": "Existing vacancies"
+   },
+   {
+    "id": "sbl-t07-k3",
+    "marks": 2,
+    "text": "Saving of $3.5m tested: leaves out the fee, redundancy or real time saved",
+    "accept": "Calculation of 63 × $56,000 with comment"
+   },
+   {
+    "id": "sbl-t07-k4",
+    "marks": 2,
+    "text": "Steering patients to profitable aids conflicts with ethics, mission or regulation",
+    "accept": "Link to complaints and returns"
+   },
+   {
+    "id": "sbl-t07-k5",
+    "marks": 2,
+    "text": "Patients must be told, or data stored abroad raises consent and privacy issues",
+    "accept": "Lack of evidence that patients trust computers more"
+   },
+   {
+    "id": "sbl-t07-k6",
+    "marks": 2,
+    "text": "Constructive way forward, such as a limited trial as a second opinion, without yielding to Friday's deadline",
+    "accept": "Weak evidence from other clinics"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t08",
+  "case": "sbl-case-hearing",
+  "title": "Pressure in the consulting room",
+  "role": "You are an ethics consultant engaged by Orrelby Hearing.",
+  "recipient": "The board",
+  "format": "Report",
+  "codes": [
+   "A1c",
+   "A2d",
+   "A3a",
+   "A3b",
+   "A3c",
+   "A3d",
+   "J2"
+  ],
+  "marks": 14,
+  "skills": [
+   {
+    "skill": "analysis",
+    "marks": 4
+   }
+  ],
+  "area": "A",
+  "exhibits": [
+   {
+    "id": "sbl-t08-e1",
+    "title": "Findings from interviews in four clinics",
+    "source": "Your notes, July 20X7",
+    "body": "**Audiologist, clinic 7.** \"I get $120 for each advanced pair that I sell and nothing for a basic pair. I try to be fair, but by the end of the month you do think about it.\"\n\n**Clinic manager, clinic 12.** \"Head office publishes a league table every Friday. The bottom clinic gets a call from Tom. One of my team was told that her job 'might not exist next year' if her numbers did not improve.\"\n\n**Senior audiologist, clinic 21.** \"I check complaints about unsuitable aids for our region. Some are about patients whom I treated myself. I am honest with myself, of course.\"\n\n**Clinic manager, clinic 30.** \"The representative from Sonavik, our largest supplier, is a good friend. She takes my family to her holiday house each summer. We do recommend a lot of Sonavik aids. They are good aids.\""
+   },
+   {
+    "id": "sbl-t08-e2",
+    "title": "Sales and returns by clinic",
+    "source": "Finance team, first half of 20X7",
+    "body": "| Clinic | Advanced aids as a share of sales | Returned within 60 days | Sonavik aids as a share of sales |\n|---|---|---|---|\n| 7 | 78% | 14% | 40% |\n| 12 | 86% | 19% | 38% |\n| 21 | 64% | 9% | 41% |\n| 30 | 71% | 12% | 83% |\n| Company average | 66% | 11% | 42% |\n\n- Clinic 21's senior audiologist upheld 1 of the 14 complaints that she reviewed. In other regions, about 1 in 3 was upheld.\n- Orrelby has a two-page code of conduct. It does not mention gifts, bonuses or complaints.\n- No clinic has reported an ethical concern to head office in the last two years."
+   }
+  ],
+  "requirement": "Prepare a report for the board which **analyses the ethical threats revealed in the four clinics and their possible consequences**, and recommends a suitable safeguard for each.",
+  "skillSentence": "Professional skills marks are available for demonstrating **analysis skills** in linking the interviews with the clinic data.",
+  "hints": [
+   "There are four clinics and probably four main threats. Name each threat, then show the evidence.",
+   "Use the table as well as the interviews. Which figures support what people said? Be careful: figures suggest, they do not prove.",
+   "Follow the pattern: threat, evidence, consequence, safeguard.",
+   "Two facts point to the whole company, not one clinic: the code of conduct, and no concerns reported in two years."
+  ],
+  "model": "**Report to the board: ethical threats in four clinics**\n\n**1. Clinic 7: self-interest**\n\nAudiologists earn $120 for each advanced pair and nothing for a basic pair. They gain personally from one type of advice, even when it is not the best for the patient. Advanced aids are 78% of sales, against an average of 66%, and 14% are returned. This does not prove that anyone acted wrongly, but it fits the pattern that we would expect. The consequences are harm to older patients who can least afford it, and action by the Hearing Council.\n\n*Safeguard:* end the payment for each sale in all clinics. Replace it with a team reward based on patients' results after 60 days.\n\n**2. Clinic 12: intimidation**\n\nA public league table, calls from the sales director and a comment about losing a job put pressure on professional judgement. This clinic has the highest share of advanced aids (86%) and the most returns (19%). Audiologists may put the target before their duty to patients. Good staff may also leave, when we already struggle to recruit.\n\n*Safeguard:* stop the league table now, and make clear that no job depends on sales of advanced aids. Clinical performance should be discussed with a senior audiologist, not the sales director. The remark about the job should be looked into fairly.\n\n**3. Clinic 21: self-review**\n\nThe senior audiologist judges complaints about her own patients. She upheld 1 of 14 (7%), while about a third were upheld elsewhere. There may be good reasons, but she cannot be seen as objective. Unsafe practice could continue unnoticed, and patients may go straight to the regulator or the press.\n\n*Safeguard:* complaints should be reviewed by an audiologist from another region. The 13 that she did not uphold should be checked again.\n\n**4. Clinic 30: familiarity and self-interest**\n\nThe manager accepts free holidays from a supplier's representative, who is a friend. Sonavik aids are 83% of sales in this clinic, about twice the average of 42%. Returns are close to the average, so the aids may well be suitable, but the clinic could not show that advice was independent. If this became public, it would damage the doctors' recommendations on which we rely.\n\n*Safeguard:* the manager should declare the friendship and stop accepting hospitality. A gifts policy should set a low limit and a register. Another person should review the clinic's choice of supplier.\n\n**5. The wider pattern**\n\nThese are not four separate accidents. Pay, league tables and a thin code of conduct come from head office. The lack of any reported concern in two years is unlikely to mean that there are none. It may show that people see no safe way to speak.\n\nThe board should therefore rewrite the code with audiologists' help, set up a confidential reporting channel, and receive a report on returns and complaints at each meeting. Directors must also set the tone: \"honestly advised\" will be believed only when rewards support it.",
+  "checklist": [
+   {
+    "id": "sbl-t08-k1",
+    "marks": 2,
+    "text": "Clinic 7: self-interest from the $120 payment, supported by data, with a consequence",
+    "accept": "78% advanced or 14% returned"
+   },
+   {
+    "id": "sbl-t08-k2",
+    "marks": 1,
+    "text": "Clinic 7: safeguard that changes the reward",
+    "accept": "Results after 60 days"
+   },
+   {
+    "id": "sbl-t08-k3",
+    "marks": 2,
+    "text": "Clinic 12: intimidation from the table, calls or threat, supported by data, with a consequence",
+    "accept": "Highest returns, 19%"
+   },
+   {
+    "id": "sbl-t08-k4",
+    "marks": 1,
+    "text": "Clinic 12: safeguard that removes the pressure",
+    "accept": "Clinical supervision"
+   },
+   {
+    "id": "sbl-t08-k5",
+    "marks": 2,
+    "text": "Clinic 21: self-review, supported by 1 of 14 against 1 in 3, with a consequence",
+    "accept": "Other explanations recognised"
+   },
+   {
+    "id": "sbl-t08-k6",
+    "marks": 1,
+    "text": "Clinic 21: independent review of complaints",
+    "accept": "Recheck of past cases"
+   },
+   {
+    "id": "sbl-t08-k7",
+    "marks": 2,
+    "text": "Clinic 30: familiarity or self-interest from gifts, supported by 83% against 42%, with a consequence",
+    "accept": "Accepts that aids may be suitable"
+   },
+   {
+    "id": "sbl-t08-k8",
+    "marks": 1,
+    "text": "Clinic 30: declaration, gifts policy or independent review",
+    "accept": "Register of gifts"
+   },
+   {
+    "id": "sbl-t08-k9",
+    "marks": 2,
+    "text": "Company-wide cause, such as pay, weak code or silence, with an action by the board",
+    "accept": "Tone from the top"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t09",
+  "case": "sbl-case-labs",
+  "title": "From sample to certificate",
+  "role": "You are an internal control consultant engaged by Tarnbeck Laboratories.",
+  "recipient": "The audit committee",
+  "format": "Report",
+  "codes": [
+   "A3e",
+   "F1a",
+   "F1b",
+   "F1c",
+   "F1d",
+   "F1e",
+   "I5a"
+  ],
+  "marks": 16,
+  "skills": [
+   {
+    "skill": "evaluation",
+    "marks": 4
+   }
+  ],
+  "area": "F",
+  "exhibits": [
+   {
+    "id": "sbl-t09-e1",
+    "title": "Walk-through of the sample process at Marsh Lane",
+    "source": "Your notes, January 20X7",
+    "body": "1. A driver collects sample bottles and writes the customer's name on each by hand. In one week, 23 of 900 bottles arrived with labels that nobody could read. Staff guessed from the delivery list.\n2. Bottles wait in an unlocked corridor until an analyst is free. Some tests must begin within 24 hours. No record is kept of the time of arrival.\n3. An analyst carries out the test and types the result into a spreadsheet. The machine also stores the reading, but nobody compares the two.\n4. The same analyst creates the certificate and emails it to the customer. A supervisor's electronic signature is added automatically.\n5. If a result fails the safety limit, the analyst telephones the customer. No list of failed results is kept."
+   },
+   {
+    "id": "sbl-t09-e2",
+    "title": "Interviews and performance data",
+    "source": "Your notes, January 20X7",
+    "body": "- **Supervisor:** \"I am responsible for 22 analysts. I have never seen most of the certificates with my signature on them.\"\n- **Analyst:** \"The target is 45 samples a day. It used to be 32. Some people take short cuts. You learn not to mention it.\"\n- **Laboratory manager:** \"Head office gets a weekly report of samples completed and cost per sample. They have never asked me about repeat tests or errors.\"\n- **Customer services:** \"Eleven customers complained of wrong results last quarter. We apologised and sent new certificates. I do not think that anybody looks at them together.\"\n\nThe Regulator will inspect Marsh Lane in May 20X7. It has said that a second serious failing would lead to permanent closure. Marsh Lane earns $11m a year."
+   }
+  ],
+  "requirement": "Prepare a report for the audit committee which **evaluates the weaknesses in internal control at Marsh Lane** and recommends an improvement for each weakness.",
+  "skillSentence": "Professional skills marks are available for demonstrating **evaluation skills** in judging how serious each weakness is.",
+  "hints": [
+   "Work through the process step by step, then use the interviews to find weaknesses in supervision, targets and information.",
+   "Each weakness needs three parts: what is wrong, why it matters here, what to do.",
+   "Avoid one answer for everything. \"Train staff\" does not fix an automatic signature.",
+   "Evaluation means judging importance. Which weaknesses could allow another false certificate? Say so and put them first."
+  ],
+  "model": "**Report to the audit committee: internal control at Marsh Lane**\n\nI have placed the weaknesses in order of importance. The first three could each allow another false certificate, which could close a laboratory that earns $11m a year.\n\n**1. One person tests, records and certifies (critical)**\n\nAn analyst can type any result and send the certificate without another person's involvement. This is how the March 20X6 case happened, and it could happen again tomorrow. *Recommendation:* a second qualified person should approve each certificate before release. The system should not allow the same user to do both.\n\n**2. The supervisor's signature means nothing (critical)**\n\nSignatures are added automatically, and the supervisor has not seen most certificates. Customers and the Regulator are told that a check took place when it did not. That is misleading, as well as weak. *Recommendation:* switch off automatic signatures now. With 22 analysts for each supervisor, checking everything is unrealistic. Approve in person all failed, unusual and high-risk results, and release other results only after the second check above. Reduce each supervisor's team to about 12.\n\n**3. Machine readings are not compared with typed results (critical)**\n\nThe machine holds the evidence that would reveal an invented or mistyped result, but nobody uses it. *Recommendation:* transfer readings directly to the certificate system. Until then, compare a random sample of 5% each day, with differences reported to the laboratory manager.\n\n**4. Samples can be mixed up (high)**\n\nIn one week 23 of 900 labels, about 2.6%, could not be read, and staff guessed. A clean result might be sent to the owner of unsafe water. *Recommendation:* print barcode labels before collection and scan them at each stage. Reject any sample that cannot be identified, and collect it again.\n\n**5. Samples wait, unprotected and untimed (high)**\n\nSome tests are valid only within 24 hours, but no arrival time is recorded, so late tests cannot be found. Bottles in an open corridor could also be damaged or changed. *Recommendation:* scan the arrival time, store bottles in a locked and cooled room, and show the remaining time on the analysts' work list.\n\n**6. Failed results depend on a phone call (high)**\n\nThere is no list of failures, so a missed call would leave people drinking unsafe water and Tarnbeck unable to prove what it did. *Recommendation:* the system should alert the customer and supervisor at once and record the customer's reply. The manager should review open failures daily.\n\n**7. Targets reward speed, and people stay silent (high)**\n\nThe target rose by about 40%, from 32 to 45 samples a day, and staff admit to short cuts that they \"learn not to mention\". This control environment undermines every other control. *Recommendation:* set targets with analysts on the basis of tested timings, measure accuracy as well as volume, and open a confidential channel for concerns, overseen by this committee.\n\n**8. Managers receive the wrong information (medium)**\n\nHead office sees volume and cost, but not errors. Eleven complaints in a quarter were settled one by one, so nobody looked for a common cause. *Recommendation:* add repeat tests, late samples, unreadable labels and complaints to the weekly report, and send this committee a quarterly summary.\n\n**Timing.** Recommendations 1 and 2 need little money and should start this month. The rest should be in place, with evidence that they work, before the inspection in May.",
+  "checklist": [
+   {
+    "id": "sbl-t09-k1",
+    "marks": 2,
+    "text": "One analyst tests, records and certifies: implication and a specific control",
+    "accept": "Separation of duties"
+   },
+   {
+    "id": "sbl-t09-k2",
+    "marks": 2,
+    "text": "Automatic supervisor signature: implication and a specific control",
+    "accept": "Too many analysts for each supervisor"
+   },
+   {
+    "id": "sbl-t09-k3",
+    "marks": 2,
+    "text": "Machine reading not compared with typed result: implication and a specific control",
+    "accept": "Direct transfer or sample checks"
+   },
+   {
+    "id": "sbl-t09-k4",
+    "marks": 2,
+    "text": "Unreadable labels: wrong result to a customer, with a specific control",
+    "accept": "23 of 900, about 2.6%"
+   },
+   {
+    "id": "sbl-t09-k5",
+    "marks": 2,
+    "text": "Storage or missing arrival times: implication and a specific control",
+    "accept": "24-hour limit"
+   },
+   {
+    "id": "sbl-t09-k6",
+    "marks": 2,
+    "text": "Failed results not recorded: public safety implication and a specific control",
+    "accept": "Proof that customers were told"
+   },
+   {
+    "id": "sbl-t09-k7",
+    "marks": 2,
+    "text": "Targets or silence in the workplace: implication and a specific action",
+    "accept": "Tone and control environment"
+   },
+   {
+    "id": "sbl-t09-k8",
+    "marks": 2,
+    "text": "Management information or complaints: implication and a specific improvement",
+    "accept": "Reports to the audit committee"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t10",
+  "case": "sbl-case-labs",
+  "title": "Risks to the \"Certain\" plan",
+  "role": "You are the assistant to Tarnbeck's risk manager.",
+  "recipient": "The board",
+  "format": "Briefing notes",
+  "codes": [
+   "C2c",
+   "D1a",
+   "D1c",
+   "D1d",
+   "D1g",
+   "D2b",
+   "D2e",
+   "H2a",
+   "H2b",
+   "J1"
+  ],
+  "marks": 14,
+  "skills": [
+   {
+    "skill": "commercial",
+    "marks": 4
+   }
+  ],
+  "area": "D",
+  "exhibits": [
+   {
+    "id": "sbl-t10-e1",
+    "title": "Extract from the risk register",
+    "source": "Risk manager, February 20X7",
+    "body": "| Ref | Risk | Probability (1–5) | Impact (1–5) | Score | Current response |\n|---|---|---|---|---|---|\n| R1 | Pipe sensors replace part of our testing | 3 | 5 | 15 | \"Watch developments\" |\n| R2 | Robots are not accepted by the Regulator in time | 3 | 4 | 12 | \"Good relations\" |\n| R3 | More analysts leave before automation is ready | 4 | 4 | 16 | \"Improve morale\" |\n| R4 | A customer sues over a wrong result | 2 | 4 | 8 | Insurance |\n\nNotes: R1 concerns income from routine drinking-water tests, which is $23m of our $57.6m revenue. The register has not been discussed by the board since Marsh Lane."
+   },
+   {
+    "id": "sbl-t10-e2",
+    "title": "Three conversations about the future",
+    "source": "Your notes, February 20X7",
+    "body": "**Regulator's technical head.** \"We would approve robot testing if we saw six months of results side by side with manual tests. Your company has not yet sent us a plan. On sensors, we expect to decide in 20X8. Even if we approve them, somebody independent will have to check that they are accurate.\"\n\n**Head of analysts.** \"We lost 17% of our analysts last year. People hear 'robots' and look for another job. Nobody has told them that we will need staff to run the robots and investigate odd results. A rival is offering $3,000 more a year.\"\n\n**Sales manager.** \"Two water companies have asked if we could look after sensors for them. I had no answer. The company that makes the sensors has no approved laboratory. Our insurance covers claims up to $5m, but the insurer says it will not pay if we have ignored our own procedures.\""
+   }
+  ],
+  "requirement": "Prepare briefing notes for the board which **recommend a practical response to each of the four risks in the register**, explaining why the present response is not enough.\n\nDo not suggest new scores for the risks.",
+  "skillSentence": "Professional skills marks are available for demonstrating **commercial acumen** in recommending responses that are realistic for Tarnbeck.",
+  "hints": [
+   "This asks for responses, not descriptions of risk. Spend most of your words on what to do.",
+   "There is a clue for every risk in the second exhibit. Match each quotation to a reference number.",
+   "R1 might be more than a threat. What does the sensor maker lack that Tarnbeck has?",
+   "For R4, does insurance really transfer the risk? Which part stays with Tarnbeck?"
+  ],
+  "model": "**Briefing notes: responding to the four main risks**\n**For:** the board, February 20X7\n\n**Overview.** The register names sensible risks, but its responses are attitudes and not actions. None has an owner, a date or a measure. The board should review the register each quarter.\n\n**R1. Pipe sensors replace part of our testing**\n\n*Why \"watch developments\" is not enough.* About 40% of our revenue ($23m of $57.6m) comes from routine drinking-water tests. If we wait for the Regulator's decision in 20X8, rivals may already have agreements in place.\n\n*Response: reduce the threat, and share in the opportunity.*\n- Offer the sensor maker a partnership. It has no approved laboratory, and the Regulator says that sensors will need independent checks. We could provide these.\n- Run a small paid service with the two water companies that have asked for help. The sales manager should bring terms to the board in April.\n- Build income that sensors do not threaten, such as investigating unusual pollution.\n\n**R2. Robots are not accepted in time**\n\n*Why \"good relations\" is not enough.* The Regulator has told us exactly what it needs, and we have not sent a plan.\n\n*Response: reduce.*\n- Send a testing plan by the end of March. Run robots beside manual tests for six months at one laboratory.\n- Do not cut manual capacity until approval is given in writing.\n- Invite the Regulator to see the first month's results, including any errors. After Marsh Lane, openness is worth more than a perfect report.\n\n**R3. More analysts leave before automation is ready**\n\n*Why \"improve morale\" is not enough.* It does not address the reasons: fear for jobs, silence from leaders and a rival's pay. Losing more people would slow testing and make short cuts more likely.\n\n*Response: reduce.*\n- Ms Kessel should visit each laboratory within a month and explain which roles will change, and that people will be needed to run robots and investigate results.\n- Offer training places now, starting with experienced analysts.\n- Pay a retention award to key analysts who stay until robots are approved. For example, $3,000 each for 60 people would cost $180,000, small beside the cost of another failure. Matching the rival's pay for everybody would be harder to afford, with profit down to $3.2m.\n\n**R4. A customer sues over a wrong result**\n\n*Why insurance is not enough.* It transfers only part of the money risk. Cover stops at $5m, and it could be refused if we ignored our own procedures, which is what happened at Marsh Lane. Lost trust and approval cannot be insured.\n\n*Response: transfer and reduce.*\n- Ask the broker to confirm in writing which procedures the insurer expects.\n- Complete the control improvements at Marsh Lane, and ask internal audit to test that they are followed at all six laboratories.\n- Review customer contracts for a fair limit on liability.\n\n**How the risks connect.** They should not be managed alone. If analysts leave, errors become more likely (R4) and robot trials slow down (R2). A plan for people is therefore the first priority, followed by the testing plan for the Regulator.",
+  "checklist": [
+   {
+    "id": "sbl-t10-k1",
+    "marks": 2,
+    "text": "R1: active response, such as a partnership with the sensor maker or a service to check sensors, linked to case evidence",
+    "accept": "$23m of revenue at stake"
+   },
+   {
+    "id": "sbl-t10-k2",
+    "marks": 1,
+    "text": "R1: explains why waiting is not enough, or suggests less dependence on routine tests",
+    "accept": "Decision due in 20X8"
+   },
+   {
+    "id": "sbl-t10-k3",
+    "marks": 2,
+    "text": "R2: six months of side-by-side results sent to the Regulator under a plan with a date",
+    "accept": "Early and open contact"
+   },
+   {
+    "id": "sbl-t10-k4",
+    "marks": 1,
+    "text": "R2: keep manual capacity until approval",
+    "accept": "Explains the weakness of \"good relations\""
+   },
+   {
+    "id": "sbl-t10-k5",
+    "marks": 2,
+    "text": "R3: open communication about future roles, with retraining",
+    "accept": "Named leader and timing"
+   },
+   {
+    "id": "sbl-t10-k6",
+    "marks": 2,
+    "text": "R3: targeted retention or pay response that recognises limited profit",
+    "accept": "Example of cost"
+   },
+   {
+    "id": "sbl-t10-k7",
+    "marks": 2,
+    "text": "R4: limits of insurance explained ($5m, exclusion, reputation)",
+    "accept": "Part of the risk stays with the company"
+   },
+   {
+    "id": "sbl-t10-k8",
+    "marks": 1,
+    "text": "R4: reduces the cause, such as testing controls or contract terms",
+    "accept": "Role of internal audit"
+   },
+   {
+    "id": "sbl-t10-k9",
+    "marks": 1,
+    "text": "Links between risks, ownership, or priority",
+    "accept": "Regular board review"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t11",
+  "case": "sbl-case-labs",
+  "title": "Who checks the checkers?",
+  "role": "You are an adviser to Tarnbeck's audit committee.",
+  "recipient": "The chair of the audit committee",
+  "format": "Report",
+  "codes": [
+   "B5f",
+   "D2g",
+   "F2a",
+   "F2b",
+   "F2c",
+   "F2d",
+   "F3a",
+   "F3b",
+   "F3c",
+   "J2"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "analysis",
+    "marks": 4
+   }
+  ],
+  "area": "F",
+  "exhibits": [
+   {
+    "id": "sbl-t11-e1",
+    "title": "Who gives assurance on Tarnbeck's main risks?",
+    "source": "Prepared by the company secretary, March 20X7",
+    "body": "| Risk | Laboratory staff | Quality and compliance team | Internal audit | External audit |\n|---|---|---|---|---|\n| False or wrong test results | Analysts check their own work | Reviews one laboratory a year | Not covered | Not covered |\n| Payments to suppliers | Approval limits | Monthly review | Reviewed in 20X4, 20X5 and 20X6 | Tested each year |\n| Loss of the Regulator's approval | None recorded | Quality manager, informally | Not covered | Not covered |\n| Theft of data | Passwords | None | Planned for 20X5, 20X6 and 20X7; postponed each time | Limited work on finance systems |"
+   },
+   {
+    "id": "sbl-t11-e2",
+    "title": "About the internal audit team",
+    "source": "Notes from the chair of the audit committee, March 20X7",
+    "body": "- The head of internal audit, Joel Marchetti, reports to the finance director, who approves his work plan, his budget and his yearly bonus.\n- Joel's three-person team are all accountants. None has worked in a laboratory.\n- Until June 20X6 Joel was the finance manager in charge of supplier payments. He says: \"That is why I give it special attention. I know it inside out.\"\n- In 20X5 the team recommended a review of certificates. The finance director replied that \"scientists look after science\", and the matter was closed. It was not reported to us.\n- The pension fund that owns 14% of our shares has asked us to say more about internal control in the next annual report.\n- The external audit partner has offered to \"take over internal audit for a good price\"."
+   }
+  ],
+  "requirement": "Prepare a report for the chair of the audit committee which **analyses the weaknesses in Tarnbeck's present assurance over its main risks, including the independence of internal audit**, and recommends improvements.",
+  "skillSentence": "Professional skills marks are available for demonstrating **analysis skills** in examining the assurance table and the notes together.",
+  "hints": [
+   "Read the table by row, to find gaps, and by column, to see where effort is spent. Compare both with what nearly destroyed the company.",
+   "Three facts weaken internal audit's independence: reporting line, Joel's former job, and what happened in 20X5.",
+   "Consider the external audit partner's offer. What would happen to independence?",
+   "The pension fund's request gives you a reason to improve reporting. What would shareholders want to know?"
+  ],
+  "model": "**Report to the chair of the audit committee: assurance and internal audit**\n\n**1. Effort does not match risk**\n\nSupplier payments are checked by all four lines, and internal audit has reviewed them three years in a row. False test results, which led to illness, a $1.2m fine and a three-month suspension, rely on analysts checking their own work and one visit a year to one of six laboratories. A laboratory might wait six years for a review. Neither audit line covers it.\n\n*Recommendation:* move internal audit time from payments to test results. The compliance team should visit each laboratory at least twice a year.\n\n**2. No clear assurance over the Regulator's approval**\n\nWithout approval a laboratory cannot trade. Yet the only check is informal, and it depends on one manager. Nobody would tell this committee if approval were in danger.\n\n*Recommendation:* the quality manager should report on each laboratory's compliance every quarter, and internal audit should test that report.\n\n**3. Theft of data is always postponed**\n\nPlanned work has slipped three times, and no second-line check exists. Customers' results are sensitive, and a leak would damage trust again.\n\n*Recommendation:* complete this review in 20X7, using outside specialists. This committee should approve any future postponement.\n\n**4. Internal audit is not independent enough**\n\n**Reporting line.** The finance director controls the plan, budget and bonus of the person who should be free to criticise finance. This is a self-interest threat, and possibly intimidation. It may explain why payments receive so much attention and laboratories none. *Joel should report to this committee, which should approve his plan and pay. He could still report to the chief executive on daily matters.*\n\n**Self-review.** Joel ran supplier payments until June 20X6 and now reviews them. He may miss, or be reluctant to report, faults in his own design. His knowledge is useful, but he is the wrong person to judge. *Another team member or outside firm should review payments for at least the next two years.*\n\n**A blocked warning.** In 20X5 the team proposed a review of certificates. It was dismissed and never reached you. The Marsh Lane case followed. *Management may reject a recommendation, but should give reasons in writing. This committee should see all rejected recommendations.*\n\n**5. Skills**\n\nThree accountants cannot judge laboratory work alone. *Recruit or borrow a scientist from another laboratory group, or buy in specialist support for each review.*\n\n**6. The external auditor's offer**\n\nThis should be declined. The firm would then rely on, and review, its own work, which would weaken the fourth line as well as the third. If you wish to outsource, choose a different firm.\n\n**7. Reporting to shareholders**\n\nThe pension fund's request is reasonable. The annual report could describe the main risks, how the board reviews controls, what went wrong at Marsh Lane and what has changed. This would help investors to judge whether results and environmental data can be relied on, and it would encourage the board to keep its promises.\n\n**Priority.** Change the reporting line and approve a new work plan at your next meeting. Both cost little, and the other steps depend on them.",
+  "checklist": [
+   {
+    "id": "sbl-t11-k1",
+    "marks": 2,
+    "text": "Assurance does not match risk: payments heavily checked, test results hardly at all, with a consequence and an improvement",
+    "accept": "Marsh Lane used as evidence"
+   },
+   {
+    "id": "sbl-t11-k2",
+    "marks": 1,
+    "text": "Regulator's approval has only an informal check: improvement suggested",
+    "accept": "Regular report to the committee"
+   },
+   {
+    "id": "sbl-t11-k3",
+    "marks": 1,
+    "text": "Data theft review postponed repeatedly: improvement suggested",
+    "accept": "Lack of second-line check"
+   },
+   {
+    "id": "sbl-t11-k4",
+    "marks": 2,
+    "text": "Reporting to the finance director weakens independence, with a consequence; should report to the audit committee",
+    "accept": "Bonus and budget control"
+   },
+   {
+    "id": "sbl-t11-k5",
+    "marks": 2,
+    "text": "Self-review: Joel examines payments that he used to manage, with a suitable safeguard",
+    "accept": "Someone else reviews for a period"
+   },
+   {
+    "id": "sbl-t11-k6",
+    "marks": 1,
+    "text": "20X5 recommendation was blocked: rejected items should reach the committee with reasons",
+    "accept": "Management may reject, but must explain"
+   },
+   {
+    "id": "sbl-t11-k7",
+    "marks": 1,
+    "text": "Team lacks scientific skills: practical solution",
+    "accept": "Borrow, recruit or buy in"
+   },
+   {
+    "id": "sbl-t11-k8",
+    "marks": 1,
+    "text": "External auditor's offer should be declined because of self-review",
+    "accept": "Different firm if outsourcing"
+   },
+   {
+    "id": "sbl-t11-k9",
+    "marks": 1,
+    "text": "Better control reporting would help shareholders, with a reason",
+    "accept": "Contents suggested"
+   }
+  ]
+ },
+ {
+  "id": "sbl-t12",
+  "case": "sbl-case-labs",
+  "title": "Preparing people for the robots",
+  "role": "You are a change adviser to Tarnbeck Laboratories.",
+  "recipient": "Laboratory managers, at a one-day meeting",
+  "format": "Two slides with notes",
+  "codes": [
+   "A2b",
+   "A2a",
+   "B2b",
+   "H1a",
+   "H3a",
+   "H3b",
+   "H4a",
+   "H5a",
+   "H5b",
+   "H5c",
+   "H5d",
+   "H5e",
+   "H5f",
+   "H5g",
+   "I1a",
+   "I2c",
+   "J4"
+  ],
+  "marks": 12,
+  "skills": [
+   {
+    "skill": "communication",
+    "marks": 4
+   }
+  ],
+  "area": "H",
+  "exhibits": [
+   {
+    "id": "sbl-t12-e1",
+    "title": "Staff survey and comments",
+    "source": "People director, April 20X7",
+    "body": "| Statement | Agree |\n|---|---|\n| \"I understand why Tarnbeck needs robots\" | 34% |\n| \"I know what my own role will be\" | 12% |\n| \"My manager listens to my ideas\" | 61% |\n| \"I would like to learn new technical skills\" | 72% |\n| \"Leaders tell us the truth\" | 27% |\n\nComments:\n\n- \"After Marsh Lane they blamed one woman. Next they will blame us, and buy machines.\"\n- \"The manual test for rare metals took us years to perfect. Will anybody keep it?\"\n- \"The small laboratories have heard nothing at all. Are we closing?\"\n- \"I like the idea of robots doing the boring part.\""
+   },
+   {
+    "id": "sbl-t12-e2",
+    "title": "Outline plan for automation",
+    "source": "Operations director, April 20X7",
+    "body": "- Robots will be installed at the three largest laboratories only: Eastholme in September 20X7, then two others in January and April 20X8.\n- They will perform routine tests, which are about 60% of all samples. Unusual samples, rare metals and investigations will stay manual.\n- 40 new technical roles will be created. About 90 routine posts will go over 18 months. With normal staff turnover, no forced redundancies are expected.\n- There is money for 50 training places in 20X7.\n- The three smaller laboratories will remain open and will specialise in unusual samples.\n- The old procedures assume that one analyst follows a sample from start to finish. They will need to be rewritten.\n- The plan does not mention communication."
+   }
+  ],
+  "requirement": "Prepare **two presentation slides with accompanying notes** which **advise laboratory managers on how to lead their teams through the move to robots**, before, during and after installation.",
+  "skillSentence": "Professional skills marks are available for demonstrating **communication skills** in giving managers clear, honest and usable advice.",
+  "hints": [
+   "Your audience is laboratory managers. What can they do themselves? Leave board matters out.",
+   "Use the survey to choose what matters most. Which number is worst? Which is your best asset?",
+   "A before, during and after structure works well, but the headings alone earn nothing. Every heading needs actions.",
+   "Be honest: 90 posts will go. Say it plainly, with the facts that put it in context."
+  ],
+  "model": "**SLIDE 1: Before the robots arrive: be honest and listen**\n\n- Tell every person what will change for them\n- Keep what we do best\n- Say what we know, and what we do not\n- Offer training early\n\n**Notes to slide 1**\n\n*What will change.* Only 12% of staff know what their role will be. Meet each person before the end of June. The facts are these: robots will do routine tests, about 60% of samples. Around 90 routine posts will go over 18 months, and 40 new technical roles will be created. We expect staff turnover to cover the difference, so no forced redundancies are planned. Please say \"expected\", not \"promised\".\n\n*Smaller laboratories.* If you manage one, speak first. You are staying open and will specialise in unusual samples. Silence has made people fear closure.\n\n*Trust.* Only 27% believe that leaders tell the truth, and many feel that one person was blamed for Marsh Lane. Do not defend the past. Say that the process allowed it to happen, and that the new system should protect analysts as well as customers.\n\n*Keep the best.* Ask your team which skills must not be lost, such as the manual test for rare metals. Record these methods, and tell the team that they will continue.\n\n*Training.* 72% want new skills. We have 50 places this year. Agree fair criteria with your team and publish them.\n\n**SLIDE 2: During and after: learn, then make it last**\n\n- Eastholme goes first; everyone learns from it\n- Staff help to rewrite procedures\n- Fix small problems quickly and visibly\n- Reward accuracy, not only speed\n\n**Notes to slide 2**\n\n*During.* Eastholme starts in September, and other laboratories follow in January and April. Send two of your analysts to Eastholme for a week, so that they return as guides. 61% of staff say that their manager listens, so you are the most trusted voice we have. Hold a ten-minute meeting each day in the first month, list the problems and show what has been fixed.\n\nThe old procedures assume that one analyst follows each sample. That will no longer be true. Ask analysts to help redesign the steps, because they know where samples go wrong. Changing the machine without changing the process and the training would only move the errors.\n\n*Workload.* Teams will run robots and manual tests side by side for a time. Agree lower targets for this period. Pressure was part of the problem at Marsh Lane.\n\n*After.* New habits fade unless daily life supports them. Update job descriptions, include accuracy in appraisals, and thank people who report an error. Three months after each installation, ask the survey questions again and share the results.\n\n*Close.* One colleague wrote, \"I like the idea of robots doing the boring part.\" That is a good place to begin the conversation.",
+  "checklist": [
+   {
+    "id": "sbl-t12-k1",
+    "marks": 2,
+    "text": "Explain individual roles early and honestly, using the survey or job figures",
+    "accept": "No forced redundancies \"expected\""
+   },
+   {
+    "id": "sbl-t12-k2",
+    "marks": 2,
+    "text": "Rebuild trust by listening and by not blaming individuals for Marsh Lane",
+    "accept": "27% or 61% used with a purpose"
+   },
+   {
+    "id": "sbl-t12-k3",
+    "marks": 1,
+    "text": "Address the smaller laboratories' fears",
+    "accept": "They remain open and specialise"
+   },
+   {
+    "id": "sbl-t12-k4",
+    "marks": 1,
+    "text": "Preserve valuable manual skills",
+    "accept": "Rare metals"
+   },
+   {
+    "id": "sbl-t12-k5",
+    "marks": 2,
+    "text": "Training places offered early and fairly, using staff's interest in learning",
+    "accept": "72%, 50 places"
+   },
+   {
+    "id": "sbl-t12-k6",
+    "marks": 2,
+    "text": "Learn from the first laboratory, and involve staff in new procedures",
+    "accept": "Lower targets while both systems run"
+   },
+   {
+    "id": "sbl-t12-k7",
+    "marks": 2,
+    "text": "Make the change last through appraisals, rewards for accuracy or follow-up survey",
+    "accept": "Update job descriptions"
+   }
+  ]
+ }
+]
